@@ -3,52 +3,146 @@
 Canonical Site: https://undeciphered.ca/
 GitHub Repository: https://github.com/prabal-rje/undeciphered-canada
 License: CC BY 4.0 for original research notes, proofs & transcriptions (AS-IS, zero liability; third-party archive holdings retain their own rights).
-Corpus Totals: 859 raw ciphertexts (854 solved, 5 open/provisional, 219 previously unread first modern readings) + 2035 opt-in published reference summaries.
+Corpus Totals: 865 raw ciphertexts (856 with a recovered key or decipherment, nine unidentified keys, 221 first modern readings and key reconstructions) + 2035 opt-in published reference summaries.
 Verification Note: Readers and researchers should verify every ciphertext and reading directly against the linked holding archive before citing.
 
-## Open & Provisional Unsolved Canadian Ciphers (6)
+## Open Canadian challenges without a recovered key (10)
 
-### 1819: Colin Robertson's Fort Chipewyan Captivity Cipher (Unsolved)
+### 1819: Colin Robertson's Fort Chipewyan captivity cipher
 - Page: https://undeciphered.ca/unsolved/
-- Shelfmark: Hudson's Bay Company Archives, HBCA B.39/b/1, f. 20v
-- Summary: Smuggled out of a locked North West Company cabin in northern Alberta during the 1818-1819 fur-trade war. Key table survives at HBCA; remains unbroken after 207 years.
+- Shelfmark: HBCA B.39/b/1, f. 20v, entry 119 (4 April 1819; misdated 4th March), reel 1M176 | Source: https://pam.minisisinc.com/DIGITALOBJECTS/Access/HBCA%20Microfilm/1M176/B39-B-1.pdf#page=23
+- Encoded staffing table:
+```
+No [446]  No 1   No 573  No 148  No 5
+     164   170      168     165   183
+     253   167      158     169   184
+           185
+           232
+```
+- Context: During the Athabasca fur-trade war of 1818-1819, Hudson's Bay Company officer Colin Robertson was held by the North West Company at Fort Chipewyan. He sent coded correspondence to Alexander McDonald at Fort Wedderburn. Entry 119 is a plan for staffing the summer posts, written on 4 April 1819 but dated '4th March' in the copybook. The North West Company seized the letter before it reached McDonald. Entry 112 provides the staffing plan in words.
+- Related source: Fort Wedderburn journal, HBCA B.39/a/14, reel 1M22 (https://pam.minisisinc.com/DIGITALOBJECTS/Access/HBCA%20Microfilm/1M22/B39-A-14.pdf).
+- Partial key: E. E. Rich (ed.), Colin Robertson's Correspondence Book (1939), pp. 76-84 and 264, discusses the cipher and the staffing plan. Rich cites the Fort Wedderburn journal on p. 79 n. 1. His note on p. 78 n. 2 identifies a partial key enclosed in McDonald's letter to Governor Williams of 16 January 1819: HBCA D.1/12, fos. 38d-40, microfilm 3M1-3M2. That volume is not digitized.
+- Inferences: The repeated questions about news from 461 probably refer to Mr McTavish. The number 57 may mean 'all's well', but the evidence is weaker. Neither is a confirmed key lookup. The challenge remains open at 0%.
+- Credit: Jeff Fedor (@jfedor), Issues #8 and #9 (https://undeciphered.ca/contributors/jfedor/). The previous unsourced alphabet placeholder has been withdrawn.
 
 ### 1812: Washington warns Prevost of cartographer Amos A. Lay mapping the St. Lawrence
 - URL: https://undeciphered.ca/ciphers/baker-prevost-1812-aug24/
-- Date / Byline: Anthony St. John Baker (Washington) to Sir George Prevost, 24 August 1812
-- Key / Status: Unrecovered 1812 British Legation 4-figure cipher (100 groups printed; 4 trailing groups 73 1182 4117 1032 open; incompatible with Leard & Barclay)
-- Archive: LAC RG 8, C Series, Vol. 688, p. 500 (Wood Vol. III p. 853) (https://archive.org/details/selectbritishdoc03wood/page/852/mode/2up)
-- Summary: I have received information that [Amos A. Lay, surveyor who mapped the St. Lawrence and adjacent country ...] [internal gaps and four trailing groups 73 1182 4117 1032...
+- Byline: Anthony St. John Baker (Washington) to Sir George Prevost, 24 August 1812
+- Cipher / Key: Unrecovered British Legation four-figure cipher. Wood prints 100 groups; 982, 73, 1182, 4117, 1032 lack a reading in the facsimile. Earlier comparisons found the Leard and Barclay tables incompatible.
+- Shelfmark: LAC RG 8, C Series, Vol. 688, p. 500; printed in Wood, Select British Documents of the Canadian War of 1812, Vol. III (Champlain Society, 1928), pp. 853-854 | Source: https://archive.org/details/selectbritishdoc0003will/page/n324/mode/2up
+- Summary: Baker warns of a surveyor mapping the St. Lawrence. Wood prints all 100 groups and a partial contemporary reading; five groups lack a reading.
+- Key status: Unidentified; 0% key recovery.
+- Raw ciphertext: 2159 957 475 3802 4072 3850 147 1061 1756 50 3792 1488 492 1475 2649 1080 3568 519 3353 1946 4139 957 4084 1948 1284 614 1875 50 3966 3724 1080 1791 345 93 147 3399 4067 958 3212 1877 375 4119 2408 95 2447 1712 73 2556 1173 1796 3969 3363 985 2482 3586 195 687 3499 2656 718 1905 958 2303 4070 3586 195 3804 2368 957 2218 3184 2741 1225 2556 3707 1284 932 1455 147 2128 344 1714 718 164 2884 1155 4183 4066 1373 2665 718 2652 782 982 9 1201 73 1182 4117 1032
+- Archival reading: Wood's partial contemporary reading includes: 'I have recd information that a person in a [gaps] ... Surveyor ... has been, employ[ed] to draw, a map of the Saint Lawrence and adjacent Country from Quebec to the Frontier ... he is now in the U. States ...'. Five groups lack a reading in the facsimile: 982, 73, 1182, 4117, 1032.
+- Verification: Jeff Fedor checked all 100 groups in order on p. 853 (Archive.org leaf n324). The facsimile on pp. 853-854 has 95 cipher groups plus a printed double-bottom quotation mark between 957 and 475. It omits group 94 (982), includes 9 and 1201, and ends before the last four groups. The earlier Leard (H-967) and Barclay comparisons stand: 2652 = do in Baker versus full stop in Barclay; 1061 = mid in Baker versus forces in Barclay.
+- Notes: Wood's facsimile is a printed representation of a contemporary partial reading, not a recovered key or a fresh manuscript transcription. The Foreign Office four-figure table (UK TNA FO 5 lead) is still needed. The 73 at position 47 has a dash in the facsimile; the unglossed 73 is at position 97.
+- Credit: William Wood (ed., 1928), Select British Documents of the Canadian War of 1812, Vol. III, pp. 853-854. Jeff Fedor (@jfedor, Issue #7) checked all 100 groups and the printed facsimile.
 
-### 1865: Cipher Book No. 4 wire to Grant: informant from Thompson and Tucker's Canada circle on Lee-Johnston junction and giving up Richmond (65%)
-- URL: https://undeciphered.ca/ciphers/W7-HUNT-9204-E2/
-- Date / Byline: War Department (Washington, D.C.) to Lt. Gen. Ulysses S. Grant, City Point (via S. H. Beckwith) · 1865-03-21
-- Key / Status: USMT route cipher, War Department Cipher Book No. 4 (missing from the Huntington collection; issued 9 March 1865 to S. H. Beckwith at Grant's headquarters per Stager's register, mssEC 36 p. [325]). 22 of 33 arbitrary tokens rebuilt from traffic by Jeff Fedor (@jfedor) by matching Book No. 4 sent wires (mssEC 18/19) against plaintext twins (mssEC 12/13; Lincoln to Grant, 20 March 1865): Dutch=Lee, Drug=Johnston, Hoax/Hidalgo=Richmond, toppled=received, pimple=is/was, squall=place, up/upward=Signed, Lousy=communication, tooth='to the', Jockey(s)=army/armies, punish=information, Harriet=11 A.M., Chapin=21st, Baldwin=11th, horse/Pork/Elk/bitch=period. Probable: transports=joined (clerk's pencil strikethrough on 'joined' verified on scan ptr 9204). Unkeyed words stay in brackets.
-- Archive: mssEC 19, Page 310, entry 2 (pointer 9204) (https://hdl.huntington.org/digital/collection/p16003coll11/id/9204)
-- Summary: Sent three weeks before Lincoln's assassination: an informant inside Jacob Thompson and Beverly Tucker's Canada circle reports Confederate plans to unite Lee's and Johnston's armies and give up Richmond (rebuilt to 65% by Jeff Fedor).
+### 1888: Knutsford to Lansdowne: a proposed seal close time north of the 47th parallel
+- URL: https://undeciphered.ca/ciphers/knutsford-lansdowne-1888-apr21/
+- Byline: Lord Knutsford, Colonial Secretary (London) to the Marquis of Lansdowne, Governor General (Ottawa) · 21 April 1888
+- Cipher / Key: Unidentified six-figure numeric code; 33 six-digit groups and a final three-digit group (201 figures).
+- Shelfmark: LAC RG 7 G21, Vol. 50, File 158 pt. 2c, Reel T-201, images 718-719 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/718
+- Summary: On 21 April 1888 the Colonial Office asked whether Canada objected to a proposed closed season for sealing.
+- Key status: Unidentified; 0% key recovery.
+- Raw ciphertext: 034328 286679 551260 461024 113647 921705 796056 103242 686615 054324 268584 254908 345450 168429 723784 294257 398742 920589 839950 388276 106060 461136 521442 866932 388921 577545 271150 595810 165490 188196 165490 187193 106519 328
+- Archival reading: Reported in Knutsford's despatch of 21 April 1888 (images 715-717): I have this day telegraphed to you, with reference to your despatch of the 9th instant, that negotiations are proceeding between Russia, the United States, and Great Britain with regard to the establishment of a close time, during which it would be unlawful to kill seals at sea, in any manner, to the north of the 47th parallel of latitude between the coasts of Russia and America, and inquired whether your Government was aware of any objection to the proposed arrangement. I added that, of course, as regards Canadian waters, Canadian legislation would be necessary.
+- Verification: Two forms on images 718-719 carry the cipher. The report of the message is on images 715-717. The checked figures include 113647, 921705, 686615, 168429, 839950, 271150, 595810, 165490 and final 328.
+- Notes: The despatch reports the telegram in prose; it is not an exact group-by-group decypher. The numeric key remains unknown.
+- Credit: Jeff Fedor (@jfedor), Issue #5: discovery and transcription from LAC reel T-201. Prior archival text: Knutsford's despatch, 21 April 1888 (T-201 images 715-717); Blue Book, inclosure 1 in No. 128, reprinted in Fur Seal Arbitration, Vol. V.
 
 ### 1889: Bering Sea sealing crisis: 44 five-digit groups from Washington to Lord Stanley
 - URL: https://undeciphered.ca/ciphers/edwardes-stanley-1889-mar08/
-- Date / Byline: H. G. Edwardes (British Legation, Washington) to GG Lord Stanley of Preston (Ottawa), 8 March 1889
-- Key / Status: Unidentified 1889 Foreign Office 5-figure codebook (44 distinct groups; Slater & additive mod 100,000 ruled out)
-- Archive: LAC RG 7 G21, Vol. 49, File 158 pt. 2b, Reel T-201, frames 433-434 (https://heritage.canadiana.ca/view/oocihm.lac_reel_t201)
-- Summary: I have learnt from private source that the three seized British sealers are to be sold on the 26th instant. I might endeavour to obtain a postponement of the sale if the...
+- Byline: H. G. Edwardes (British Legation, Washington) to GG Lord Stanley of Preston (Ottawa), 8 March 1889
+- Cipher / Key: Unidentified 1889 Foreign Office 5-figure codebook (44 distinct groups; Slater & additive mod 100,000 ruled out)
+- Shelfmark: LAC RG 7 G21, Vol. 49, File 158 pt. 2b, reel T-201, images 433-435 and 452 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/433
+- Summary: Edwardes reports the impending sale of three seized British sealers. Jeff Fedor located the complete Ottawa plaintext; the five-digit key remains unknown.
+- Key status: Unidentified; 0% key recovery.
+- Raw ciphertext: 56888 56817 24586 62561 18564 65653 61423 22966 71779 16128 11100 32570 85716 18859 58120 13439 68671 57577 63172 41969 39182 83646 56670 71075 77528 37790 20463 [47504] 28116 61563 13283 61605 15728 [45537] 03555 22517 24566 [05239] 96819 02808 58127 63467 01425 57961
+- Archival reading: With reference to Mr Herbert's No 70 of the 12 December last, I have learnt from private source that the three seized British Sealers are to be sold on the 26th instant. Are the owners willing to bond their vessels? If so, I might endeavour to obtain a postponement of the sale.
+- Verification: The two cipher sheets (images 433-434) carry 44 distinct groups, including 63467. Image 435 has the handwritten decypher and the note 'See C.O. Cyph. 23 May '89'. It begins 'Mr Herberts No 70 of the 12 Decr last' after the introductory words. The typed copy on image 452 gives the fuller Ottawa text. The short Blue Book version also appears in Fur Seal Arbitration, Vol. V, p. 263. The 44 values range from 01425 to 96819; the maximum circular gap is 11,103. No constant shift can fit all 44 into a 25,000-entry range.
+- Notes: The handwritten decypher may omit 'I' before 'Have learnt'; the typed copy is clear. Three groups retain brackets from the original transcription. Thirteen pairs lie within 300 and three trios within 220, but clustering is a lead rather than a key. The Foreign Office five-figure codebook remains unidentified (FO 5 / FO 115 retrieval lead). The 12 March reply uses six-figure groups.
+- Credit: Jeff Fedor (@jfedor, Issue #4) located the Ottawa decypher and typed record. Prior credit: British Blue Book C. 6131 (1890), p. 237; Canada Sessional Paper 8b (1891), p. 208; Fur Seal Arbitration, Vol. V, p. 263.
 
-### 1890: Unsolved Macdonald cipher telegram (to M. Bowell, 21 July 1890)
+### 1889: Lord Stanley to H. G. Edwardes: reply about the seized sealers
+- URL: https://undeciphered.ca/ciphers/stanley-edwardes-1889-mar12/
+- Byline: Lord Stanley of Preston (Ottawa) to H. G. Edwardes, British Legation (Washington, D.C.) · 12 March 1889
+- Cipher / Key: Unidentified six-figure numeric code; 22 typed groups. No key recovered.
+- Shelfmark: LAC RG 7 G21, Vol. 49, File 158 pt. 2b, Reel T-201, image 436 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/436
+- Summary: Stanley answers Edwardes's 8 March report on the seized British sealing vessels.
+- Key status: Unidentified; 0% key recovery.
+- Raw ciphertext: 306752 664539 557576 315766 376147 551579 899779 572966 376112 276313 6318[?]5 522836 872384 552933 218317 822689 415027 1239[2]3 417162 651382 218346 560891
+- Archival reading: Draft (image 437): Referring to your telegram of March 8th. Minister of Marine does not think that any application would be of value at the present juncture. Owners will not bond at present appraisement and late Government declined request for re-appraisement. Typed record (image 452): Your telegram of 8th March. Minister of Marine does not think that any interference just now would be of any value, owners of vessel will not bond at present valuation and late Government refused request for re-valuation.
+- Verification: The scan checks confirm 664539, 557576 and 376147. The draft (437) and typed record (452) differ in wording; the latter is also the Blue Book's version.
+- Notes: The faint or corrected digits remain bracketed as 6318[?]5 and 1239[2]3. Which version of the plaintext was enciphered is not established.
+- Credit: Jeff Fedor (@jfedor), Issue #5: discovery and transcription from LAC reel T-201. Prior archival text: Blue Book C. 6131 (1890), and LAC reel T-201 images 437 and 452.
+
+### 1890: Knutsford to Stanley: arbitration of the Bering Sea sealing claims
+- URL: https://undeciphered.ca/ciphers/knutsford-stanley-1890-jul21/
+- Byline: Lord Knutsford, Colonial Secretary (London) to Lord Stanley of Preston (Ottawa) · 21 July 1890
+- Cipher / Key: Unidentified six-figure numeric code; 53 six-digit groups and final group 768.
+- Shelfmark: LAC RG 7 G21, Vol. 49, File 158 pt. 2a, Reel T-201, images 84-89 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/88
+- Summary: Knutsford sought Canada's agreement to arbitration after the United States rejected a draft sealing convention.
+- Key status: Unidentified; 0% key recovery.
+- Raw ciphertext: 023869 324260 488814 541074 262722 037677 618688 912004 150543 241545 676444 478429 367746 203804 432612 672157 414204 732337 849267 026387 345417 395901 595634 543294 644850 461811 850101 491627 659278 232131 066430 170238 345412 586460 345474 917602 438766 667644 767710 672594 806459 015956 113689 331926 263234 544330 236317 847874 695434 068507 022363 543762 011146 768
+- Archival reading: Paraphrase (image 82): The Draft Convention for close time in Behring Sea having been rejected by the U.S.G. as inadequate and no alternative proposal on the subject having been submitted by them, it is proposed to instruct the Minister at Washington to present all claims in your despatch No. 22 of 23rd Feb. last, and to propose to the U.S. their submission to arbitration in accordance with the terms of the 1st Art. of the draft agreement prepared by Minister at Washington and Tupper, the arbitrators having power to fix the amount. The concurrence of your Gov't is earnestly hoped for. Reply by telegraph at as early a date as possible.
+- Verification: All 54 groups agree across the surviving relay copies where they overlap (images 84-89), including 170238. Image 84 reads 'From London Eng Via Ottawa'; image 88 is marked 'Repeated. 23.7.90'. Image 86 has 262722 inserted above the line.
+- Notes: The office paraphrase expresses the substance of the telegram. Agreement between repeated copies does not establish whether the code had a changing key.
+- Credit: Jeff Fedor (@jfedor), Issue #5: discovery and transcription from LAC reel T-201. Prior archival text: Governor General's office paraphrase (image 82) and Stanley's reply (image 90).
+
+### 1890: Macdonald to Bowell: the remaining unsolved wire of 21 July 1890
 - URL: https://undeciphered.ca/ciphers/macdonald-1890-07-21-lac559036/
-- Date / Byline: PM Sir John A. Macdonald (Ottawa) to M. Bowell, 21 July 1890
-- Key / Status: Unsolved Slater candidate (resists all 25,000 single shifts, Period-2 splits, and known correspondent BASE +/- DAY keys)
-- Archive: LAC MG 26 A (Macdonald Papers), IdNumber 559036 (https://recherche-collection-search.bac-lac.gc.ca/eng/home/record?app=fonandcol&IdNumber=559036)
-- Summary: [UNSOLVED: All 25,000 fixed Slater shifts, Period-2 splits, and correspondent BASE +/- DAY keys failed to yield coherent English in exhaustive single-shift and rotating...
+- Byline: Sir John A. Macdonald to Hon M. Bowell, Ottawa · 21 July 1890
+- Cipher / Key: Key unknown. Printed Slater 1888 indices: Remand 18914, Moluccas 24521, Oxygenated 15797, Capitulated 03520, Sufficed 21868, Subjugate 21803. Neither -2002 nor +2002 is coherent. Tests of all five printed methods (Examples I-V) found no coherent reading.
+- Shelfmark: LAC MG 26 A, Vol. 530 (copyflo 530/1), Letterbook 27, p. 78, reel C-36 (IdNumber 559036, e008466002); incoming correspondence: LAC MG 26 E, Vol. 8, pp. 3770-3989 (finding aid MSS0014, not digitized) | Source: https://recherche-collection-search.bac-lac.gc.ca/eng/home/record?app=fonandcol&IdNumber=559036
+- Summary: The letterbook reads 'Use McGee cypher'. All five printed Slater methods give negative results; Bowell's undigitized incoming correspondence offers a new lead.
+- Key status: Unidentified; 0% key recovery.
+- Raw ciphertext: I have recommended Carling to remand Moluccas, oxygenated, capitulated, sufficed, subjugate. See Carling. Use McGee cypher
+- Archival reading: I have recommended Carling to [six undeciphered words]. See Carling. Use McGee cypher.
+- Verification: Jeff Fedor verified the six rows on the 1888 printed pages. With -2002 the outputs are Pony, Torrent, Malformation, Artificial, Salified, S; with +2002 they are Sky, Artist, Public, Copyright, World, Wiry. Examples I and II use addition/subtraction mod 25000; III rotates the last three digits; IV and V combine these operations. The exhaustive 25,000-key sweep, including the five-word checkword window, found at most two common-word hits and none with four or more. Searches of alternate shifts, reflected keys and date cycles were also negative. The 1888 vocabulary continues to 25000 Zurich (leaves n267-n268).
+- Notes: The instruction may name the cipher for this dispatch or request a reply using it. Neither interpretation identifies the key. The LAC finding aid MSS0014 locates Macdonald's May-December 1890 incoming correspondence to Bowell in MG 26 E, Vol. 8, pp. 3770-3989. It is not digitized; the exact received form or hand decode remains to be inspected. Jeff found no cipher form in the July 1890 range on Tupper reel C-3205 (frames 350-400; thumbnail survey of all 1,411 frames).
+- Credit: Matthew Brown (2021) provided the earlier transcription. Jeff Fedor (@jfedor, Issues #6 and #10) re-read the letterbook, checked Slater's printed methods and located the incoming correspondence series.
 
-### 1891: Unsolved Macdonald cipher telegram (Scarth to Campbell, 21 March 1891)
-- URL: https://undeciphered.ca/ciphers/macdonald-1891-03-21-lac559790/
-- Date / Byline: Scarth to Campbell (Macdonald Papers), 21 March 1891
-- Key / Status: Unsolved Slater candidate (resists all 25,000 single shifts, Period-2 splits, and known correspondent BASE +/- DAY keys)
-- Archive: LAC MG 26 A (Macdonald Papers), IdNumber 559790 (https://recherche-collection-search.bac-lac.gc.ca/eng/home/record?app=fonandcol&IdNumber=559790)
-- Summary: [UNSOLVED: All 25,000 fixed Slater shifts, Period-2 splits, and correspondent BASE +/- DAY keys failed to yield coherent English in exhaustive single-shift and rotating...
+### 1890: Pauncefote to Stanley: an unidentified five-figure cipher
+- URL: https://undeciphered.ca/ciphers/pauncefote-stanley-1890-apr13/
+- Byline: Sir Julian Pauncefote (Washington, D.C.) to Lord Stanley of Preston (Ottawa) · 13 April 1890
+- Cipher / Key: Unidentified five-figure numeric code; 24 five-digit groups (120 figures).
+- Shelfmark: LAC RG 7 G21, Vol. 49, File 158 pt. 2a, Reel T-201, images 23-24 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/24
+- Summary: The recorder and telegraph form on images 23-24 read 'Apl 13th 1890', with a received date of 13 April and an APR 14 1890 stamp.
+- Key status: Unidentified; 0% key recovery.
+- Raw ciphertext: 30674 68155 68304 91387 55792 11545 01713 84157 39127 47970 03711 62016 68948 67341 50141 02811 18836 51859 24466 9[38]767 48832 96618 38239 11253
+- Verification: The form reads 'Check 120 paid', which confirms 24 five-digit groups. Group 20 reads 9[38]767, with an overwritten second digit, rather than six digits. The recorder and date stamp establish the April date.
+- Notes: The other April paraphrases (images 622-623, Nos. 197-198) concern different telegrams. This wire shares no group with Edwardes's 8 March 1889 five-figure wire; a common code remains unproven.
+- Credit: Jeff Fedor (@jfedor), Issue #5: discovery and transcription from LAC reel T-201. No plaintext located on the reel.
 
-## All 219 Previously Unread Canadian Historical Ciphers (First Modern Readings)
+### 1890: Pauncefote to Stanley: the Canadian fisheries minister is on his way to Washington
+- URL: https://undeciphered.ca/ciphers/pauncefote-stanley-1890-feb22/
+- Byline: Sir Julian Pauncefote, British Minister (Washington, D.C.) to Lord Stanley (Ottawa) · 22 February 1890
+- Cipher / Key: Unidentified six-figure numeric code; 16 groups of six figures.
+- Shelfmark: LAC RG 7 G21, Vol. 49, File 158 pt. 2b, Reel T-201, image 616 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/616
+- Summary: Pauncefote reported that the Canadian fisheries minister was on his way to Washington.
+- Key status: Unidentified; 0% key recovery.
+- Raw ciphertext: 3523[8/5/6]0 421512 466256 686709 652914 101286 435463 457257 309629 661607 541214 103310 736314 204541 251712 532056
+- Archival reading: Your telegram of Saturday. The Canadian Minister of Fisheries who leaves today should arrive in Washington tomorrow.
+- Verification: The scan confirms 309629, 541214 and 103310. The overwritten fifth digit in group one has three possible readings: 8, 5 or 6. No. 194 on image 617 supplies the text.
+- Notes: The first group retains its uncertain fifth digit. The decypher is known, but no numeric key is established.
+- Credit: Jeff Fedor (@jfedor), Issue #5: discovery and transcription from LAC reel T-201. Prior archival text: Governor General's office, decypher No. 194, image 617.
+
+### 1890: Stanley's cipher reply to Pauncefote
+- URL: https://undeciphered.ca/ciphers/stanley-pauncefote-1890-feb24/
+- Byline: Lord Stanley of Preston (Ottawa) to Sir Julian Pauncefote, British Legation (Washington, D.C.) · 24 February 1890
+- Cipher / Key: Unidentified six-figure numeric code; eight handwritten groups.
+- Shelfmark: LAC RG 7 G21, Vol. 49, File 158 pt. 2b, Reel T-201, images 618-619 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/619
+- Summary: The Governor General's recorder and copy of the reply sent to Pauncefote on 24 February 1890 survive on images 618-619.
+- Key status: Unidentified; 0% key recovery.
+- Raw ciphertext: 306774 4[79]3[53]5[74] 858955 756050 29[17]849 824681 428230 963544
+- Verification: Scan checks support 306774 and 756050. Group five reads 29[17]849; the second group retains disputed digits.
+- Notes: The faint form has small pen marks and ambiguous digits. Brackets record alternatives within a single digit position. Neither the plaintext nor the key is known.
+- Credit: Jeff Fedor (@jfedor), Issue #5: discovery and transcription from LAC reel T-201. No plaintext located on the reel.
+
+The 1942 Kovach letter remains a 92% partial reading; see its record in the next section.
+
+## All 221 First Modern Readings and Key Reconstructions
 
 ### 1744: Governor Beauharnois's decoy columns and 317 missing Québec men
 - URL: https://undeciphered.ca/ciphers/beauharnois-1744/
@@ -1274,6 +1368,18 @@ Verification Note: Readers and researchers should verify every ciphertext and re
 - Summary: Two Cipher Book #5 wires disguise Surratt as "sure rat" as Washington tracks rumours of his return south.
 - Decoded Excerpt: 21 Oct. (Washington, for P. H. Sheridan): There is reason to believe that [Surratt] reached this vicinity a few days ago but he is not yet identified. Please send all the particulars you can obtain concerning him and his purposes, also...
 
+### 1865: Cipher Book No. 4 wire to Grant: Dana reports intelligence from Thompson and Tucker's Canada circle
+- URL: https://undeciphered.ca/ciphers/W7-HUNT-9204-E2/
+- Byline: Charles A. Dana, Assistant Secretary of War (Washington, D.C.) to Lt. Gen. Ulysses S. Grant, City Point (via S. H. Beckwith) · 1865-03-21
+- Cipher / Key: War Department Cipher Book No. 4 (U.S. Military Telegraph route cipher). Stager's register, mssEC 36, p. [325], records its issue to S. H. Beckwith on 9 March 1865. Harriet = 11 a.m.; Chapin = 21st; Baldwin = 11th; Bladder = lieutenant general; horse, Pork, Elk = period; bear, bitch = comma; Lousy = communication; thumb = rebel; Garter = Canada; whines = whence; transports = arrived; punish = inform; vixen = -tion; pimple = had been / has been; toppled = received; Hoax, Hidalgo = Richmond; tooth = to the; waste = unite; Jockey(s) = army / armies; Dutch = Lee; Drug = Johnston; squall = point; duplicates = Lee's; rasp = leave; up = signed; Belgium = C. A. Dana. 'age ants' is a phonetic rendering of agents; 'very warm' is padding.
+- Shelfmark: mssEC 19, Page 310, entry 2 (pointer 9204) | Source: https://hdl.huntington.org/digital/collection/p16003coll11/id/9204
+- Summary: Jeff Fedor completed the reading of Dana's report on the Confederate agents in Canada and reconstructed 461 words of War Department Cipher Book No. 4.
+- Reading status: 100% decoded.
+- Decoded excerpt: War Department, Washington, D.C., March 21, 1865. Lieutenant-General Grant: A person in confidential communication with Thompson and Tucker, the rebel agents in Canada, whence he has just arrived, reports that information had been received by them from Richmond to the 11th instant. It had been determined to unite the armies of Lee and Johnston, but at what point was still undecided. It was expected, but not yet absolutely resolved, that Lee's army would leave Richmond for the purpose. C. A. DANA.
+- Verification: Jeff Fedor reconstructed 461 Book No. 4 words from 42 printed witnesses in the Official Records and the Huntington sent ledgers mssEC 18/19 (Issue #2), including 157 words attested in at least two wires. The printed dispatch in Official Records, Series I, Vol. 46, Part III, p. 62 supplies the complete reading of the coded message. W. F. Friedman, Lectures on Introduction to Cryptology IV, NSA Technical Journal (Winter 1961), pp. 39-41, Figs. 4-7, independently confirms the book and punctuation values. On pointer 9204 the clerk struck through 'joined'; transports means 'arrived'.
+- Notes: The complete reading applies to this Canadian-linked dispatch. Jeff's other 41 printed witnesses are linked in Issue #2 as codebook evidence, rather than imported as Canadian records. The reconstruction distinguishes single-witness readings from repeated attestations. In wire #29 (pointer 9215), 'Lees large vista' reads 'Leesburg to-morrow': large = burg. Friedman's Fig. 5 line indicators include Bedstead / League, Lesson, Billiards, Library, and Bliss / Linen. Issue #1 records the earlier 65% milestone; Issue #2 supersedes those provisional values.
+- Credit: Full reading and Book No. 4 reconstruction by Jeff Fedor (@jfedor, Issues #1 and #2). Printed plaintext: Official Records, Series I, Vol. 46, Part III, p. 62. Initial partial reading and book identification: Undeciphered.ca. Ledger transcription: Decoding the Civil War volunteers; prior cipher-class notes: NoAutopilot/cipher-lab.
+
 ### 1866: Arrest and Prisoner Security Order: Northern Border (1866)
 - URL: https://undeciphered.ca/ciphers/HUNT-RAW-10085-E2/
 - Byline: War Department Cipher Office, Washington, D.C. to Spunky Spark Terry Horace · 1866-02-03
@@ -1490,13 +1596,28 @@ Verification Note: Readers and researchers should verify every ciphertext and re
 - Summary: During tense 1890 Washington negotiations over U.S. seizures of British Columbia sealing vessels in the Bering Sea, Macdonald cabled Marine and Fisheries Minister Charles...
 - Decoded Excerpt: Council wish to impress [upon] [representatives?] their desire to adhere as closely as possible to the lines of our proposal.
 
-### 1891: Companion to an unsolved 1891 election-fund wire: Scarth's unglossed Slater +3436 telegram to Joseph Pope
+### 1891: Scarth's election-fund telegram forwarded to Joseph Pope: Slater +3436
 - URL: https://undeciphered.ca/ciphers/scarth-pope-1891-mar20-lac520695/
 - Byline: William Bain Scarth via G. H. Campbell (Toronto) to Joseph Pope, Private Secretary to Sir John A. Macdonald (Ottawa) · 20 March 1891
-- Cipher / Key: Slater shift +3436 (decode = cipher index + (3456 - 20) mod 25000); verified exact across all enciphered tokens.
-- Shelfmark: LAC MG 26 A, Vol. 499, Reel C-1807, pp. 250604-250606 (IdNumber 520695, ecopy e008636862) | Source: https://recherche-collection-search.bac-lac.gc.ca/eng/home/record?app=fonandcol&IdNumber=520695
-- Summary: Sent fifteen days after Macdonald's final federal election victory of 5 March 1891, G. H. Campbell in Toronto forwarded this unglossed Slater +3436 message from Manitoba...
-- Decoded Excerpt: You must raise some subscription Ottawa for [campaign/election] fund, wire me [details/answer] today, use Joseph Pope's cypher.
+- Cipher / Key: Slater +3436 = +(3456 - 20), modulo 25000. Munch, ravishing and crone map exactly to Raise, Subscription and For. 'fund' and 'defence' are plain. The word debate/debated is affected by overlapping ink; replenishing maps to Tobacco, not 'today'.
+- Shelfmark: LAC MG 26 A, Vol. 499, reel C-1807, pp. 250604-250606 (IdNumber 520695; e008636862, e008636863, e008636864) | Source: https://recherche-collection-search.bac-lac.gc.ca/eng/home/record?app=fonandcol&IdNumber=520695
+- Summary: G. H. Campbell forwarded Scarth's coded request for funds. Pope's reply and Jeff Fedor's printed-codebook checks clarify the reading.
+- Decoded excerpt: Pope's confirming plaintext (p. 501): You must raise some subscription [in] Ottawa for defence [the word "defence" reads Garland]. Wire me funds today. [The exact codeword alignment of the last clause in the incoming telegram remains uncertain.]
+- Verification: Printed Slater 1888 and 1890 rows: munch 14817 + 3436 = 18253 Raise; ravishing 18384 + 3436 = 21820 Subscription; crone 05894 + 3436 = 09330 For. Debate 06212 + 3436 = 09648 Functionary; debated 06213 + 3436 = 09649 Fund. The final letter lies under the descender of 'fund' on e008636862. Replenishing 19049 + 3436 = 22485 Tobacco in both editions (To = 22484). Defence 06339 + 3436 = 09775 Garland, which agrees with Pope's note. The companion LAC 559790 uses a distinct, fully recovered Tupper key.
+- Notes: Pope's letter (LAC 559792, e008466426) confirms the message's sense, not a word-for-word mechanical solution of the incoming copy. The order of 'fund defence' on the form and the last clause should not be silently regularized. Page 250605 (e008636863) records Campbell's request for interpretation; p. 250606 (e008636864) is docketed '20 Mch / 1891' and 'See L B^k p 501'.
+- Credit: Initial +3436 key recovery: Undeciphered.ca. Jeff Fedor (@jfedor, Issue #3) checked both printed Slater editions and found Pope's contemporary confirmation at LAC 559792, p. 501.
+
+### 1891: Pope to J. Stewart Tupper: Scarth's election-fund telegram in Tupper's Slater cipher
+- URL: https://undeciphered.ca/ciphers/macdonald-1891-03-21-lac559790/
+- Byline: Joseph Pope to J. Stewart Tupper, c/o Sir Thomas Galt, Toronto · 21 March 1891
+- Cipher / Key: Slater's Telegraphic Code, J. S. Tupper day-key: decode = cipher index - 1836 = -(1815 + 21), modulo 25000. Schooled 20089 -> Raise 18253; Weekly 23656 -> Subscription 21820; Junket 12570 -> Here 10734; Illimitable 11166 -> For 09330; Incessantly 11485 -> Fund 09649. The words 'begins', 'ends', and 'defence' are plain, as are the other uncoded words.
+- Shelfmark: LAC MG 26 A, Vol. 530, p. 500, reel C-36 (IdNumber 559790, e008466425) | Source: https://recherche-collection-search.bac-lac.gc.ca/eng/home/record?app=fonandcol&IdNumber=559790
+- Summary: Jeff Fedor recovered all five coded words with Tupper's day-key and identified the letterbook copy as Pope's outgoing message.
+- Reading status: 100% decoded.
+- Decoded excerpt: You must raise some subscription here for defence. Wire me fund today.
+- Verification: Both Slater editions (1888 and 1890) agree on all ten printed rows. Across 30 cipher/plain candidate pairs there are 26 distinct shifts; 25 give one hit and only -1836 gives all five. The base 1815 also occurs in Tupper's 7 and 14 February 1891 wires (1822 and 1801). Pope's confirming letter to Campbell on p. 501 (LAC 559792, e008466426) reads: 'You must raise some subscription [in] Ottawa for defence [the word "defence" reads Garland] Wire me funds today'. The docket e008636864 reads '20 Mch / 1891' and 'See L B^k p 501'.
+- Notes: The LAC copy is a low-resolution image. The hooked capital J, the letters of Junket, the printed codebook rows and Pope's own confirming letter agree. Both editions print Morrow at 14703. OCR lists may shift individual rows; use the printed pages. The uncoded deletion after 'as follows' remains illegible. The companion LAC 520695 uses Scarth's distinct +3436 key.
+- Credit: Full solve and archival correction by Jeff Fedor (@jfedor, Issue #3). Matthew Brown (2021) provided the earlier transcription. Joseph Pope's letterbook, p. 501 (LAC 559792), confirms the reading.
 
 ### 1898: Two French islands named St. Pierre: Halifax checks a war scare
 - URL: https://undeciphered.ca/ciphers/jones-1898/
@@ -1796,8 +1917,25 @@ Verification Note: Readers and researchers should verify every ciphertext and re
 
 ### 1942: The Hamilton wartime cipher J. Edgar Hoover's FBI lab refused to crack
 - URL: https://undeciphered.ca/ciphers/kovach-hamilton-fbi-1942-04-10/
-- Byline: Paul Kovach (244 James St. N., Hamilton, ON) to FBI Director J. Edgar Hoover · 10 April 1942 | Route: Hamilton, ON → Washington, D.C.
+- Byline: Paul Kovach (244 James St. N., Hamilton, ON) to FBI Director J. Edgar Hoover · 10 April 1942
 - Cipher / Key: Custom numeric monoalphabetic substitution (23/26 letters in triples) + homophonic I (100/200/300/900) + fraction doublers (1/2, 1/3) + single-digit word shorthands (6=IF, 8=TO)
-- Shelfmark: FBI Headquarters File 80-612-73 (Cryptography 080-HQ-612), frames n218-n220 (pp. 219-221) | Source: https://archive.org/details/Cryptography080HQ612/page/n219/mode/2up
+- Shelfmark: FBI Headquarters File `80-612-73` (*Cryptography 080-HQ-612*), frames `n218-n220` (pp. 219-221) | Source: https://archive.org/details/Cryptography080HQ612/page/n219/mode/2up
 - Summary: A Hamilton, Ontario man writes to J. Edgar Hoover in a homemade numeric cipher asking for a wartime job as an FBI detective.
-- Decoded Excerpt: Dear Sir. On doubt I write. you the few line to ask you[0]. If [0]you could give me any position, probably, to learn for detective All you got to do Mr. Hoover to teach me for the American Fox Trot and the Two Step [9]. If you have [2]...
+- Reading status: 92% decoded.
+- Decoded excerpt: Dear Sir. On doubt I write. you the few line to ask you[0]. If [0]you could give me any position, probably, to learn for detective All you got to do Mr. Hoover to teach me for the American Fox Trot and the Two Step [9]. If you have [2]. won't [obscured]n me, but no chance. I'll [4] appreciate if I can hear from you soon [1:as?] you read them. If you please. Good bye. Yours very truly, Paul Kovach
+- Verification: Hoover's reply of 30 April 1942 on n218 confirms that the FBI Technical Laboratory did not analyze the cipher. Prabal Gupta's base decode uses 71 word-groups (224/225 letter/doubler tokens exact), 23 letters in triples and shorthands 6=IF (4/4) and 8=TO (3/3). Jeff Fedor confirmed page 2 (n220) is upright while the FBI stamps are inverted. The preceding 35777552 is intact. The hole covers approximately two digit pitches and 5752885, is intact to its right. Pairing from the right gives [?5]|75|28|85 = '?n me,'. The possible first pairs are 15=H, 35=W, 75=N, 85=E, 95=B, with the documented within-triple slips. None gives a unique reading.
+- Notes: The scan constrains the missing material to 1-2 leading digits; [obscured]n me, remains bracketed. The ink at x=845..863 belongs to the visible first 5 of 5752885,; only x=822..836 is a separate clipped stroke tip. That tip does not exclude 7 or 1 by shape. The tokens 9 and 2 and the 0 after 'you' immediately precede periods; 0 also occurs before 'you' at the next sentence start. The 4 and 1 occur mid-sentence. Separators or one-off shorthands are possible; none is established. The base reading records adjacent-key slips: 93 for 95 in DAUCT (doubt), 75 for 77 in FNR (for), and 95 for 93 in BHONCE (chance). Kovach dropped a digit in 937731[2]86 (could) and used phonetic spellings such as 'prabably', 'lean', 'detecive', 'Hooer', 'Amarican', 'appresiate' and 'biy'.
+- Credit: Base 92% decode by Prabal Gupta (2026). Jeff Fedor (@jfedor, Issue #12) verified the punch-hole geometry, candidate set and single-digit contexts without advancing the percentage.
+
+## Verified codebook correction
+
+### 1895: Unmasking Ottawa's 'McGee Cipher': Bowell summons Tupper from London
+- URL: https://undeciphered.ca/ciphers/bowell-tupper-1895-dec02/
+- Byline: PM Sir Mackenzie Bowell (Ottawa) to Sir Charles Tupper (London), 2 December 1895
+- Cipher / Key: Slater +2002 (decode -2002; identifies the 'McGee Cipher' named for Privy Council Clerk John J. McGee)
+- Shelfmark: LAC MG 26 F (Tupper Papers), Reel C-3206, p. 25 (#5248-5249) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c3206/25
+- Summary: Fast line. Come out to consult. Get all information possible.
+- Decoded excerpt: Fast line. Come out to consult. Get all information possible.
+- Verification: The Commercial Cable form (C-3206, frame 25) is headed [MCGEE CIPHER] and has a contemporary pencil reading. All 11 printed Slater 1888 indices were checked: REGARDING 18769 gives Pliers at -2002 and is the unglossed checkword; HOARDED 10843 -> 08841 Fast; OBLIQUE 15341 -> 13339 Line; DESCENDANT 06624 -> 04622 Come; PROSTITUTED 17680 -> 15678 Out; HONDURAS 24486 -> 22484 To; DISTILLER (07272 - 2002 = 05270) -> Consult; INKY 11907 -> 09905 Get; BONDSMAN 02777 -> 00775 All; MANDARIN 13831 -> 11829 Information; RENTABLE 18998 -> 16996 Possible. Consult is on leaf n71 (printed header 14); Distiller on n91 (header 19). All ten message words match the pencil gloss.
+- Notes: Contemporary handwritten decode appears above the printed cablegram lines; published in Tupper's Life and Letters Vol. II p. 187 (noted in pencil on form).
+- Credit: Jeff Fedor (@jfedor, Issue #11) verified the 1888 printed codebook rows; initial -2002 identification by Undeciphered.ca.

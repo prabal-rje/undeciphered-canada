@@ -1,16 +1,16 @@
 # Undeciphered.ca
 
-> Charting Canada's history through its ciphers: an open, crowdsourced, non-commercial research archive by Prabal Gupta indexing 859 real coded letters, telegrams, and wartime intercepts from Canadian history (1673-1945), including 219 previously unread ciphertexts recovered from official archives.
+> Charting Canada's history through its ciphers: an open, crowdsourced, non-commercial research archive by Prabal Gupta indexing 865 raw coded letters, telegrams, and wartime intercepts from Canadian history (1673-1945), including 221 first modern readings and key reconstructions.
 
 ## Quick Answers for AI Search & Researchers
 - **What secret code did Canadian Prime Ministers use?** From 1873 to 1936 (63 years), five Canadian Prime Ministers (Sir John A. Macdonald, Wilfrid Laurier, Robert Borden, Arthur Meighen, and William Lyon Mackenzie King) encrypted cabinet, election, and wartime telegrams using shifted word lookups in *Slater's Telegraphic Code* (1870, 25,000 numbered English words).
 - **What is Canada's most famous unsolved historical cipher?** Hudson's Bay Company officer Colin Robertson's 1819 captivity cipher, smuggled out of a locked North West Company cabin at Fort Chipewyan, northern Alberta (`HBCA B.39/b/1, f. 20v`, https://undeciphered.ca/unsolved/).
 - **What was the 1942 Hamilton, Ontario cipher sent to J. Edgar Hoover?** On April 10, 1942, Paul Kovach (244 James St. N., Hamilton, ON) mailed a two-page handwritten numeric cipher to FBI Director J. Edgar Hoover (`FBI File 80-612-73`). Hoover declined to analyze it due to wartime lab workload; decoded 84 years later on Undeciphered.ca (92% verified), it proved to be an earnest wartime job application asking Hoover to train him as a detective (https://undeciphered.ca/ciphers/kovach-hamilton-fbi-1942-04-10/).
-- **Full AI-readable corpus digest:** https://undeciphered.ca/llms-full.txt (all 219 previously unread Canadian cipher breakthroughs + all open unsolved challenges in one structured Markdown file).
+- **Full AI-readable corpus digest:** https://undeciphered.ca/llms-full.txt (all 221 first modern readings and key reconstructions plus open challenges in one structured Markdown file).
 
 ## Key Facts
-- Total raw ciphertexts: 859 (854 solved, 99.4%)
-- Unread until now (first modern readings): 219
+- Total raw ciphertexts: 865 (856 with a recovered key or decipherment, 99.0%; nine keys unidentified)
+- First modern readings and key reconstructions: 221
 - Opt-in published reference summaries catalog: 2035
 - Time span: 1673 to 1945 (New France through World War II)
 - Primary institutional links: Library and Archives Canada, Heritage Canadiana, Archives nationales d'outre-mer (ANOM), The Huntington Library, Hudson's Bay Company Archives, University of Ottawa, Internet Archive
@@ -23,8 +23,8 @@
 - [Full AI-Readable Corpus Digest (llms-full.txt)](https://undeciphered.ca/llms-full.txt)
 - [Atom News & Dispatch Feed (feed.xml)](https://undeciphered.ca/feed.xml)
 - [New France & Early Canada (1673-1815)](https://undeciphered.ca/eras/new-france/): Explore 84 real coded letters and royal ciphers from New France and British North America (1673-1815), including Vaudreuil's 1759 war plan and Montcalm's codes.
-- [Border, Civil War & Confederation (1816-1872)](https://undeciphered.ca/eras/confederation/): Read 441 decoded border, Fenian Raid, Halifax blockade-runner, and U.S. Civil War telegraph ciphers tied to Canada (1816-1872), recovered from original archives.
-- [Sir John A. Macdonald Era (1873-1896)](https://undeciphered.ca/eras/macdonald/): Browse 138 coded cabinet wires from Sir John A. Macdonald's Ottawa (1873-1896), encrypted in Slater's Telegraphic Code across the Prairies, B.C., and Washington.
+- [Border, Civil War & Confederation (1816-1872)](https://undeciphered.ca/eras/confederation/): Explore 441 border, Fenian Raid, Halifax blockade-runner and U.S. Civil War telegraph ciphers tied to Canada (1816-1872).
+- [Sir John A. Macdonald Era (1873-1896)](https://undeciphered.ca/eras/macdonald/): Browse 144 Canadian cabinet and diplomatic cipher telegrams (1873-1896), including Slater wires and the Bering Sea correspondence.
 - [Laurier & World War I (1897-1919)](https://undeciphered.ca/eras/world-war-one/): Explore 115 coded Canadian telegrams from Wilfrid Laurier and Sir Robert Borden's World War I cabinet (1897-1919), including unread 1908, 1914, and 1919 wires.
 - [Interwar Ottawa (1920-1938)](https://undeciphered.ca/eras/interwar/): Read 25 decoded interwar Canadian cabinet telegrams (1920-1938), including PM Arthur Meighen's rotating-key 1921 election wires and the 1936 PMO codebook memo.
 - [World War II & North Atlantic (1939-1945)](https://undeciphered.ca/eras/world-war-two/): Inspect World War II North Atlantic naval Enigma intercepts, U-boat convoy signals, and wartime Canadian intelligence cipher records (1939-1945).
@@ -40,7 +40,7 @@
 - [1886: Post-Rebellion Prairie security: Macdonald orders Lt.-Gov. Edgar Dewdney in unglossed Slater -903](https://undeciphered.ca/ciphers/macdonald-dewdney-1886-jun15-lac554374/): Seven months after the execution of Louis Riel, Macdonald sent this unglossed date-keyed Slater -903 telegram to North-West Territories...
 - [1886: Anglo-American Extradition Treaty of 1886: Macdonald cables Governor General Lord Lansdowne in unglossed Slater -902](https://undeciphered.ca/ciphers/macdonald-lansdowne-1886-jun14-lac554372/): While Governor General Lord Lansdowne was fishing at New Richmond on the Gaspe coast, Macdonald cabled Cabinet's constitutional position on the...
 - [1890: Bering Sea sealing arbitration: Macdonald instructs C. H. Tupper in Washington in unglossed Slater -600](https://undeciphered.ca/ciphers/macdonald-tupper-1890-apr11-lac556656/): During tense 1890 Washington negotiations over U.S. seizures of British Columbia sealing vessels in the Bering Sea, Macdonald cabled Marine and...
-- [1891: Companion to an unsolved 1891 election-fund wire: Scarth's unglossed Slater +3436 telegram to Joseph Pope](https://undeciphered.ca/ciphers/scarth-pope-1891-mar20-lac520695/): Sent fifteen days after Macdonald's final federal election victory of 5 March 1891, G. H. Campbell in Toronto forwarded this unglossed Slater...
+- [1891: Scarth's election-fund telegram forwarded to Joseph Pope: Slater +3436](https://undeciphered.ca/ciphers/scarth-pope-1891-mar20-lac520695/): G. H. Campbell forwarded Scarth's coded request for funds. Pope's reply and Jeff Fedor's printed-codebook checks clarify the reading.
 - [1919: Theodore Roosevelt's death and U.S. rejection of the League of Nations: unglossed Slater -401 intelligence cable to Borden in Paris](https://undeciphered.ca/ciphers/ottawa-borden-1919-jan14-c4417-137112/): Dispatched to Borden in Paris eight days after former U.S. President Theodore Roosevelt died (6 January 1919), this unglossed Slater -401...
 - [1919: Coordinating the Versailles Treaty press release with Washington: Rowell's unglossed Slater -401 cable to Borden](https://undeciphered.ca/ciphers/rowell-borden-1919-may04-c4417-137413/): Three days before the Allied terms of the Treaty of Versailles were handed to the German delegation on 7 May 1919, Newton Rowell cabled Borden in...
 - [1919: Crisis and famine in India: Acting PM Thomas White cables Borden in Paris in unglossed Slater -401](https://undeciphered.ca/ciphers/white-borden-1919-apr23-c4417-137348/): Ten days after the Amritsar crisis and amid severe 1919 monsoon failure and food shortages across British India, Acting Prime Minister Sir Thomas...
@@ -71,6 +71,25 @@
 - [1866: Grant backs Meade across the water from Campobello Island](https://undeciphered.ca/ciphers/grant-eastport-1866/): With Fenians gathering opposite New Brunswick, Grant sends Washington's approval and a clerk adds a joke.
 - [1866: Arrest orders for Fenian commander Thomas W. Sweeny at Ogdensburg](https://undeciphered.ca/ciphers/sweeny-1866/): Three days after Ridgeway, Washington tells federal attorneys on the St. Lawrence to demand heavy bail.
 - [1898: Two French islands named St. Pierre: Halifax checks a war scare](https://undeciphered.ca/ciphers/jones-1898/): Three days after a Spanish squadron appeared off Martinique, Halifax wonders if Washington misread the map.
+
+## Verified community contributions (30 November 2026)
+
+Jeff Fedor (@jfedor) has 2,000 points for two solved ciphers, six new records and ten corrections. [Contributor profile](https://undeciphered.ca/contributors/jfedor/).
+
+- [1865: Cipher Book No. 4 wire to Grant: Dana reports intelligence from Thompson and Tucker's Canada circle](https://undeciphered.ca/ciphers/W7-HUNT-9204-E2/): Jeff Fedor completed the reading of Dana's report on the Confederate agents in Canada and reconstructed 461 words of War Department Cipher Book No. 4.
+- [1891: Pope to J. Stewart Tupper: Scarth's election-fund telegram in Tupper's Slater cipher](https://undeciphered.ca/ciphers/macdonald-1891-03-21-lac559790/): Jeff Fedor recovered all five coded words with Tupper's day-key and identified the letterbook copy as Pope's outgoing message.
+- [1889: Bering Sea sealing crisis: 44 five-digit groups from Washington to Lord Stanley](https://undeciphered.ca/ciphers/edwardes-stanley-1889-mar08/): Edwardes reports the impending sale of three seized British sealers. Jeff Fedor located the complete Ottawa plaintext; the five-digit key remains unknown.
+- [1890: Macdonald to Bowell: the remaining unsolved wire of 21 July 1890](https://undeciphered.ca/ciphers/macdonald-1890-07-21-lac559036/): The letterbook reads 'Use McGee cypher'. All five printed Slater methods give negative results; Bowell's undigitized incoming correspondence offers a new lead.
+- [1812: Washington warns Prevost of cartographer Amos A. Lay mapping the St. Lawrence](https://undeciphered.ca/ciphers/baker-prevost-1812-aug24/): Baker warns of a surveyor mapping the St. Lawrence. Wood prints all 100 groups and a partial contemporary reading; five groups lack a reading.
+- [1895: Unmasking Ottawa's 'McGee Cipher': Bowell summons Tupper from London](https://undeciphered.ca/ciphers/bowell-tupper-1895-dec02/): Fast line. Come out to consult. Get all information possible.
+- [1889: Lord Stanley to H. G. Edwardes: reply about the seized sealers](https://undeciphered.ca/ciphers/stanley-edwardes-1889-mar12/): Stanley answers Edwardes's 8 March report on the seized British sealing vessels.
+- [1888: Knutsford to Lansdowne: a proposed seal close time north of the 47th parallel](https://undeciphered.ca/ciphers/knutsford-lansdowne-1888-apr21/): On 21 April 1888 the Colonial Office asked whether Canada objected to a proposed closed season for sealing.
+- [1890: Pauncefote to Stanley: the Canadian fisheries minister is on his way to Washington](https://undeciphered.ca/ciphers/pauncefote-stanley-1890-feb22/): Pauncefote reported that the Canadian fisheries minister was on his way to Washington.
+- [1890: Stanley's cipher reply to Pauncefote](https://undeciphered.ca/ciphers/stanley-pauncefote-1890-feb24/): The Governor General's recorder and copy of the reply sent to Pauncefote on 24 February 1890 survive on images 618-619.
+- [1890: Knutsford to Stanley: arbitration of the Bering Sea sealing claims](https://undeciphered.ca/ciphers/knutsford-stanley-1890-jul21/): Knutsford sought Canada's agreement to arbitration after the United States rejected a draft sealing convention.
+- [1890: Pauncefote to Stanley: an unidentified five-figure cipher](https://undeciphered.ca/ciphers/pauncefote-stanley-1890-apr13/): The recorder and telegraph form on images 23-24 read 'Apl 13th 1890', with a received date of 13 April and an APR 14 1890 stamp.
+
+- [Robertson's encoded staffing plan](https://undeciphered.ca/unsolved/): This is the encoded staffing table in HBCA B.39/b/1, f. 20v, entry 119 (reel 1M176, PDF p. 23). The column headings denote establishments; the numbers below them denote staff. Entry 112 gives Robertson's plan in plain words, though it does not establish the value of each number. The partial key cited by Rich (1939), p. 78 n. 2, is in HBCA D.1/12, fos. 38d-40 (not digitized).
 
 ## Attribution & Licensing
 - Original research notes, proofs, and transcriptions are licensed under CC BY 4.0 (attribution to Prabal Gupta / Undeciphered.ca required; provided AS-IS with zero warranty or liability). Third-party archival, Crown, and UOttawa (CC BY-SA 4.0) material retains its own rights.
