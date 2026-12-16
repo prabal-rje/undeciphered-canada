@@ -1,17 +1,34 @@
 # Undeciphered.ca
 
-**Charting Canada's history through its ciphers (1673-1945).**
-
-Live site: [https://undeciphered.ca](https://undeciphered.ca)
-
-`Undeciphered.ca` is an independent, non-commercial historical cryptography project maintained by **Prabal Gupta**. It indexes **865** raw Canadian historical ciphertexts. Of these, **856** have a recovered key or decipherment (including partial readings), with nine keys still unidentified. The corpus includes **221** first modern readings and key reconstructions, plus an opt-in catalog of **2,035** published summaries.
+[Undeciphered.ca](https://undeciphered.ca) charts Canada's history through **865** coded letters, telegrams and wartime intercepts from 1673 to 1945.
+Try an [unsolved Canadian cipher](https://undeciphered.ca/unsolved/) with [Cipher Lab](https://prabal.ca/cipher-lab) and get public credit for a verified solution.
 
 ## Contents
 
+- [Solve a cipher with Cipher Lab](#solve-a-cipher-with-cipher-lab)
+- [About the archive](#about-the-archive)
 - [Research disclaimer](#important-disclaimer-for-readers--researchers)
 - [Contributing](#contributing-ciphertexts-keys--solutions-issues-only-no-code-prs)
 - [Citation and license](#citation--license)
 - [Rights and takedowns](#rights-attribution--takedowns)
+
+## Solve a cipher with Cipher Lab
+
+1. Choose an [open challenge](https://undeciphered.ca/contribute/#challenges) and copy the original ciphertext. Check the groups and leading zeros against the manuscript.
+2. Try the [Cipher Lab browser preview](https://prabal.ca/cipher-lab-solver/) or run the [open-source Python solver](https://github.com/prabal-rje/cipher-lab-solver). AI agents can follow [SKILL.md](https://github.com/prabal-rje/cipher-lab-solver/blob/main/SKILL.md).
+3. [Submit a reading](https://github.com/prabal-rje/undeciphered-canada/issues/new?template=cipher-solve.yml) with your key, steps and archival evidence. See the [verification guide](CONTRIBUTING.md#try-solving-with-cipher-lab).
+
+We give verified solvers permanent public credit on the cipher record and the [community leaderboard](https://undeciphered.ca/contribute/#leaderboard).
+
+[Back to top](#undecipheredca)
+
+## About the archive
+
+**Prabal Gupta** maintains this independent, non-commercial historical cryptography project.
+Of the 865 raw Canadian ciphertexts, **856** have a recovered key or decipherment, including partial readings. Nine keys remain unidentified.
+The corpus includes **221** first modern readings and key reconstructions, plus an opt-in catalog of **2,035** published summaries.
+
+[Back to top](#undecipheredca)
 
 ## Important Disclaimer for Readers & Researchers
 

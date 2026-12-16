@@ -33,7 +33,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&family=Libre+Franklin:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/editorial-page.css?v=6" />
+  <link rel="stylesheet" href="/assets/editorial-page.css?v=8" />
   <script>
 (function(){
   try {
@@ -42,7 +42,7 @@
   } catch(e){}
 })();
 </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Undeciphered.ca","item":"https://undeciphered.ca/"},{"@type":"ListItem","position":2,"name":"World War II & North Atlantic (1939-1945)","item":"https://undeciphered.ca/eras/world-war-two/"},{"@type":"ListItem","position":3,"name":"The Hamilton wartime cipher J. Edgar Hoover's FBI lab refused to crack","item":"https://undeciphered.ca/ciphers/kovach-hamilton-fbi-1942-04-10/"}]},{"@type":["Article","ArchiveComponent"],"@id":"https://undeciphered.ca/ciphers/kovach-hamilton-fbi-1942-04-10/#record","mainEntityOfPage":"https://undeciphered.ca/ciphers/kovach-hamilton-fbi-1942-04-10/","headline":"The Hamilton wartime cipher J. Edgar Hoover's FBI lab refused to crack","name":"The Hamilton wartime cipher J. Edgar Hoover's FBI lab refused to crack","description":"10 April 1942 Canadian cipher: A Hamilton, Ontario man writes to J. Edgar Hoover in a homemade numeric cipher asking for a wartime job as an FBI detective.","image":"https://undeciphered.ca/og/kovach-hamilton-fbi-1942-04-10.jpg","dateModified":"2026-11-30","datePublished":"2026-11-24","inLanguage":"en-CA","author":{"@type":"Person","@id":"https://prabal.ca/#author","name":"Prabal Gupta","url":"https://prabal.ca/"},"publisher":{"@type":"Organization","name":"Undeciphered.ca","url":"https://undeciphered.ca/"},"isPartOf":{"@id":"https://undeciphered.ca/#dataset"},"temporalCoverage":"1942","holdingArchive":{"@type":"ArchiveOrganization","name":"Federal Bureau of Investigation / Internet Archive","url":"https://archive.org/details/Cryptography080HQ612/page/n219/mode/2up"},"contributor":{"@type":"Person","name":"Jeff Fedor","url":"https://undeciphered.ca/contributors/jfedor/","sameAs":"https://github.com/jfedor"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Undeciphered.ca","item":"https://undeciphered.ca/"},{"@type":"ListItem","position":2,"name":"World War II & North Atlantic (1939-1945)","item":"https://undeciphered.ca/eras/world-war-two/"},{"@type":"ListItem","position":3,"name":"The Hamilton wartime cipher J. Edgar Hoover's FBI lab refused to crack","item":"https://undeciphered.ca/ciphers/kovach-hamilton-fbi-1942-04-10/"}]},{"@type":["Article","ArchiveComponent"],"@id":"https://undeciphered.ca/ciphers/kovach-hamilton-fbi-1942-04-10/#record","mainEntityOfPage":"https://undeciphered.ca/ciphers/kovach-hamilton-fbi-1942-04-10/","headline":"The Hamilton wartime cipher J. Edgar Hoover's FBI lab refused to crack","name":"The Hamilton wartime cipher J. Edgar Hoover's FBI lab refused to crack","description":"10 April 1942 Canadian cipher: A Hamilton, Ontario man writes to J. Edgar Hoover in a homemade numeric cipher asking for a wartime job as an FBI detective.","image":"https://undeciphered.ca/og/kovach-hamilton-fbi-1942-04-10.jpg","dateModified":"2026-12-16","datePublished":"2026-11-24","inLanguage":"en-CA","author":{"@type":"Person","@id":"https://prabal.ca/#author","name":"Prabal Gupta","url":"https://prabal.ca/"},"publisher":{"@type":"Organization","name":"Undeciphered.ca","url":"https://undeciphered.ca/"},"isPartOf":{"@id":"https://undeciphered.ca/#dataset"},"temporalCoverage":"1942","holdingArchive":{"@type":"ArchiveOrganization","name":"Federal Bureau of Investigation / Internet Archive","url":"https://archive.org/details/Cryptography080HQ612/page/n219/mode/2up"},"contributor":{"@type":"Person","name":"Jeff Fedor","url":"https://undeciphered.ca/contributors/jfedor/","sameAs":"https://github.com/jfedor"},"mentions":{"@type":"SoftwareApplication","@id":"https://prabal.ca/cipher-lab-solver/","name":"Cipher Lab","url":"https://prabal.ca/cipher-lab"},"potentialAction":[{"@type":"UseAction","name":"Try solving this cipher with Cipher Lab","instrument":{"@id":"https://prabal.ca/cipher-lab-solver/"},"target":"https://prabal.ca/cipher-lab-solver/"},{"@type":"WriteAction","name":"Submit a reading for verification and public credit","target":"https://github.com/prabal-rje/undeciphered-canada/issues/new?template=cipher-solve.yml&title=%5BSolve%5D+kovach-hamilton-fbi-1942-04-10%3A+1942+The+Hamilton+wartime+cipher+J.+Edgar+Hoover%27s+FBI+lab...&cipher_id=kovach-hamilton-fbi-1942-04-10"}]}]}</script>
 </head>
 <body>
   <div class="photo-backdrop" aria-hidden="true">
@@ -93,7 +93,15 @@
   </div>
   <section class="card"><h2>Historical context</h2><p class="context-copy">On 10 April 1942, Paul Kovach of 244 James Street North, Hamilton, Ontario (address of the Niagara Lunch in 1942 Hamilton directories) mailed a two-page handwritten numeric cipher letter directly to FBI Director J. Edgar Hoover. Stamped &#x27;RECEIVED APR 13 1942 TECHNICAL LABORATORY F.B.I.&#x27;, the cipher went unread: in his 30 April 1942 reply (File 80-612-73, frame n218), Hoover declined to analyze it, citing &#x27;the great amount of current investigations presently before the Bureau and the limited amount of personnel in its Technical Laboratory.&#x27; Cryptanalysis recovers Kovach&#x27;s entire structured two-digit substitution table (grouped in descending/ascending alphabet triples: A/B/C=99/95/93, D/E/F=86/85/82, G/H/X=13/15/17, K/L/M=24/26/28, N/O/P=75/77/79, R/S/T=61/58/52, U/V/W=31/33/35, Y=44), his homophonic hundreds series for &#x27;I&#x27; (100/200/300/900), his fraction doublers (1/2 and 1/3 repeating the previous letter in ALL, I&#x27;LL, APPRECIATE, SOON, HOOVER, GOOD), and single-digit word shorthands (6=IF, 8=TO). The decoded letter turns out to be an earnest, humorous wartime job application from an immigrant Canadian asking Hoover to train him as a detective, quipped as teaching him &#x27;the American Fox Trot and the Two Step.&#x27;</p></section>
   <section class="card"><h2>Decoded message (plain text)</h2><p class="plain-prose">Dear Sir. On doubt I write. you the few line to ask you[0]. If [0]you could give me any position, probably, to learn for detective All you got to do Mr. Hoover to teach me for the American Fox Trot and the Two Step [9]. If you have [2]. won&#x27;t [obscured]n me, but no chance. I&#x27;ll [4] appreciate if I can hear from you soon [1:as?] you read them. If you please. Good bye. Yours very truly, Paul Kovach</p></section>
-  <section class="card"><h2>Original secret code</h2><pre class="code-block">Dear Sir. 7775 8699319352 100 35612005285. 447731 521585 828535 263007585 5277 995824 4477310. 6 0447731 937731286 131003385 2885 997544 797758200523007775, 79619995-99952644, 8 26859975 827561 86855285-933003385 99261/2 447731 137752 8 8677 2861. 15771/38561 8 5285999315 2885 827761 521585 99289961200939975 827717 52617752 997586 521585 523577 58528579 9. 6 447731 15993385 2. 35777552 [hole]5752885, 953152 7577 951577759385. 100261/2 4 99791/2618558100995285 6 100 939975 15859961 82617728 447731 58771/275 1 447731 61859986 52158528. 6 447731 792685-995885. 13771/386 9590044. yours verry truly, Paul Kovach</pre></section>
+  <section class="card">
+    <h2>Original secret code</h2>
+    <pre id="ciphertext" class="code-block">Dear Sir. 7775 8699319352 100 35612005285. 447731 521585 828535 263007585 5277 995824 4477310. 6 0447731 937731286 131003385 2885 997544 797758200523007775, 79619995-99952644, 8 26859975 827561 86855285-933003385 99261/2 447731 137752 8 8677 2861. 15771/38561 8 5285999315 2885 827761 521585 99289961200939975 827717 52617752 997586 521585 523577 58528579 9. 6 447731 15993385 2. 35777552 [hole]5752885, 953152 7577 951577759385. 100261/2 4 99791/2618558100995285 6 100 939975 15859961 82617728 447731 58771/275 1 447731 61859986 52158528. 6 447731 792685-995885. 13771/386 9590044. yours verry truly, Paul Kovach</pre>
+    <div class="solver-tools">
+      <button class="copy-spec-btn" type="button" hidden data-copy-target="ciphertext">Copy ciphertext</button>
+      <a href="https://prabal.ca/cipher-lab-solver/" target="_blank" rel="noopener noreferrer">Try solving this cipher with Cipher Lab →</a>
+      <a class="submit-reading" href="https://github.com/prabal-rje/undeciphered-canada/issues/new?template=cipher-solve.yml&amp;title=%5BSolve%5D+kovach-hamilton-fbi-1942-04-10%3A+1942+The+Hamilton+wartime+cipher+J.+Edgar+Hoover%27s+FBI+lab...&amp;cipher_id=kovach-hamilton-fbi-1942-04-10" target="_blank" rel="noopener noreferrer">Submit a reading for credit</a>
+    </div>
+  </section>
   <p style="margin:-6px 0 20px;font-size:13px;color:var(--ink-3);">Independent non-commercial research disclaimer: please verify this ciphertext and reading directly against the linked official archive before citing.</p>
   <section class="card">
   <div class="contrib-head">
@@ -110,9 +118,9 @@
 <li class=""><div class="contrib-step-top"><span class="contrib-actor">Seeking solver</span><span class="contrib-badge">Open challenge · 92%</span><span class="contrib-date">Open</span></div><div>The damaged token and five unresolved single-digit signs remain bracketed.</div></li>
   </ol>
   <div class="contrib-actions">
-    <a class="btn-secondary" style="min-height:36px;padding:0 13px;font-size:13px;" href="https://github.com/prabal-rje/undeciphered-canada/issues/new?template=cipher-solve.yml&amp;title=%5BSolve%5D+kovach-hamilton-fbi-1942-04-10%3A+1942+The+Hamilton+wartime+cipher+J.+Edgar+Hoover%27s+FBI+lab...&amp;cipher_id=kovach-hamilton-fbi-1942-04-10" target="_blank" rel="noopener noreferrer">Submit solve via GitHub →</a>
     <a href="/contributors/jfedor/">Jeff Fedor's contributions</a>
     <a href="/contribute/">Leaderboard &amp; guidelines</a>
+    <a href="https://prabal.ca/cipher-lab">How Cipher Lab works ↗</a>
   </div>
 </section>
   <section class="card"><h2>How it was decoded &amp; archive details</h2>
@@ -209,18 +217,8 @@
       }
     });
   }
-  document.querySelectorAll('[data-copy-target]').forEach(function(b){
-    b.addEventListener('click', function(){
-      var el = document.getElementById(b.getAttribute('data-copy-target'));
-      if (!el || !navigator.clipboard || !navigator.clipboard.writeText) return;
-      var orig = b.textContent;
-      navigator.clipboard.writeText(el.textContent).then(function(){
-        b.textContent = 'Copied!';
-        setTimeout(function(){ b.textContent = orig; }, 2200);
-      });
-    });
-  });
 })();
 </script>
+  <script src="/assets/copy-text.js"></script>
 </body>
 </html>

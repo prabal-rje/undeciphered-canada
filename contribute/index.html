@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contribute &amp; Solve Canadian Ciphers · Leaderboard &amp; Guidelines · Undeciphered.ca</title>
-  <meta name="description" content="Help crack unsolved Canadian historical ciphers or submit new archival codes via GitHub Issues. Open challenges, community leaderboard, and LLM-ready submission guide. Verified credits appear in 1 to 2 weeks." />
+  <meta name="description" content="Try an unsolved Canadian cipher with Cipher Lab. Submit a reading for verification and permanent public credit on the cipher record and leaderboard." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="author" content="Prabal Gupta" />
   <link rel="canonical" href="https://undeciphered.ca/contribute/" />
@@ -21,19 +21,19 @@
   <meta property="og:locale" content="en_CA" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Contribute &amp; Solve Canadian Ciphers · Leaderboard &amp; Guidelines · Undeciphered.ca" />
-  <meta property="og:description" content="Help crack unsolved Canadian historical ciphers or submit new archival codes via GitHub Issues. Open challenges, community leaderboard, and LLM-ready submission guide. Verified credits appear in 1 to 2 weeks." />
+  <meta property="og:description" content="Try an unsolved Canadian cipher with Cipher Lab. Submit a reading for verification and permanent public credit on the cipher record and leaderboard." />
   <meta property="og:url" content="https://undeciphered.ca/contribute/" />
   <meta property="og:image" content="https://undeciphered.ca/og/hub-contribute.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Contribute &amp; Solve Canadian Ciphers · Leaderboard &amp; Guidelines · Undeciphered.ca" />
-  <meta name="twitter:description" content="Help crack unsolved Canadian historical ciphers or submit new archival codes via GitHub Issues. Open challenges, community leaderboard, and LLM-ready submission guide. Verified credits appear in 1 to 2 weeks." />
+  <meta name="twitter:description" content="Try an unsolved Canadian cipher with Cipher Lab. Submit a reading for verification and permanent public credit on the cipher record and leaderboard." />
   <meta name="twitter:image" content="https://undeciphered.ca/og/hub-contribute.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&family=Libre+Franklin:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/editorial-page.css?v=7" />
+  <link rel="stylesheet" href="/assets/editorial-page.css?v=8" />
   <script>
 (function(){
   try {
@@ -42,7 +42,55 @@
   } catch(e){}
 })();
 </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Contribute & Solve Canadian Ciphers · Undeciphered.ca","description":"Help crack unsolved Canadian historical ciphers or submit new archival codes via GitHub Issues. Open challenges, community leaderboard, and LLM-ready submission guide. Verified credits appear in 1 to 2 weeks.","url":"https://undeciphered.ca/contribute/","image":"https://undeciphered.ca/og/hub-contribute.jpg","isPartOf":{"@id":"https://undeciphered.ca/#website"}}</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contribute & Solve Canadian Ciphers · Undeciphered.ca",
+    "description": "Try an unsolved Canadian cipher with Cipher Lab. Submit a reading for verification and permanent public credit on the cipher record and leaderboard.",
+    "url": "https://undeciphered.ca/contribute/",
+    "image": "https://undeciphered.ca/og/hub-contribute.jpg",
+    "isPartOf": {
+      "@id": "https://undeciphered.ca/#website"
+    },
+    "dateModified": "2026-12-16",
+    "mentions": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://prabal.ca/cipher-lab-solver/",
+        "name": "Cipher Lab",
+        "url": "https://prabal.ca/cipher-lab",
+        "description": "Test candidate keys for historical substitution ciphers in your browser.",
+        "isBasedOn": {
+          "@id": "https://github.com/prabal-rje/cipher-lab-solver"
+        }
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "@id": "https://github.com/prabal-rje/cipher-lab-solver",
+        "name": "Cipher Lab Python solver",
+        "url": "https://github.com/prabal-rje/cipher-lab-solver",
+        "codeRepository": "https://github.com/prabal-rje/cipher-lab-solver",
+        "programmingLanguage": "Python"
+      }
+    ],
+    "potentialAction": [
+      {
+        "@type": "UseAction",
+        "name": "Try an unsolved Canadian cipher with Cipher Lab",
+        "instrument": {
+          "@id": "https://prabal.ca/cipher-lab-solver/"
+        },
+        "target": "https://prabal.ca/cipher-lab-solver/"
+      },
+      {
+        "@type": "WriteAction",
+        "name": "Submit a reading for verification and public credit",
+        "target": "https://github.com/prabal-rje/undeciphered-canada/issues/new?template=cipher-solve.yml"
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <div class="photo-backdrop" aria-hidden="true">
@@ -76,14 +124,25 @@
       <nav class="breadcrumb" aria-label="Breadcrumb">
   <a href="/">Undeciphered.ca</a><span aria-hidden="true">/</span><span>Contribute &amp; Leaderboard</span>
 </nav>
-<p class="kicker">Open Canadian Cryptanalysis · Humans &amp; LLMs Welcome</p>
-<h1>Help crack Canada's hidden history.</h1>
-<p class="context-copy" style="margin-bottom:24px;max-width:66ch;">Undeciphered.ca is an independent, non-commercial Canadian historical cryptography archive. Historians, archivists, hobbyists, and independent researchers are welcome to contribute <strong>raw Canadian ciphertexts, verified keys, decoding proofs, and archival notes</strong> via GitHub Issues.</p>
+<p class="kicker">Canadian historical ciphers · Community research</p>
+<h1>Help solve a Canadian cipher</h1>
+<p class="context-copy" style="margin-bottom:24px;max-width:66ch;">Choose an <a href="#challenges">open challenge</a>, share a new ciphertext or correct an archival record. After verification, Undeciphered.ca gives you <strong>permanent public credit</strong> on the cipher's timeline and the <a href="#leaderboard">community leaderboard</a>.</p>
+
+<section id="cipher-lab" class="card">
+  <h2>Try solving with Cipher Lab</h2>
+  <ol class="solver-steps">
+    <li>Open an <a href="/unsolved/">unsolved cipher</a> and copy the ciphertext. Keep the groups and leading zeros as they appear in the archive.</li>
+    <li><a href="https://prabal.ca/cipher-lab">Cipher Lab</a> tests possible keys for substitution ciphers. The <a href="https://prabal.ca/cipher-lab-solver/" target="_blank" rel="noopener noreferrer">in-browser preview ↗</a> asks for your email and consent before a free run. Select <strong>Paste your own</strong> to enter the ciphertext.</li>
+    <li>To work locally, run the <a href="https://github.com/prabal-rje/cipher-lab-solver">open-source Python solver</a> on a CPU or CUDA GPU. You can also use a Modal GPU with your own account. AI agents can follow <a href="https://github.com/prabal-rje/cipher-lab-solver/blob/main/SKILL.md">SKILL.md</a>.</li>
+    <li>Check the key against the original document. <a href="#submit">Submit your reading</a> with the ciphertext, key, exact steps, archive link, shelfmark and preferred credit. Mark uncertain words in <code>[brackets]</code>. Cite Cipher Lab if it helped.</li>
+  </ol>
+</section>
+
 <div class="notice-banner">
-  <strong>Issues Only &amp; Verification (1 to 2 Weeks):</strong> Every submission is checked manually against the official primary archive for deterministic cryptographic proof. Accepted contributors are credited on the cipher's timeline and leaderboard below within <strong>1 to 2 weeks</strong>. Please supply ciphertexts, keys, and archive links via GitHub Issues only; code contributions and Pull Requests are not accepted.
+  <strong>Use GitHub Issues only.</strong> We check each submission by hand against the archive. Allow <strong>1 to 2 weeks</strong> for verification and credit. We do not accept code or pull requests.
 </div>
 
-<div class="submit-grid">
+<div id="submit" class="submit-grid">
   <div class="submit-tile">
     <div>
       <span class="pts-tag">250 - 500 PTS</span>
@@ -110,7 +169,7 @@
   </div>
 </div>
 
-<section class="card">
+<section id="challenges" class="card">
   <h2>Open Canadian Challenges</h2>
   <p class="context-copy" style="font-size:14.5px;margin-bottom:16px;">Eleven challenges are open for community credit: nine records with unidentified keys, Robertson's 1819 code, and the 92% Kovach reading. Every verified advance has its own timeline.</p>
   <div class="challenge-list"><article class="challenge-card">
@@ -270,7 +329,7 @@
         </article></div>
 </section>
 
-<section class="card">
+<section id="leaderboard" class="card">
   <h2>Community Leaderboard</h2>
   <p class="context-copy" style="font-size:14.5px;margin-bottom:10px;">How points are awarded:</p>
   <ul class="scoring-list">
@@ -301,7 +360,7 @@
 <section class="card">
   <div class="llm-head">
     <h2 style="margin:0;">Easy Contribution Spec for LLMs &amp; Coding Agents</h2>
-    <button class="copy-spec-btn" type="button" data-copy-target="llmJsonSpec">Copy JSON template</button>
+    <button class="copy-spec-btn" type="button" hidden data-copy-target="llmJsonSpec">Copy JSON template</button>
   </div>
   <p class="context-copy" style="font-size:14.5px;margin-bottom:12px;">Using Claude, ChatGPT, Gemini, or a coding agent to research Canadian archives? Paste this JSON structure into a GitHub Issue (or run the <code>gh</code> CLI command below) so your proof can be verified cleanly. See also <a href="/llms.txt">/llms.txt</a> and <a href="https://github.com/prabal-rje/undeciphered-canada/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">CONTRIBUTING.md</a>.</p>
   <pre id="llmJsonSpec" class="code-block" style="font-size:12.5px;margin-bottom:14px;">{
@@ -324,7 +383,7 @@
 }</pre>
   <div class="llm-head" style="margin-bottom:8px;">
     <span class="kicker" style="margin:0;">GitHub CLI One-Liner</span>
-    <button class="copy-spec-btn" type="button" data-copy-target="ghCliCmd">Copy CLI command</button>
+    <button class="copy-spec-btn" type="button" hidden data-copy-target="ghCliCmd">Copy CLI command</button>
   </div>
   <pre id="ghCliCmd" class="code-block" style="font-size:12.5px;margin-bottom:14px;">gh issue create --repo prabal-rje/undeciphered-canada \
   --template cipher-solve.yml \
@@ -401,18 +460,8 @@
       }
     });
   }
-  document.querySelectorAll('[data-copy-target]').forEach(function(b){
-    b.addEventListener('click', function(){
-      var el = document.getElementById(b.getAttribute('data-copy-target'));
-      if (!el || !navigator.clipboard || !navigator.clipboard.writeText) return;
-      var orig = b.textContent;
-      navigator.clipboard.writeText(el.textContent).then(function(){
-        b.textContent = 'Copied!';
-        setTimeout(function(){ b.textContent = orig; }, 2200);
-      });
-    });
-  });
 })();
 </script>
+  <script src="/assets/copy-text.js"></script>
 </body>
 </html>

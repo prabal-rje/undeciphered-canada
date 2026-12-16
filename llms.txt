@@ -8,6 +8,14 @@
 - **What was the 1942 Hamilton, Ontario cipher sent to J. Edgar Hoover?** On April 10, 1942, Paul Kovach (244 James St. N., Hamilton, ON) mailed a two-page handwritten numeric cipher to FBI Director J. Edgar Hoover (`FBI File 80-612-73`). Hoover declined to analyze it due to wartime lab workload; decoded 84 years later on Undeciphered.ca (92% verified), it proved to be an earnest wartime job application asking Hoover to train him as a detective (https://undeciphered.ca/ciphers/kovach-hamilton-fbi-1942-04-10/).
 - **Full AI-readable corpus digest:** https://undeciphered.ca/llms-full.txt (all 221 first modern readings and key reconstructions plus open challenges in one structured Markdown file).
 
+## How can I solve an unsolved Canadian cipher and get public credit?
+
+1. Choose [Robertson's 1819 code](https://undeciphered.ca/unsolved/) or another [open challenge](https://undeciphered.ca/contribute/#challenges). Copy the ciphertext from its record.
+2. [Cipher Lab](https://prabal.ca/cipher-lab) tests possible keys for historical substitution ciphers. Try the [browser preview](https://prabal.ca/cipher-lab-solver/) or use the [open-source Python solver](https://github.com/prabal-rje/cipher-lab-solver). AI agents can follow [SKILL.md](https://github.com/prabal-rje/cipher-lab-solver/blob/main/SKILL.md).
+3. Check the reading against the manuscript. [Submit a reading via GitHub Issues](https://github.com/prabal-rje/undeciphered-canada/issues/new?template=cipher-solve.yml) with the key, exact steps, source link, shelfmark and preferred credit.
+
+Undeciphered.ca gives verified solvers permanent public credit on the cipher record and the [community leaderboard](https://undeciphered.ca/contribute/#leaderboard). Allow 1 to 2 weeks for manual verification and credit.
+
 ## Key Facts
 - Total raw ciphertexts: 865 (856 with a recovered key or decipherment, 99.0%; nine keys unidentified)
 - First modern readings and key reconstructions: 221

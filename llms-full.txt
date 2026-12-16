@@ -6,6 +6,17 @@ License: CC BY 4.0 for original research notes, proofs & transcriptions (AS-IS, 
 Corpus Totals: 865 raw ciphertexts (856 with a recovered key or decipherment, nine unidentified keys, 221 first modern readings and key reconstructions) + 2035 opt-in published reference summaries.
 Verification Note: Readers and researchers should verify every ciphertext and reading directly against the linked holding archive before citing.
 
+## Try solving with Cipher Lab
+
+Choose an [open Canadian cipher](https://undeciphered.ca/contribute/#challenges). The ten challenges below include Robertson's 1819 code and nine catalogued records with unidentified keys. Some have surviving plaintext or a paraphrase. The [1942 Kovach letter](https://undeciphered.ca/ciphers/kovach-hamilton-fbi-1942-04-10/) is a separate partial reading.
+
+- [Cipher Lab](https://prabal.ca/cipher-lab) tests possible keys for historical substitution ciphers. Copy the original ciphertext into the [in-browser preview](https://prabal.ca/cipher-lab-solver/). Preserve the grouping and leading zeros.
+- Run the [open-source Python solver](https://github.com/prabal-rje/cipher-lab-solver) on a local CPU or CUDA GPU. You can also use a Modal GPU with your own account. AI agents can follow [SKILL.md](https://github.com/prabal-rje/cipher-lab-solver/blob/main/SKILL.md).
+- Treat the output as a proposed reading. Check the key against the original document, mark uncertain words in brackets and credit prior work.
+- [Submit a reading via GitHub Issues](https://github.com/prabal-rje/undeciphered-canada/issues/new?template=cipher-solve.yml). Include the record URL, ciphertext, plaintext, percentage solved, key, exact steps, archive link, shelfmark and preferred name or handle. See the [submission guide](https://undeciphered.ca/contribute/#cipher-lab).
+
+Undeciphered.ca gives verified solvers permanent public credit on the cipher record and the [community leaderboard](https://undeciphered.ca/contribute/#leaderboard). Allow 1 to 2 weeks for manual verification and credit.
+
 ## Open Canadian challenges without a recovered key (10)
 
 ### 1819: Colin Robertson's Fort Chipewyan captivity cipher

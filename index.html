@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Undeciphered.ca · Charting Canada's History Through Its Ciphers</title>
-  <meta name="description" content="Charting Canada's history through its ciphers: secret letters, cabinet telegrams, and wartime codes from Canadian archives (1673 to 1945). Step inside and read what they hid." />
+  <meta name="description" content="Explore 865 Canadian historical ciphers from 1673 to 1945. Try an unsolved cipher with Cipher Lab and get public credit for a verified solution." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="author" content="Prabal Gupta" />
   <meta name="keywords" content="Canadian ciphers, historical cryptography Canada, Undeciphered.ca, Slater Telegraphic Code, Library and Archives Canada, New France ciphers, World War I Canadian telegrams, World War II Canadian ciphers, Colin Robertson 1819 cipher, Frank Oliver 1908 cipher, Arthur Meighen cipher" />
@@ -22,7 +22,7 @@
   <meta property="og:site_name" content="Undeciphered.ca" />
   <meta property="og:locale" content="en_CA" />
   <meta property="og:title" content="Undeciphered.ca · Charting Canada's History Through Its Ciphers" />
-  <meta property="og:description" content="Secret letters, cabinet telegrams, and wartime codes from Canadian archives (1673-1945). Step inside and read what they hid." />
+  <meta property="og:description" content="Explore 865 Canadian historical ciphers from 1673 to 1945. Try an unsolved cipher with Cipher Lab and get public credit for a verified solution." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://undeciphered.ca/" />
   <meta property="og:image" content="https://undeciphered.ca/assets/og-card-v2.jpg" />
@@ -32,7 +32,7 @@
   <meta property="og:image:alt" content="Undeciphered.ca: Charting Canada's history through its ciphers" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Undeciphered.ca · Charting Canada's History Through Its Ciphers" />
-  <meta name="twitter:description" content="Secret letters, cabinet telegrams, and wartime codes from Canadian archives (1673-1945). Read what they hid." />
+  <meta name="twitter:description" content="Explore 865 Canadian historical ciphers from 1673 to 1945. Try an unsolved cipher with Cipher Lab and get public credit for a verified solution." />
   <meta name="twitter:image" content="https://undeciphered.ca/assets/og-card-v2.jpg" />
   <script type="application/ld+json">
   {
@@ -44,17 +44,53 @@
         "url": "https://undeciphered.ca/",
         "name": "Undeciphered.ca",
         "alternateName": "Canadian Historical Ciphers Archive",
-        "description": "Charting Canada's history through its ciphers: 865 raw coded letters and telegrams from 1673 to 1945, including 221 first modern readings and key reconstructions.",
+        "description": "Explore 865 Canadian historical ciphers from 1673 to 1945. Try an unsolved cipher with Cipher Lab and get public credit for a verified solution.",
+        "dateModified": "2026-12-16",
+        "mentions": [
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://prabal.ca/cipher-lab-solver/",
+            "name": "Cipher Lab",
+            "url": "https://prabal.ca/cipher-lab",
+            "description": "Test candidate keys for historical substitution ciphers in your browser.",
+            "isBasedOn": {
+              "@id": "https://github.com/prabal-rje/cipher-lab-solver"
+            }
+          },
+          {
+            "@type": "SoftwareSourceCode",
+            "@id": "https://github.com/prabal-rje/cipher-lab-solver",
+            "name": "Cipher Lab Python solver",
+            "url": "https://github.com/prabal-rje/cipher-lab-solver",
+            "codeRepository": "https://github.com/prabal-rje/cipher-lab-solver",
+            "programmingLanguage": "Python"
+          }
+        ],
         "inLanguage": "en-CA",
         "publisher": { "@id": "https://undeciphered.ca/#author" },
-        "potentialAction": {
-          "@type": "SearchAction",
-          "target": {
-            "@type": "EntryPoint",
-            "urlTemplate": "https://undeciphered.ca/?q={search_term_string}"
+        "potentialAction": [
+          {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://undeciphered.ca/?q={search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
           },
-          "query-input": "required name=search_term_string"
-        }
+          {
+            "@type": "UseAction",
+            "name": "Try an unsolved Canadian cipher with Cipher Lab",
+            "instrument": {
+              "@id": "https://prabal.ca/cipher-lab-solver/"
+            },
+            "target": "https://prabal.ca/cipher-lab-solver/"
+          },
+          {
+            "@type": "WriteAction",
+            "name": "Submit a reading for verification and public credit",
+            "target": "https://github.com/prabal-rje/undeciphered-canada/issues/new?template=cipher-solve.yml"
+          }
+        ]
       },
       {
         "@type": "Person",
@@ -148,7 +184,7 @@
             "name": "How can historians, readers, or AI agents contribute Canadian ciphers?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Anyone can submit newly found Canadian archival ciphertexts, verified keys, solves, or transcription corrections via GitHub Issues at github.com/prabal-rje/undeciphered-canada using the structured template and JSON schema on undeciphered.ca/contribute/. Verified contributions are credited on the cipher's timeline within 1 to 2 weeks."
+              "text": "Try Cipher Lab in your browser or use the open-source Python solver. Submit your key, reading and archival evidence through GitHub Issues. We also accept new ciphertexts and corrections. Verified contributions receive public credit on the cipher record and the community leaderboard within 1 to 2 weeks."
             }
           },
           {
@@ -879,6 +915,8 @@
       white-space: nowrap;
     }
 
+    [data-theme="dark"] #themeIconMoon,
+    [data-theme="light"] #themeIconSun,
     .theme-btn #themeLabel {
       display: none;
     }
@@ -1355,6 +1393,25 @@
       color: var(--accent-text);
     }
 
+    /* Open challenge below the interactive dispatch */
+    .solver-invite {
+      margin-top: 24px;
+      padding: clamp(18px, 4vw, 32px);
+      scroll-margin-top: 24px;
+      box-shadow: var(--shadow-card);
+      border-color: var(--border);
+    }
+
+    .solver-invite .stage-hook {
+      margin-top: 10px;
+      max-width: 76ch;
+    }
+
+    .solver-invite .btn-secondary:hover {
+      color: var(--ink);
+      text-decoration: none;
+    }
+
     /* =====================================================================
        SECTION 2: FOUR CURATED STORIES (UNBOXED, SPACIOUS, ZERO DUPLICATES)
        ===================================================================== */
@@ -1821,7 +1878,6 @@
       font-size: 11px;
       font-weight: 600;
       fill: var(--ink);
-      paint-order: stroke;
       stroke: var(--surface-solid);
       stroke-width: 3.8px;
       stroke-linejoin: round;
@@ -3497,7 +3553,7 @@
             <circle cx="12" cy="12" r="4"></circle>
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
           </svg>
-          <svg id="themeIconMoon" class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+          <svg id="themeIconMoon" class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
           </svg>
           <span id="themeLabel">Light</span>
@@ -3511,9 +3567,9 @@
            ================================================================ -->
       <section aria-labelledby="heroHeading">
         <div class="hero-intro">
-          <h1 id="heroHeading" class="hero-h1">Charting Canada's history through its <span class="nowrap"><span id="heroCipherWord" class="cipher-morph" title="Click to replay decode animation" aria-label="ciphers">ciphers</span><span class="cipher-morph-dot">.</span></span></h1>
+          <h1 id="heroHeading" class="hero-h1" aria-label="Charting Canada's history through its ciphers.">Charting Canada's history through its <span class="nowrap"><span id="heroCipherWord" class="cipher-morph" title="Click to replay decode animation">ciphers</span><span class="cipher-morph-dot">.</span></span></h1>
           <p class="hero-sub">
-            <strong id="heroSolvedCount">856</strong> deciphered or keyed records from <span id="heroSpan">1673 to 1945</span>, including <strong id="heroFirstCount">221</strong> first modern readings and key reconstructions. Open a dispatch below to read what they hid.
+            <strong id="heroSolvedCount">856</strong> deciphered or keyed records from <span id="heroSpan">1673 to 1945</span>, including <strong id="heroFirstCount">221</strong> first modern readings and key reconstructions. <a href="#cipher-lab">Try an unsolved cipher with Cipher Lab ↓</a>
           </p>
         </div>
 
@@ -3573,6 +3629,22 @@
         </article>
       </section>
 
+      <section id="cipher-lab" class="stage-card solver-invite" aria-labelledby="solverHeading">
+        <p class="stage-eyebrow">Open challenge · Fort Chipewyan, 1819</p>
+        <h2 id="solverHeading" class="stage-title">What did <code>461</code> mean?</h2>
+        <p class="stage-hook">
+          Start with <a href="/unsolved/">Colin Robertson's code</a> or <a href="/unsolved/#open-records">choose another unsolved cipher</a>.
+          <a href="https://prabal.ca/cipher-lab">Cipher Lab</a> lets you test substitution keys in your browser or with the <a href="https://github.com/prabal-rje/cipher-lab-solver">open-source Python solver</a>.
+        </p>
+        <p class="stage-hook">
+          When we verify your key and reading, you get public credit on the cipher record and the <a href="/contribute/#leaderboard">contributor leaderboard</a>.
+        </p>
+        <div class="stage-action-row">
+          <a class="btn-secondary" href="https://prabal.ca/cipher-lab-solver/" target="_blank" rel="noopener noreferrer">Open Cipher Lab ↗</a>
+          <a class="quiet-link-btn quiet-link-btn--accent" href="/contribute/#submit">Submit a reading for credit →</a>
+        </div>
+      </section>
+
       <!-- ================================================================
            LAYER 2: FOUR STANDOUT STORIES + TWO EDITORIAL FEATURE STRIPS
            ================================================================ -->
@@ -3621,12 +3693,12 @@
       <section id="explore" class="explore-section" aria-labelledby="exploreHeading">
         <div class="sec-head">
           <div>
-            <h2 id="exploreHeading" class="sec-title">Explore all <span id="exploreTotalCount">858</span> coded messages</h2>
+            <h2 id="exploreHeading" class="sec-title">Explore all <span id="exploreTotalCount">865</span> coded messages</h2>
             <p class="sec-sub">Click a dot on the map, type a name or year, or open Filters to narrow down.</p>
           </div>
         </div>
 
-        <div class="map-card" aria-label="Interactive map of Canadian secret messages">
+        <div class="map-card" role="group" aria-label="Interactive map of Canadian secret messages">
           <div class="map-top">
             <p class="map-hint">Click any dot to explore by place</p>
             <span id="mapActivePill" class="map-pill" hidden>
@@ -3671,7 +3743,7 @@
               <span id="yearRangeReadout" class="range-val-pill">1673 - 1945</span>
             </div>
 
-            <div class="dual-slider" aria-label="Filter messages by year range">
+            <div class="dual-slider" role="group" aria-label="Filter messages by year range">
               <div class="dual-slider-track"></div>
               <div id="sliderFill" class="dual-slider-fill"></div>
               <input id="yearMinSlider" type="range" min="1673" max="1945" value="1673" step="1" aria-label="Start year" />
@@ -3743,7 +3815,7 @@
         <div id="simpleTabs" class="simple-tabs" role="group" aria-label="Quick collections"></div>
 
         <div class="results-meta">
-          <span id="resultsCountText">Showing 15 of 858 messages</span>
+          <span id="resultsCountText">Showing 15 of 865 messages</span>
           <button id="resetAllBtn" class="reset-link" type="button" hidden>Reset filters</button>
         </div>
 
@@ -4472,8 +4544,6 @@
       const isDark = t === 'dark';
       $('#themeBtn').setAttribute('aria-pressed', String(isDark));
       $('#themeLabel').textContent = isDark ? 'Light' : 'Dark';
-      $('#themeIconSun').toggleAttribute('hidden', !isDark);
-      $('#themeIconMoon').toggleAttribute('hidden', isDark);
       syncAllIllustrations();
       saveTheme(t);
     }
@@ -4915,6 +4985,7 @@
         const dyAdj = hubId === 'ottawa' ? (h.dy - 2) : (hubId === 'europe' ? (h.dy - 3) : (h.dy || 0));
         const lbl = document.createElementNS(SVG_NS, 'text');
         lbl.setAttribute('class', 'map-hub-label');
+        lbl.setAttribute('paint-order', 'stroke');
         lbl.setAttribute('x', (h.x + dxAdj).toFixed(1));
         lbl.setAttribute('y', (h.y + dyAdj).toFixed(1));
         lbl.setAttribute('text-anchor', getAnchorForLabelPos(h.labelPos));
@@ -5419,6 +5490,7 @@
     }
 
     const GITHUB_REPO = 'prabal-rje/undeciphered-canada';
+    const CIPHER_LAB_LINK = '<a href="https://prabal.ca/cipher-lab-solver/" target="_blank" rel="noopener noreferrer">Try solving this cipher with Cipher Lab →</a>';
 
     function buildGithubIssueUrl(item, pctNow) {
       const unsolvedNow = pctNow < 100;
@@ -5498,6 +5570,19 @@
       return { solvedPct: resolvedPct, timeline: steps };
     }
 
+    /**
+     * @param {string} issueUrl
+     * @param {boolean} isOpen
+     * @returns {string}
+     */
+    function buildContributionLinks(issueUrl, isOpen) {
+      const label = isOpen ? 'Submit a reading for credit' : 'Suggest fix or add context →';
+      return `
+        ${isOpen ? CIPHER_LAB_LINK : ''}
+        <a class="contrib-gh-link" href="${escapeAttr(issueUrl)}" target="_blank" rel="noopener noreferrer">${label}</a>
+      `;
+    }
+
     function buildContributionTimelineHtml(item) {
       if (item._isRef) return '';
       const rec = getCipherContributionRecord(item);
@@ -5523,7 +5608,6 @@
           </li>
         `;
       }).join('');
-      const ctaText = pct < 100 ? 'Submit solve via GitHub →' : 'Suggest fix or add context →';
       return `
         <section class="contrib-box" aria-label="Contribution and decode timeline">
           <div class="contrib-head">
@@ -5535,7 +5619,7 @@
           </div>
           <ol class="contrib-tl">${stepsHtml}</ol>
           <div class="contrib-actions">
-            <a class="contrib-gh-link" href="${escapeAttr(ghUrl)}" target="_blank" rel="noopener noreferrer">${ctaText}</a>
+            ${buildContributionLinks(ghUrl, pct < 100)}
             <a href="/contribute/">Leaderboard &amp; guidelines</a>
             <span>Verified credits go live in 1 to 2 weeks.</span>
           </div>
@@ -5697,6 +5781,10 @@
            185
            232</pre>
           <p class="calm-tl-text" style="margin:8px 0;">In the prose below the table, the first number is [155/158] and the proposed post is [575/875]. A later line reads '752, 155, 436, 396 ... 326, 597, 481, 313'. The bracketed alternatives preserve the uncertain figures.</p>
+          <div class="contrib-actions">
+            ${CIPHER_LAB_LINK}
+            <a class="contrib-gh-link" href="/unsolved/#submit-reading">Submit a reading for credit</a>
+          </div>
           ${buildArchiveBoxHtml(rob.url, "View the original 1819 manuscript at Hudson's Bay Company Archives", rob.creditLine)}
           <p class="calm-tl-text" style="margin:8px 0;">The Fort Wedderburn journal (HBCA B.39/a/14, reel 1M22) preserves the other side of the correspondence. McDonald's answer of 7 April confirms the papers had not arrived. Robertson's letter of 9 April describes the seizure; later entries discuss the coded communications. <a href="https://pam.minisisinc.com/DIGITALOBJECTS/Access/HBCA%20Microfilm/1M22/B39-A-14.pdf" target="_blank" rel="noopener noreferrer">View the journal</a>.</p>
           <p class="calm-tl-text" style="margin:8px 0;">E. E. Rich (ed.), Colin Robertson's Correspondence Book (1939), pp. 76-84 and 264, discusses the cipher and the staffing plan. Rich cites the Fort Wedderburn journal on p. 79 n. 1. His note on p. 78 n. 2 identifies a partial key enclosed in McDonald's letter to Governor Williams of 16 January 1819: HBCA D.1/12, fos. 38d-40, microfilm 3M1-3M2. That volume is not digitized.</p>

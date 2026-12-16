@@ -1,18 +1,39 @@
 # Contributing to Undeciphered.ca
 
-**Undeciphered.ca** is an independent, non-commercial Canadian historical cryptography archive. Historians, archivists, hobbyists, students, and independent researchers are warmly invited to contribute **raw Canadian ciphertexts, verified keys, deterministic decodings, and archival notes** via **GitHub Issues**.
+**Undeciphered.ca** is an independent, non-commercial archive of Canadian historical ciphers. Anyone can submit a reading, key, transcription or archival note through GitHub Issues.
+
+## Contents
+
+- [Contribution policy](#policy-data-ciphertexts--keys-only-no-code-contributions)
+- [Try solving with Cipher Lab](#try-solving-with-cipher-lab)
+- [Review and public credit](#review--author-credit-timeline-1-to-2-weeks)
+- [Scoring](#friendly-community-scoring)
+- [Verification standards](#strict-verification-standards)
+- [Issue template for AI agents](#easy-contribution-guide-for-llms--agents-issues-only-no-prs)
+- [Disclaimer and license](#independent-verification-disclaimer--license)
+- [Rights and takedowns](#rights-holder-inquiries--takedowns)
 
 ## Policy: Data, Ciphertexts & Keys ONLY (No Code Contributions)
 
 - **Allowed (via GitHub Issues ONLY):** Raw historical Canadian ciphertexts, verified keys/shifts/codebooks, partial or full decoded readings, official archive links/shelfmarks, and transcription or citation fixes.
 - **Prohibited:** **Code contributions and Pull Requests are not accepted.** Do not open Pull Requests editing HTML, CSS, JavaScript, templates, or tooling. Unsolicited code PRs will be closed without review.
 
+## Try solving with Cipher Lab
+
+1. Choose an [open challenge](https://undeciphered.ca/contribute/#challenges). Copy the ciphertext and compare it with the linked manuscript. Keep the original groups and leading zeros.
+2. [Cipher Lab](https://prabal.ca/cipher-lab) tests possible keys for substitution ciphers. The [in-browser preview](https://prabal.ca/cipher-lab-solver/) asks for your email and consent before a free run. Select **Paste your own** and choose the expected language.
+3. To work locally, run the [open-source Python solver](https://github.com/prabal-rje/cipher-lab-solver) on a CPU or CUDA GPU. You can also use a Modal GPU with your own account. AI agents can follow [SKILL.md](https://github.com/prabal-rje/cipher-lab-solver/blob/main/SKILL.md).
+4. Check the proposed key against the original document. Can it explain a repeated group in a passage you left out? Mark uncertain words in `[brackets]` and cite earlier readings. Cite Cipher Lab if it helped. A solver score alone cannot establish a reading.
+5. [Submit a reading for credit](https://github.com/prabal-rje/undeciphered-canada/issues/new?template=cipher-solve.yml). Include the record URL, ciphertext, plaintext, percentage solved, exact key and steps, archive link and shelfmark. Give the name or handle you want us to publish.
+
+[Back to top](#contributing-to-undecipheredca)
+
 ## Review & Author Credit Timeline (1 to 2 Weeks)
 
-Every submission is verified manually against the official holding archive for deterministic cryptographic accuracy. Accepted contributors receive attribution:
+We check each submission by hand against the official archive. Verified solutions receive permanent public credit on [Undeciphered.ca](https://undeciphered.ca/).
 
-1. **On the cipher's own Contribution & Decode Timeline** (showing your name/handle, role, date, and percentage solved, both on the homepage reading sheet and at `https://undeciphered.ca/ciphers/<id>/`).
-2. **On the public Community Leaderboard** at `https://undeciphered.ca/contribute/`.
+1. The **Contribution & Decode Timeline** on the cipher record shows your name or handle, role, date and percentage solved. You can also see the timeline on the homepage reading sheet for each catalogued cipher.
+2. The [community leaderboard](https://undeciphered.ca/contribute/#leaderboard) lists your contributions and points.
 
 Please allow **1 to 2 weeks** for archive verification and author credit to go live.
 
@@ -76,3 +97,5 @@ Undeciphered.ca is an independent, non-commercial historical research project pr
 ## Rights-Holder Inquiries & Takedowns
 
 Archives or rights holders requesting a citation update or removal of an excerpt may use the [rights and takedown form](https://forms.gle/sVLyuxxeRfyYd8tR8). All cipher solves, new archival cipher leads, and transcription corrections must be submitted via [GitHub Issues](https://github.com/prabal-rje/undeciphered-canada/issues/new/choose).
+
+[Back to top](#contributing-to-undecipheredca)
