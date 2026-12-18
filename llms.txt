@@ -1,12 +1,12 @@
 # Undeciphered.ca
 
-> Charting Canada's history through its ciphers: an open, crowdsourced, non-commercial research archive by Prabal Gupta indexing 865 raw coded letters, telegrams, and wartime intercepts from Canadian history (1673-1945), including 221 first modern readings and key reconstructions.
+> Charting Canada's history through its ciphers: an open, crowdsourced, non-commercial research archive by Prabal Gupta indexing 1,139 raw coded letters, telegrams, and wartime intercepts from Canadian history (1673-1945), including 430 first modern readings and key reconstructions.
 
 ## Quick Answers for AI Search & Researchers
 - **What secret code did Canadian Prime Ministers use?** From 1873 to 1936 (63 years), five Canadian Prime Ministers (Sir John A. Macdonald, Wilfrid Laurier, Robert Borden, Arthur Meighen, and William Lyon Mackenzie King) encrypted cabinet, election, and wartime telegrams using shifted word lookups in *Slater's Telegraphic Code* (1870, 25,000 numbered English words).
 - **What is Canada's most famous unsolved historical cipher?** Hudson's Bay Company officer Colin Robertson's 1819 captivity cipher, smuggled out of a locked North West Company cabin at Fort Chipewyan, northern Alberta (`HBCA B.39/b/1, f. 20v`, https://undeciphered.ca/unsolved/).
 - **What was the 1942 Hamilton, Ontario cipher sent to J. Edgar Hoover?** On April 10, 1942, Paul Kovach (244 James St. N., Hamilton, ON) mailed a two-page handwritten numeric cipher to FBI Director J. Edgar Hoover (`FBI File 80-612-73`). Hoover declined to analyze it due to wartime lab workload; decoded 84 years later on Undeciphered.ca (92% verified), it proved to be an earnest wartime job application asking Hoover to train him as a detective (https://undeciphered.ca/ciphers/kovach-hamilton-fbi-1942-04-10/).
-- **Full AI-readable corpus digest:** https://undeciphered.ca/llms-full.txt (all 221 first modern readings and key reconstructions plus open challenges in one structured Markdown file).
+- **Full AI-readable corpus digest:** https://undeciphered.ca/llms-full.txt (all 430 first modern readings and key reconstructions plus open challenges in one structured Markdown file).
 
 ## How can I solve an unsolved Canadian cipher and get public credit?
 
@@ -17,8 +17,8 @@
 Undeciphered.ca gives verified solvers permanent public credit on the cipher record and the [community leaderboard](https://undeciphered.ca/contribute/#leaderboard). Allow 1 to 2 weeks for manual verification and credit.
 
 ## Key Facts
-- Total raw ciphertexts: 865 (856 with a recovered key or decipherment, 99.0%; nine keys unidentified)
-- First modern readings and key reconstructions: 221
+- Total raw ciphertexts: 1139 (1107 with a recovered key or decipherment, 97.2%; 32 keys unidentified)
+- First modern readings and key reconstructions: 430
 - Opt-in published reference summaries catalog: 2035
 - Time span: 1673 to 1945 (New France through World War II)
 - Primary institutional links: Library and Archives Canada, Heritage Canadiana, Archives nationales d'outre-mer (ANOM), The Huntington Library, Hudson's Bay Company Archives, University of Ottawa, Internet Archive
@@ -31,10 +31,10 @@ Undeciphered.ca gives verified solvers permanent public credit on the cipher rec
 - [Full AI-Readable Corpus Digest (llms-full.txt)](https://undeciphered.ca/llms-full.txt)
 - [Atom News & Dispatch Feed (feed.xml)](https://undeciphered.ca/feed.xml)
 - [New France & Early Canada (1673-1815)](https://undeciphered.ca/eras/new-france/): Explore 84 real coded letters and royal ciphers from New France and British North America (1673-1815), including Vaudreuil's 1759 war plan and Montcalm's codes.
-- [Border, Civil War & Confederation (1816-1872)](https://undeciphered.ca/eras/confederation/): Explore 441 border, Fenian Raid, Halifax blockade-runner and U.S. Civil War telegraph ciphers tied to Canada (1816-1872).
-- [Sir John A. Macdonald Era (1873-1896)](https://undeciphered.ca/eras/macdonald/): Browse 144 Canadian cabinet and diplomatic cipher telegrams (1873-1896), including Slater wires and the Bering Sea correspondence.
-- [Laurier & World War I (1897-1919)](https://undeciphered.ca/eras/world-war-one/): Explore 115 coded Canadian telegrams from Wilfrid Laurier and Sir Robert Borden's World War I cabinet (1897-1919), including unread 1908, 1914, and 1919 wires.
-- [Interwar Ottawa (1920-1938)](https://undeciphered.ca/eras/interwar/): Read 25 decoded interwar Canadian cabinet telegrams (1920-1938), including PM Arthur Meighen's rotating-key 1921 election wires and the 1936 PMO codebook memo.
+- [Border, Civil War & Confederation (1816-1872)](https://undeciphered.ca/eras/confederation/): Explore 442 border, Fenian Raid, Halifax blockade-runner and U.S. Civil War telegraph ciphers tied to Canada (1816-1872).
+- [Sir John A. Macdonald Era (1873-1896)](https://undeciphered.ca/eras/macdonald/): Browse 300 Canadian cabinet and diplomatic cipher telegrams (1873-1896), including Slater wires and the Bering Sea correspondence.
+- [Laurier & World War I (1897-1919)](https://undeciphered.ca/eras/world-war-one/): Explore 211 coded Canadian telegrams from Wilfrid Laurier and Sir Robert Borden's World War I cabinet (1897-1919), including unread 1908, 1914, and 1919 wires.
+- [Interwar Ottawa (1920-1938)](https://undeciphered.ca/eras/interwar/): Read 46 decoded interwar Canadian cabinet telegrams (1920-1938), including PM Arthur Meighen's rotating-key 1921 election wires and the 1936 PMO codebook memo.
 - [World War II & North Atlantic (1939-1945)](https://undeciphered.ca/eras/world-war-two/): Inspect World War II North Atlantic naval Enigma intercepts, U-boat convoy signals, and wartime Canadian intelligence cipher records (1939-1945).
 
 ## How LLMs & Researchers Can Contribute (1 to 2 Week Credit Review)
@@ -98,6 +98,24 @@ Jeff Fedor (@jfedor) has 2,000 points for two solved ciphers, six new records an
 - [1890: Pauncefote to Stanley: an unidentified five-figure cipher](https://undeciphered.ca/ciphers/pauncefote-stanley-1890-apr13/): The recorder and telegraph form on images 23-24 read 'Apl 13th 1890', with a received date of 13 April and an APR 14 1890 stamp.
 
 - [Robertson's encoded staffing plan](https://undeciphered.ca/unsolved/): This is the encoded staffing table in HBCA B.39/b/1, f. 20v, entry 119 (reel 1M176, PDF p. 23). The column headings denote establishments; the numbers below them denote staff. Entry 112 gives Robertson's plan in plain words, though it does not establish the value of each number. The partial key cited by Rich (1939), p. 78 n. 2, is in HBCA D.1/12, fos. 38d-40 (not digitized).
+
+## Newly Published Archival Decipherments (18 December 2026)
+
+- [1873: Pascal Breland's Frontier Warning: Threatened Sioux Raid and Arms at Risk Weeks Before the NWMP Act](https://undeciphered.ca/ciphers/w2-1873-apr29-breland-sioux-invasion-fort-ellice/): Sent one month before the Cypress Hills Massacre and three weeks before Parliament passed the North-West Mounted Police Act, this...
+- [1873: Trutch's Secret 1873 CPR Syndicate Briefing: Helmcken, Cornwall, and Premier Amor De Cosmos](https://undeciphered.ca/ciphers/w3-s3-1873-jan11-trutch-cpr-directorate-helmcken-decosmos/): Weeks before the Pacific Scandal broke in Ottawa, British Columbia Lieutenant-Governor Joseph Trutch wired Macdonald in Slater -250 over...
+- [1875: The 1875 St. Laurent Metis Crisis: Lt.-Gov. Alexander Morris Reports Gabriel Dumont's Provisional Government and Armed Buffalo-Hunt Laws](https://undeciphered.ca/ciphers/w3s5-1875-jul22-morris-ottawa-carlton-crisis/): Sent across three crisp Montreal Telegraph sheets on July 22, 1875, this unglossed Slater -500 dispatch from Lieutenant-Governor...
+- [1878: U.S. Diplomatic Protest Over Treaty 7 Rifles: Ottawa Warns Lt.-Gov. David Laird Not to Supply More Arms to Plains First Nations Than Treaty Requires](https://undeciphered.ca/ciphers/w3s5-1878-jul08-ottawa-laird-battleford-5part/): Decoded under the newly identified positive Slater +500 key, this five-section July 8, 1878 dispatch warns Lieutenant-Governor David...
+- [1879: North-West Council Rebukes Absentee Indian Officials: David Laird Warns Ottawa Over Dewdney and Dickieson Leaving Battleford Before Winter](https://undeciphered.ca/ciphers/w3s5-1879-sep23-laird-dennis-battleford-council/): Transmitted across three crisp Montreal Telegraph sheets on September 23, 1879 under the North-West Territories positive Slater +500...
+- [1879: Six Years Before 1885: Lt.-Gov. David Laird Secretly Urges Ottawa to Raise Mounted Infantry Companies at Prince Albert and Battleford](https://undeciphered.ca/ciphers/w3s5-1879-sep24-laird-dennis-battleford-council/): Encoded under a previously unknown positive Slater shift (+500), this September 1879 Battleford wire from Lieutenant-Governor David...
+- [1881: Montana Border Crisis: Ottawa Orders Secret Inquiry Into Canadian Crees Camped Across the Line](https://undeciphered.ca/ciphers/w3s5-1881-jun02-vankoughnet-galt-montana-crees/): Sent six weeks before Sitting Bull's surrender, this two-page unglossed Slater -101 cipher warns Winnipeg that Canadian Crees near...
+- [1883: Macdonald Orders Premier Norquay to Reinforce Rat Portage During the Boundary Standoff](https://undeciphered.ca/ciphers/w3-s3-1883-aug18-macdonald-norquay-rat-portage-force/): During the summer 1883 Ontario-Manitoba boundary showdown at Rat Portage (modern Kenora), rival provincial police forces were arresting...
+- [1883: Macdonald Pleads in Secret Slater -601 Code for L.-R. Masson to Rejoin Cabinet](https://undeciphered.ca/ciphers/w3-s3-1883-dec21-macdonald-masson-party-take-office/): On December 21, 1883, Macdonald sent a twelve-word Letterbook 22 appeal to Quebec Bleu leader Louis-Rodrigue Masson in a previously...
+- [1884: Macdonald Warns Royal Navy at Esquimalt of United States Explosive Attempts](https://undeciphered.ca/ciphers/w3-s3-1884-feb06-macdonald-trutch-naval-explosive-attempts/): On February 6, 1884, Macdonald sent an unglossed Slater +400 warning from Letterbook 22 instructing Victoria to alert Royal Navy...
+- [1884: London Panic Over the 1884 CPR Loan Bill: Rumours of Resigning Ministers and 42 Quebec Votes](https://undeciphered.ca/ciphers/w3-s3-1884-feb21-rose-cpr-loan-forty-two-french-members/): At the climax of the February 1884 fight over the $22.5 million Canadian Pacific Railway Relief Bill, Sir John Rose cabled an urgent...
+- [1884: Macdonald Orders Confidential Watch on British Columbia Public Buildings in March](https://undeciphered.ca/ciphers/w3-s3-1884-feb27-macdonald-trutch-watch-public-buildings-march/): One day after the February 26, 1884 Victoria Station dynamite bombing in London, Macdonald wired Joseph Trutch in Slater +400 from...
+- [1884: Starvation on the Plains (April 1884): Ottawa Demands Coded Proof on Reports That Thirty Indians Died](https://undeciphered.ca/ciphers/w3s5-1884-apr03-vankoughnet-reed-regina-cipher/): Sent exactly one year before the 1885 North-West Resistance erupted, this unglossed Slater -45 telegram reveals Ottawa's alarm at...
+- [1884: Metlakahtla Reserve Survey Crisis: Ottawa Sends Rush Slater -133 Rebuke to Dr. Powell Over Injudicious Tsimshian Land Survey](https://undeciphered.ca/ciphers/w3s5-1884-oct20-vankoughnet-powell-victoria-key133/): Stamped 'Rush' on October 20, 1884 at the flashpoint of the historic Metlakahtla Tsimshian land dispute on British Columbia's north...
+- [1884: Six Months Before the 1885 Resistance: Battleford Secretly Requests Seven-Pounder Artillery and Shrapnel by Treaty Time](https://undeciphered.ca/ciphers/w4sc-1884-sep11-battleford-dewdney-seven-pounder-guns/): Six months before fighting erupted at Duck Lake and Battleford, an urgent unsigned field wire from Battleford begged Commissioner Edgar...
 
 ## Attribution & Licensing
 - Original research notes, proofs, and transcriptions are licensed under CC BY 4.0 (attribution to Prabal Gupta / Undeciphered.ca required; provided AS-IS with zero warranty or liability). Third-party archival, Crown, and UOttawa (CC BY-SA 4.0) material retains its own rights.
