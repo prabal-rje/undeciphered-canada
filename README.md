@@ -1,6 +1,6 @@
 # Undeciphered.ca
 
-[Undeciphered.ca](https://undeciphered.ca) charts Canada's history through **1,139** coded letters, telegrams and wartime intercepts from 1673 to 1945.
+[Undeciphered.ca](https://undeciphered.ca) charts Canada's history through **1,192** coded letters, telegrams and wartime intercepts from 1673 to 1945.
 Try an [unsolved Canadian cipher](https://undeciphered.ca/unsolved/) with [Cipher Lab](https://prabal.ca/cipher-lab) and get public credit for a verified solution.
 
 ## Contents
@@ -25,8 +25,8 @@ We give verified solvers permanent public credit on the cipher record and the [c
 ## About the archive
 
 **Prabal Gupta** maintains this independent, non-commercial historical cryptography project.
-Of the 1,139 raw Canadian ciphertexts, **1,107** have a recovered key or decipherment, including partial readings. 32 keys remain unidentified.
-The corpus includes **430** first modern readings and key reconstructions, plus an opt-in catalog of **2,035** published summaries.
+Of the 1,192 raw Canadian ciphertexts, **1,166** have a recovered key or decipherment, including partial readings. 26 keys remain unidentified.
+The corpus includes **481** first modern readings and key reconstructions, plus an opt-in catalog of **2,035** published summaries.
 
 [Back to top](#undecipheredca)
 

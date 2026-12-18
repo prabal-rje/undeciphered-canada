@@ -3,12 +3,12 @@
 Canonical Site: https://undeciphered.ca/
 GitHub Repository: https://github.com/prabal-rje/undeciphered-canada
 License: CC BY 4.0 for original research notes, proofs & transcriptions (AS-IS, zero liability; third-party archive holdings retain their own rights).
-Corpus Totals: 1139 raw ciphertexts (1107 with a recovered key or decipherment, 32 unidentified keys, 430 first modern readings and key reconstructions) + 2035 opt-in published reference summaries.
+Corpus Totals: 1192 raw ciphertexts (1166 with a recovered key or decipherment, 26 unidentified keys, 481 first modern readings and key reconstructions) + 2035 opt-in published reference summaries.
 Verification Note: Readers and researchers should verify every ciphertext and reading directly against the linked holding archive before citing.
 
 ## Try solving with Cipher Lab
 
-Choose an [open Canadian cipher](https://undeciphered.ca/contribute/#challenges). The 33 challenges below include Robertson's 1819 code and 32 catalogued records with unidentified keys. Some have surviving plaintext or a paraphrase. The [1942 Kovach letter](https://undeciphered.ca/ciphers/kovach-hamilton-fbi-1942-04-10/) is a separate partial reading.
+Choose an [open Canadian cipher](https://undeciphered.ca/contribute/#challenges). The 27 challenges below include Robertson's 1819 code and 26 catalogued records with unidentified keys. Some have surviving plaintext or a paraphrase. The [1942 Kovach letter](https://undeciphered.ca/ciphers/kovach-hamilton-fbi-1942-04-10/) is a separate partial reading.
 
 - [Cipher Lab](https://prabal.ca/cipher-lab) tests possible keys for historical substitution ciphers. Copy the original ciphertext into the [in-browser preview](https://prabal.ca/cipher-lab-solver/). Preserve the grouping and leading zeros.
 - Run the [open-source Python solver](https://github.com/prabal-rje/cipher-lab-solver) on a local CPU or CUDA GPU. You can also use a Modal GPU with your own account. AI agents can follow [SKILL.md](https://github.com/prabal-rje/cipher-lab-solver/blob/main/SKILL.md).
@@ -17,7 +17,7 @@ Choose an [open Canadian cipher](https://undeciphered.ca/contribute/#challenges)
 
 Undeciphered.ca gives verified solvers permanent public credit on the cipher record and the [community leaderboard](https://undeciphered.ca/contribute/#leaderboard). Allow 1 to 2 weeks for manual verification and credit.
 
-## Open Canadian challenges without a recovered key (33)
+## Open Canadian challenges without a recovered key (27)
 
 ### 1819: Colin Robertson's Fort Chipewyan captivity cipher
 - Page: https://undeciphered.ca/unsolved/
@@ -35,6 +35,7 @@ No [446]  No 1   No 573  No 148  No 5
 - Partial key: E. E. Rich (ed.), Colin Robertson's Correspondence Book (1939), pp. 76-84 and 264, discusses the cipher and the staffing plan. Rich cites the Fort Wedderburn journal on p. 79 n. 1. His note on p. 78 n. 2 identifies a partial key enclosed in McDonald's letter to Governor Williams of 16 January 1819: HBCA D.1/12, fos. 38d-40, microfilm 3M1-3M2. That volume is not digitized.
 - Inferences: The repeated questions about news from 461 probably refer to Mr McTavish. The number 57 may mean 'all's well', but the evidence is weaker. Neither is a confirmed key lookup. The challenge remains open at 0%.
 - Credit: Jeff Fedor (@jfedor), Issues #8 and #9 (https://undeciphered.ca/contributors/jfedor/). The previous unsourced alphabet placeholder has been withdrawn.
+
 
 ### 1812: Washington warns Prevost of cartographer Amos A. Lay mapping the St. Lawrence
 - URL: https://undeciphered.ca/ciphers/baker-prevost-1812-aug24/
@@ -114,45 +115,44 @@ No [446]  No 1   No 573  No 148  No 5
 - Notes: The instruction may name the cipher for this dispatch or request a reply using it. Neither interpretation identifies the key. The LAC finding aid MSS0014 locates Macdonald's May-December 1890 incoming correspondence to Bowell in MG 26 E, Vol. 8, pp. 3770-3989. It is not digitized; the exact received form or hand decode remains to be inspected. Jeff found no cipher form in the July 1890 range on Tupper reel C-3205 (frames 350-400; thumbnail survey of all 1,411 frames).
 - Credit: Matthew Brown (2021) provided the earlier transcription. Jeff Fedor (@jfedor, Issues #6 and #10) re-read the letterbook, checked Slater's printed methods and located the incoming correspondence series.
 
-### 1890: Pauncefote to Stanley: an unidentified five-figure cipher
+### 1890: Pauncefote to Stanley: revised Bering Sea convention draft (4-digit FO numeric cipher)
 - URL: https://undeciphered.ca/ciphers/pauncefote-stanley-1890-apr13/
 - Byline: Sir Julian Pauncefote (Washington, D.C.) to Lord Stanley of Preston (Ottawa) · 13 April 1890
-- Cipher / Key: Unidentified five-figure numeric code; 24 five-digit groups (120 figures).
+- Cipher / Key: British Foreign Office 4-digit numeric codebook (0024-9872, unified 6-cable Bering Sea series; transmitted in 24 five-digit check groups; physical UK TNA table pending)
 - Shelfmark: LAC RG 7 G21, Vol. 49, File 158 pt. 2a, Reel T-201, images 23-24 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/24
-- Summary: The recorder and telegraph form on images 23-24 read 'Apl 13th 1890', with a received date of 13 April and an APR 14 1890 stamp.
+- Summary: Sir Julian Pauncefote alerts Lord Stanley that a revised Bering Sea sealing convention draft crossed Stanley's telegram. Contemporary paraphrase located on T-201 frame 20; the 4-digit Foreign Office codebook remains unidentified.
 - Key status: Unidentified; 0% key recovery.
 - Raw ciphertext: 30674 68155 68304 91387 55792 11545 01713 84157 39127 47970 03711 62016 68948 67341 50141 02811 18836 51859 24466 9[38]767 48832 96618 38239 11253
-- Verification: The form reads 'Check 120 paid', which confirms 24 five-digit groups. Group 20 reads 9[38]767, with an overwritten second digit, rather than six digits. The recorder and date stamp establish the April date.
-- Notes: The other April paraphrases (images 622-623, Nos. 197-198) concern different telegrams. This wire shares no group with Edwardes's 8 March 1889 five-figure wire; a common code remains unproven.
-- Credit: Jeff Fedor (@jfedor), Issue #5: discovery and transcription from LAC reel T-201. No plaintext located on the reel.
+- Archival reading: Paraphrase (T-201 f20, No. 202): A letter from me with new draft Convention which I hope will meet with the approval of your Gov't, was crossed by your telegram of today. I much regret the error in the transmission of the previous telegram. (Sd.) Pauncefote.
+- Verification: The form reads 'Check 120 paid', confirming 24 five-digit transmission blocks (120 digits = 30 four-digit codebook groups). Group 20 reads 9[38]767 with an overwritten second digit. Complete contemporary paraphrase sits on T-201 image 20 (No. 202, p. 481). Opening four-digit group 3067 ('Your telegram of') matches Stanley's 24 February 1890 wire and two other cables in the unified 1886 to 1890 series.
+- Notes: The contemporary paraphrase on T-201 image 20 gives the message's substance, but the physical British Foreign Office 4-digit codebook table (UK National Archives FO 5 / FO 115) has not yet been transcribed.
+- Credit: Jeff Fedor (@jfedor), Issue #5: discovery and transcription from LAC reel T-201. Contemporary paraphrase located on LAC reel T-201, image 20 (No. 202, p. 481).
 
-### 1890: Pauncefote to Stanley: the Canadian fisheries minister is on his way to Washington
+### 1890: Pauncefote to Stanley: instructions to begin tripartite Bering Sea negotiations
 - URL: https://undeciphered.ca/ciphers/pauncefote-stanley-1890-feb22/
 - Byline: Sir Julian Pauncefote, British Minister (Washington, D.C.) to Lord Stanley (Ottawa) · 22 February 1890
-- Cipher / Key: Unidentified six-figure numeric code; 16 groups of six figures.
+- Cipher / Key: British Foreign Office 4-digit numeric codebook (0024-9872, unified 6-cable series; 96 digits = 24 four-digit codes; true text on T-201 image 614; physical table pending)
 - Shelfmark: LAC RG 7 G21, Vol. 49, File 158 pt. 2b, Reel T-201, image 616 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/616
-- Summary: Pauncefote reported that the Canadian fisheries minister was on his way to Washington.
+- Summary: Sir Julian Pauncefote reports London's order to begin tripartite UK-US-Russia Bering Sea talks and asks when Canada's delegate will arrive. True contemporary text sits on T-201 frame 614; the 4-digit FO codebook remains unidentified.
 - Key status: Unidentified; 0% key recovery.
 - Raw ciphertext: 3523[8/5/6]0 421512 466256 686709 652914 101286 435463 457257 309629 661607 541214 103310 736314 204541 251712 532056
-- Archival reading: Your telegram of Saturday. The Canadian Minister of Fisheries who leaves today should arrive in Washington tomorrow.
-- Verification: The scan confirms 309629, 541214 and 103310. The overwritten fifth digit in group one has three possible readings: 8, 5 or 6. No. 194 on image 617 supplies the text.
-- Notes: The first group retains its uncertain fifth digit. The decypher is known, but no numeric key is established.
-- Credit: Jeff Fedor (@jfedor), Issue #5: discovery and transcription from LAC reel T-201. Prior archival text: Governor General's office, decypher No. 194, image 617.
+- Archival reading: Telegram copy (T-201 f614, No. 193): Instructions have reached me to commence immediately tripartite negotiation. When may I expect arrival of Canadian agent? I am only awaiting him. (sd) Pauncefote.
+- Verification: The scan confirms 309629, 541214 and 103310; the overwritten fifth digit in group one has three possible readings (8, 5 or 6). Re-auditing the flanking frames corrected the earlier misattachment of No. 194 (image 617, which belongs to Stanley's 24 February reply): Pauncefote's true plaintext copy is No. 193 on T-201 image 614 (22 February 1890). Regrouping into 4-digit codes reveals shared code 2966 across 5 of 6 unified FO cables.
+- Notes: The first group retains its uncertain fifth digit. True contemporary plaintext No. 193 survives on T-201 image 614, while the physical British Foreign Office 4-digit codebook table remains unrecovered.
+- Credit: Jeff Fedor (@jfedor), Issue #5: discovery and transcription from LAC reel T-201. True contemporary plaintext copy located on LAC reel T-201, image 614 (No. 193, p. 437, 22 February 1890).
 
-### 1890: Stanley's cipher reply to Pauncefote
+### 1890: Stanley to Pauncefote: Canadian Minister of Fisheries departing for Washington
 - URL: https://undeciphered.ca/ciphers/stanley-pauncefote-1890-feb24/
 - Byline: Lord Stanley of Preston (Ottawa) to Sir Julian Pauncefote, British Legation (Washington, D.C.) · 24 February 1890
-- Cipher / Key: Unidentified six-figure numeric code; eight handwritten groups.
+- Cipher / Key: British Foreign Office 4-digit numeric codebook (0024-9872, unified 6-cable series; opening 4-digit group 3067 = 'Your telegram of'; physical UK TNA table pending)
 - Shelfmark: LAC RG 7 G21, Vol. 49, File 158 pt. 2b, Reel T-201, images 618-619 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/619
-- Summary: The Governor General's recorder and copy of the reply sent to Pauncefote on 24 February 1890 survive on images 618-619.
+- Summary: Lord Stanley confirms that Fisheries Minister Charles Hibbert Tupper leaves Ottawa today for the Bering Sea talks in Washington. Contemporary text located on T-201 frame 617; the 4-digit Foreign Office codebook remains unidentified.
 - Key status: Unidentified; 0% key recovery.
 - Raw ciphertext: 306774 4[79]3[53]5[74] 858955 756050 29[17]849 824681 428230 963544
-- Verification: Scan checks support 306774 and 756050. Group five reads 29[17]849; the second group retains disputed digits.
-- Notes: The faint form has small pen marks and ambiguous digits. Brackets record alternatives within a single digit position. Neither the plaintext nor the key is known.
-- Credit: Jeff Fedor (@jfedor), Issue #5: discovery and transcription from LAC reel T-201. No plaintext located on the reel.
-
-The 1942 Kovach letter remains a 92% partial reading; see its record in the next section.
-
+- Archival reading: Telegram copy (T-201 f617, No. 194): Your telegram of Saturday. The Canadian Minister of Fisheries who leaves today should arrive in Washington tomorrow. (sd) Stanley of Preston.
+- Verification: Scan checks support 306774 and 756050; group five reads 29[17]849 and the second group retains disputed digits. Contemporary telegram copy No. 194 on T-201 image 617 (dated Monday 24 February 1890) opens 'Your telegram of Saturday', matching opening 4-digit group 3067 across the unified 1886 to 1890 Washington to Ottawa Foreign Office series.
+- Notes: The faint form retains ambiguous digits in brackets. Contemporary plaintext No. 194 survives on T-201 image 617, but the physical British Foreign Office 4-digit codebook table remains unrecovered.
+- Credit: Jeff Fedor (@jfedor), Issue #5: discovery and transcription from LAC reel T-201. Contemporary plaintext copy located on LAC reel T-201, image 617 (No. 194, 24 February 1890).
 
 ### 1869: Transatlantic Banking Code via Brest: Duncan, Sherman & Co. Wire Barings on Panama Credits
 - URL: https://undeciphered.ca/ciphers/w3s5-1869-oct05-baring-duncan-ny-transatlantic-code/
@@ -163,6 +163,29 @@ The 1942 Kovach letter remains a 92% partial reading; see its record in the next
 - Key status: Unidentified; 0% key recovery.
 - Raw ciphertext: Alice perez Obarrio on Hambro comic on Steinkopf cover both London lids bank panama seraph if confirmed credits Duncan
 - Verification: Transcribed directly from LAC MG 24 D 21 (Baring Brothers & Co. Papers), Reel C-1379, frame 147. Cipher system notes: Unsolved private banking codebook; resists exhaustive Slater single and periodic search. Exhaustive single-shift and periodic Slater checks returned no coherent English reading. Uncertain or damaged tokens kept bracketed: Alice, comic, lids, seraph (private Baring/Duncan banking codewords).
+- Notes: Open archival cipher with no recovered key or codebook lookup yet. Verify all cipher tokens directly against the linked official scan.
+
+### 1879: Marquis of Lorne's Unglossed 5-Digit Cable to London Over Parliamentary Publication of Sir Alexander Galt's Commercial Mission to France and Spain
+- URL: https://undeciphered.ca/ciphers/w5s2-1879-may09-lorne-hicks-beach-galt-mission/
+- Byline: Marquis of Lorne, Governor General of Canada (Ottawa) to Sir Michael Hicks Beach, Secretary of State for the Colonies (London) · 9 May 1879
+- Cipher / Key: Unsolved proprietary British Colonial Office 5-digit figure codebook (values span 01790 to 99059, outside Slater's 1..25000 domain); open Colonial Office figure table not digitized on Canadiana Heritage or Internet Archive.
+- Shelfmark: LAC RG 7 G 21 (Governor General's Numbered Files), Vol. 22, File 88 Pt. 4, Reel T-192, frames 276-277 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_t192/277
+- Summary: As Canadian Parliament neared prorogation in May 1879, Governor General the Marquis of Lorne wired this 23-group five-digit cipher to Colonial Secretary Sir Michael Hicks Beach regarding Sir...
+- Key status: Unidentified; 0% key recovery.
+- Raw ciphertext: Ninth - 23084 99059 76763 17795 75217 48337 76710 05733 40541 35711 85131 83432 51751 83253 87257 07521 76866 94625 71183 01790 30801 69351 75990
+- Verification: Transcribed directly from LAC RG 7 G 21 (Governor General's Numbered Files), Vol. 22, File 88 Pt. 4, Reel T-192, frames 276-277. Cipher system notes: British Colonial Office 5-digit figure cipher (00000-99999 series). Unsolved proprietary British Colonial Office 5-digit figure codebook (values span 01790 to 99059, outside Slater's 1..25000 domain); open Colonial Office figure table not digitized on Canadiana Heritage or Internet Archive. Adjacent microfilm frames and contemporary Confidential Print volumes were audited and contain no contemporary decode or paraphrase.
+- Notes: Open archival cipher with no recovered codebook table yet. Verify all figure groups directly against the linked official microfilm.
+
+### 1879: 'Take My Keys and Make This Out': Sir Michael Hicks Beach's 38-Group 5-Digit Reply with Military Secretary Francis de Winton's Autograph Decryption Note to John Kidd
+- URL: https://undeciphered.ca/ciphers/w5s2-1879-may10-hicks-beach-lorne-take-my-keys/
+- Byline: Sir Michael Hicks Beach, Secretary of State for the Colonies (London) to Marquis of Lorne, Governor General of Canada (Ottawa) · 10 May 1879
+- Cipher / Key: Unsolved proprietary British Colonial Office 5-digit figure codebook (38 groups, 190 digits spanning 02597 to 97345); accompanied on verso (frame 279) by Military Secretary Major Francis de Winton's pencil delegation note to Chief Clerk John Kidd.
+- Shelfmark: LAC RG 7 G 21 (Governor General's Numbered Files), Vol. 22, File 88 Pt. 4, Reel T-192, frames 278-279 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_t192/278
+- Summary: Delivered in Montreal on May 10, 1879 as Colonial Secretary Sir Michael Hicks Beach's 38-group five-digit reply to Lorne's Galt-mission cable, this unglossed telegram preserves a rare glimpse of...
+- Key status: Unidentified; 0% key recovery.
+- Raw ciphertext: Tenth 11511 03211 15611 15532 21506 92429 41612 34793 63631 07917 04511 83286 18307 52121 32424 18638 49901 95233 70107 06602 18305 97345 11348 23842 20495 71543 18437 04090 44957 34661 11170 42993 77304 03466 02597 31357 55322 03691
+- Verification: Transcribed directly from LAC RG 7 G 21 (Governor General's Numbered Files), Vol. 22, File 88 Pt. 4, Reel T-192, frames 278-279. Cipher system notes: British Colonial Office 5-digit figure cipher (00000-99999 series). Unsolved proprietary British Colonial Office 5-digit figure codebook (38 groups, 190 digits spanning 02597 to 97345); accompanied on verso (frame 279) by Military Secretary Major Francis de Winton's pencil delegation note to Chief Clerk John Kidd. Adjacent microfilm frames and contemporary Confidential Print volumes were audited and contain no contemporary decode or paraphrase. Transcription notes: 07917 (row 3, column 3: close scan inspection confirms 07917 over 04917).
+- Notes: Open archival cipher with no recovered codebook table yet. Verify all figure groups directly against the linked official microfilm.
 
 ### 1882: Macdonald's Unsolved Five-Word Cable to High Commissioner Sir Alexander Galt
 - URL: https://undeciphered.ca/ciphers/w3-s3-1882-apr12-macdonald-galt-london-private-code/
@@ -173,6 +196,7 @@ The 1942 Kovach letter remains a 92% partial reading; see its record in the next
 - Key status: Unidentified; 0% key recovery.
 - Raw ciphertext: Grist. liberty. precompose. incorrigibly. obtruded.
 - Verification: Transcribed directly from LAC MG 26 A (Macdonald Papers), Vol. 525, Letterbook 22 (item e008463531). Cipher system notes: Exhaustive 25,000-shift Slater search negative; private five-word diplomatic code. Exhaustive single-shift and periodic Slater checks returned no coherent English reading.
+- Notes: Open archival cipher with no recovered key or codebook lookup yet. Verify all cipher tokens directly against the linked official scan.
 
 ### 1884: Macdonald's Unsolved Seven-Word Cable to Sir John Rose in Non-Slater Financial Code
 - URL: https://undeciphered.ca/ciphers/w3-s3-1884-feb27-macdonald-rose-london-commercial-code/
@@ -183,6 +207,7 @@ The 1942 Kovach letter remains a 92% partial reading; see its record in the next
 - Key status: Unidentified; 0% key recovery.
 - Raw ciphertext: Keg. elaboration. journeymen. incission. sowed. typle. ophicleides
 - Verification: Transcribed directly from LAC MG 26 A (Macdonald Papers), Vol. 525, Letterbook 22 (item e008463782). Cipher system notes: Exhaustive 25,000-shift Slater search negative; contains non-Slater tokens 'incission' and 'typle'. Exhaustive single-shift and periodic Slater checks returned no coherent English reading. Uncertain or damaged tokens kept bracketed: Keg/Reg, incission, typle.
+- Notes: Open archival cipher with no recovered key or codebook lookup yet. Verify all cipher tokens directly against the linked official scan.
 
 ### 1885: North-West Campaign Honours Code: Colonial Secretary Stanley Queries Lord Lansdowne on Medical Officers
 - URL: https://undeciphered.ca/ciphers/w3s5-1885-sep09-stanley-lansdowne-nw-honours/
@@ -193,16 +218,7 @@ The 1942 Kovach letter remains a 92% partial reading; see its record in the next
 - Key status: Unidentified; 0% key recovery.
 - Raw ciphertext: Incorperal Second please furnis full names and dallyings Chief medical marvelling officers You parchment Chuffiness punishi[?] Limitedly territory Stanley
 - Verification: Transcribed directly from LAC RG 7 G 21 (Governor General's Office), Vol. 684, File 835 pt. 1-1, Reel T-2531, frame 415. Cipher system notes: Unsolved Colonial Office codebook; shares parchment/chuffiness terms with Lansdowne reply. Exhaustive single-shift and periodic Slater checks returned no coherent English reading. Uncertain or damaged tokens kept bracketed: punishi[?] (partially cut right margin edge on telegraph slip).
-
-### 1885: Lansdowne's Coded Reply to Chapelries: Pushing Forward Post-Rebellion Honours
-- URL: https://undeciphered.ca/ciphers/w3s5-1885-sep11-lansdowne-chapelries-cmg-reply/
-- Byline: Marquess of Lansdowne, Governor General of Canada (Ottawa) to Colonial Office (telegraphic address Chapelries, London) · 11 September 1885
-- Cipher / Key: Unsolved Colonial Office codebook; echoes parchment/chuffiness pair from T-2531 frame 415
-- Shelfmark: LAC RG 7 G 21 (Governor General's Office), Vol. 684, File 835 pt. 1-1, Reel T-2531, frame 418 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_t2531/418
-- Summary: Answering Colonial Secretary Stanley two days after frame 415, Governor General Lansdowne drafted this terse outgoing cipher to the Colonial Office under its official cable address Chapelries.
-- Key status: Unidentified; 0% key recovery.
-- Raw ciphertext: Chapelries London Shall not parchment any chuffiness. Please proceed camelia Castorbean. Lansdowne
-- Verification: Transcribed directly from LAC RG 7 G 21 (Governor General's Office), Vol. 684, File 835 pt. 1-1, Reel T-2531, frame 418. Cipher system notes: Unsolved Colonial Office codebook; echoes parchment/chuffiness pair from T-2531 frame 415. Exhaustive single-shift and periodic Slater checks returned no coherent English reading. Uncertain or damaged tokens kept bracketed: parchment, chuffiness, camelia, Castorbean (Colonial Office codebook entries).
+- Notes: Open archival cipher with no recovered key or codebook lookup yet. Verify all cipher tokens directly against the linked official scan.
 
 ### 1886: Colonial Secretary Granville's Coded Knighthood Cable for Chief Justice Meredith
 - URL: https://undeciphered.ca/ciphers/w3s5-1886-may28-granville-lansdowne-meredith-knighthood/
@@ -213,26 +229,31 @@ The 1942 Kovach letter remains a 92% partial reading; see its record in the next
 - Key status: Unidentified; 0% key recovery.
 - Raw ciphertext: Approvedly Knighthood Meredith Rustically Agent Baluster fees Granville
 - Verification: Transcribed directly from LAC RG 7 G 21 (Governor General's Office), Vol. 684, File 835 pt. 1-1, Reel T-2531, frame 451. Cipher system notes: Unsolved Colonial Office codebook; clear tokens Knighthood, Meredith, Agent, fees. Exhaustive single-shift and periodic Slater checks returned no coherent English reading. Uncertain or damaged tokens kept bracketed: Approvedly, Rustically, Baluster (Colonial Office codebook entries).
+- Notes: Open archival cipher with no recovered key or codebook lookup yet. Verify all cipher tokens directly against the linked official scan.
 
-### 1886: Puckball 160755: Five-Sheet British Diplomatic Six-Digit Cipher on the 1886 Bering Sea Seizures
+### 1886: Puckball 160755: Five-Sheet British Diplomatic Numeric Cipher on the 1886 Bering Sea Seizures
 - URL: https://undeciphered.ca/ciphers/w3s5-1886-sep22-russell-sackville-west-bering-sea-digits/
 - Byline: General Sir Alexander Russell (Administrator of Canada, Halifax, N.S.) to Sir Lionel Sackville-West (British Minister, Washington, D.C.) · 22 September 1886
-- Cipher / Key: Unsolved 6-digit diplomatic numeric cipher (Puckball + 86 six-digit groups across 3 filmed sheets)
+- Cipher / Key: British Foreign Office 4-digit numeric codebook (0024-9872, unified 6-cable series; 514 digits regrouped into 128 four-digit codes; physical UK TNA table pending)
 - Shelfmark: LAC RG 7 G 21 (Governor General's Office), Vol. 48, File 158-1 pt. 1b, Reel T-200, frames 1143, 1145-1146 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_t200/1143
-- Summary: Sent from Halifax to the British Legation in Washington during the 1886 Bering Sea sealing crisis, this multi-sheet Canadian Pacific telegraph carries an extraordinary British Foreign Office six-digit diplomatic...
+- Summary: Administrator Lord Alexander Russell wires Washington Canada's formal protest over U.S. seizures of three Victoria sealing schooners. Contemporary substance located on T-200 frames 1154-1160; the 4-digit FO codebook remains unidentified.
 - Key status: Unidentified; 0% key recovery.
 - Raw ciphertext: Puckball 160755 522836 172431 103610 465631 241418 533279 099256 178217 241995 308037 672808 465668 671016 676020 373636 715111 827360 172478 751532 925637 676523 692578 482836 925619 692077 178240 692966 652331 103610 465637 491016 376711 835784 121260 031724 636421 092808 925667 602037 664671 [Sheet 3:] 935 557292 561969 178255 482836 151210 424 101665 233016 794555 729263 178264 726 283679 777529 725750 024801 227828 512 593215 124190 117424 058143 235035 339 872610 162193 404728 366862 474 [Sheet 5:] 136892 283647 212966 129234 176523 301679 452808 926355 081016 715173 954302 175925 015970 617585 672836 599317 823767 44
-- Verification: Transcribed directly from LAC RG 7 G 21 (Governor General's Office), Vol. 48, File 158-1 pt. 1b, Reel T-200, frames 1143, 1145-1146. Cipher system notes: Unsolved 6-digit diplomatic numeric cipher (Puckball + 86 six-digit groups across 3 filmed sheets). Exhaustive single-shift and periodic Slater checks returned no coherent English reading. Uncertain or damaged tokens kept bracketed: 925637 vs 925657 on Sheet 1; 557292 vs 557272 on Sheet 3.
+- Archival reading: Substance (T-200 f1154-1157): The Canadian schooners 'Thornton', 'Onward' and 'Carolina' were seized on the 1st of August in Behring's Sea by the United States Cutter Corwin. The Captain and mate of the 'Thornton' were tried in the District Court of the United States at Sitka on the 30th of August... The Prisoners were found guilty. The master of the Thornton was fined $500 and sentenced to imprisonment for thirty days. The mate was fined $300 and sentenced to thirty days imprisonment. The officers of the other two vessels were also tried and similar penalties imposed upon them. The Government of Canada protests against the claim of the United States to the sole sovereignty over Behring's Sea 700 miles east of the Westerly Boundary of Alaska defined by Article I of the Treaty of March 30th 1867 as contrary to the admitted principles of International law... The foregoing facts have also been communicated to Sir Lionel West.
+- Verification: Transcribed from LAC RG 7 G 21, Vol. 48, File 158-1 pt. 1b, Reel T-200, frames 1143 and 1145 to 1146. Complete contemporary substance sits on T-200 frames 1154 to 1157 (fair copy frames 1158 to 1160). Regrouping the 6-digit telegraph check blocks into 4-digit groups exposes shared Foreign Office codes 2966 (in 5 of 6 cables), 2836, and 4656 (shared with the March 1889 Edwardes and Stanley cables); leading digits are strongly non-uniform (chi-squared = 74.24 across the unified series), ruling out additive superencipherment.
+- Notes: Contemporary archival substance survives on T-200 frames 1154 to 1160, but the physical British Foreign Office 4-digit codebook table (UK National Archives) is still required for word-for-word decryption.
+- Credit: Contemporary substance copy on LAC RG 7 G 21, Reel T-200, frames 1154-1160.
 
-### 1887: Dewdney's Unsolved Six-Word Cipher Telegram From Regina (March 19, 1887)
-- URL: https://undeciphered.ca/ciphers/w3-s3-1887-mar19-dewdney-short-six-word-cipher/
-- Byline: Edgar Dewdney (Lieutenant-Governor, North-West Territories, Regina) to Sir John A. Macdonald (Prime Minister, Ottawa) · 19 March 1887
-- Cipher / Key: Exhaustive 25,000-shift Slater search and Dewdney -(1201-19)=-1182 check inconclusive on 6 tokens
-- Shelfmark: LAC MG 26 A (Macdonald Papers), Vol. 213 (item e008481213) | Source: https://central.bac-lac.gc.ca/.item?app=fonandcol&id=e008481213&op=jpg
-- Summary: This terse six-word telegram sent by Edgar Dewdney from Regina in March 1887 defies both his 1887 -(1201 - day) formula and an exhaustive 25,000-shift Slater sweep.
+### 1886: North Atlantic Fisheries Crisis: Colonial Secretary Edward Stanhope's Confidential 34-Group 6-Digit Cipher to Lord Lansdowne
+- URL: https://undeciphered.ca/ciphers/w5s2-1886-dec27-stanhope-lansdowne-fisheries/
+- Byline: Rt. Hon. Edward Stanhope, Secretary of State for the Colonies (London) to Marquis of Lansdowne, Governor General of Canada (Ottawa) · 27 December 1886
+- Cipher / Key: Unsolved proprietary British Colonial Office 6-digit figure cipher (34 six-digit groups plus 3-digit closing group 880, spanning 004241 to 881145); open codebook not available on Canadiana Heritage or Internet Archive.
+- Shelfmark: LAC RG 7 G 21 (Governor General's Numbered Files), Vol. 39, File 130 Pt. 11a, Reel T-197, frames 1500-1501 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_t197/1501
+- Summary: Marked 'Confidential' by Permanent Under-Secretary Robert G. W. Herbert on December 27, 1886, this 34-group six-digit Colonial Office cipher from Edward Stanhope to Lord Lansdowne arrived during...
 - Key status: Unidentified; 0% key recovery.
-- Raw ciphertext: Interesting absurdly osteyd person haughtily adjourn
-- Verification: Transcribed directly from LAC MG 26 A (Macdonald Papers), Vol. 213 (item e008481213). Cipher system notes: Exhaustive 25,000-shift Slater search and Dewdney -(1201-19)=-1182 check inconclusive on 6 tokens. Exhaustive single-shift and periodic Slater checks returned no coherent English reading. Uncertain or damaged tokens kept bracketed: osteyd.
+- Raw ciphertext: 275571 466286 241571 861232 770115 436102 718617 131474 631819 835973 171316 545815 165411 151983 170436 414629 405416 397173 772965 543412 329547 871704 819025 004241 618780 825973 656759 738252 508777 501115 647764 881145 488636 880
+- Verification: Transcribed directly from LAC RG 7 G 21 (Governor General's Numbered Files), Vol. 39, File 130 Pt. 11a, Reel T-197, frames 1500-1501. Cipher system notes: British Colonial Office 6-digit figure cipher (Confidential 'Colonial F.G.'). Unsolved proprietary British Colonial Office 6-digit figure cipher (34 six-digit groups plus 3-digit closing group 880, spanning 004241 to 881145); open codebook not available on Canadiana Heritage or Internet Archive. Adjacent microfilm frames and contemporary Confidential Print volumes were audited and contain no contemporary decode or paraphrase. Transcription notes: 543412 (row 5, column 4: close scan inspection confirms 543412 over 643412).
+- Notes: Open archival cipher with no recovered codebook table yet. Verify all figure groups directly against the linked official microfilm.
 
 ### 1887: Unsolved Interior Department Cipher: Fred White at Regina Wires Dominion Land Commissioner H. H. Smith in Winnipeg
 - URL: https://undeciphered.ca/ciphers/w3s1-1887-nov29-white-smith-winnipeg-unsolved-interior/
@@ -243,6 +264,7 @@ The 1942 Kovach letter remains a 92% partial reading; see its record in the next
 - Key status: Unidentified; 0% key recovery.
 - Raw ciphertext: Regina 29th Nov 1887. To H. H. Smith, Land Commr., Winnipeg. Shall be detained here few days. inertness lech. Batavia. Fred. White
 - Verification: Transcribed directly from LAC RG 18, Vol. 2302 (NWMP Commissioner's Office Telegrams), Reel T-6962, frame 612. Cipher system notes: Unsolved: resists exhaustive 25,000-shift Slater search, Era 1 -500, Era 2 (-799, -997), and Era 3 -547 (likely Dept. of the Interior code shared with Land Commissioner H. H. Smith). Exhaustive single-shift and periodic Slater checks returned no coherent English reading. Uncertain or damaged tokens kept bracketed: inertness / lech / Batavia (three-word cipher phrase outside the standard NWMP Police Cipher).
+- Notes: Open archival cipher with no recovered key or codebook lookup yet. Verify all cipher tokens directly against the linked official scan.
 
 ### 1888: Unsolved 'Private Cypher' Between Commissioner Herchmer and Comptroller Fred White on a Sensitive Personnel Matter
 - URL: https://undeciphered.ca/ciphers/w3s1-1888-jun04-herchmer-white-private-cypher-unsolved/
@@ -253,6 +275,7 @@ The 1942 Kovach letter remains a 92% partial reading; see its record in the next
 - Key status: Unidentified; 0% key recovery.
 - Raw ciphertext: Regina 4th June 1888. To Fred White, NWMP Ottawa. Am going to Edmonton as soon as some action is taken in private matter referred to I hope this week. (Private Cypher) Schroder - World - indiscretion - Clan - Cenotaph - uncommonly - Cawing. Sgd L. W. Herchmer
 - Verification: Transcribed directly from LAC RG 18, Vol. 2303 (NWMP Commissioner's Office Telegrams), Reel T-6963, frame 131. Cipher system notes: Unsolved: explicitly tagged '(Private Cypher)' by Herchmer; resists all 25,000 single Slater shifts, periodic keys, Era 1 -500, Era 2 (-799, -997), and Era 3 -547/-556. Exhaustive single-shift and periodic Slater checks returned no coherent English reading. Uncertain or damaged tokens kept bracketed: Schroder / World / indiscretion / Clan / Cenotaph / uncommonly / Cawing (seven-word Private Cypher block confirmed 100% visually).
+- Notes: Open archival cipher with no recovered key or codebook lookup yet. Verify all cipher tokens directly against the linked official scan.
 
 ### 1891: Four Days Before Macdonald's Final Election: Victor Chateauvert's Unsolved Quebec Bridge Cipher
 - URL: https://undeciphered.ca/ciphers/w2-1891-mar01-chateauvert-quebec-bridge-unsolved/
@@ -263,6 +286,7 @@ The 1942 Kovach letter remains a 92% partial reading; see its record in the next
 - Key status: Unidentified; 0% key recovery.
 - Raw ciphertext: Have you received my cypher message awaiting answer Coemption Cologne belgrade bessom. Victor Chateavert
 - Verification: Transcribed directly from LAC MG 26 A (Macdonald Papers), LAC ID 518785, folio 249665 (item e008635907; verso Pitman shorthand e008635908). Cipher system notes: Unsolved 4-codeword commercial cipher (belgrade absent from 1888 Slater). Exhaustive single-shift and periodic Slater checks returned no coherent English reading. Uncertain or damaged tokens kept bracketed: Coemption / Cologne / belgrade / bessom (four unkeyed commercial codewords; absent from standard Slater 1888 shifts).
+- Notes: Open archival cipher with no recovered key or codebook lookup yet. Verify all cipher tokens directly against the linked official scan.
 
 ### 1891: Macdonald's Election-Dissolution Cable to Sir Alexander Galt in Private Commercial Code
 - URL: https://undeciphered.ca/ciphers/w3-s3-1891-feb06-macdonald-galt-parliament-dissolved-codebook/
@@ -273,6 +297,7 @@ The 1942 Kovach letter remains a 92% partial reading; see its record in the next
 - Key status: Unidentified; 0% key recovery.
 - Raw ciphertext: No trouble. Parliament dissolved. Intermediate. Jupiter, transact. cook. linen.
 - Verification: Transcribed directly from LAC MG 26 A (Macdonald Papers), Vol. 530, Letterbook 27 (item e008466365). Cipher system notes: Exhaustive 25,000-shift Slater search negative; private Galt/Cutbill code. Exhaustive single-shift and periodic Slater checks returned no coherent English reading.
+- Notes: Open archival cipher with no recovered key or codebook lookup yet. Verify all cipher tokens directly against the linked official scan.
 
 ### 1891: Joseph Pope's Unsolved Prince Edward Island Election Cipher to Donald Ferguson
 - URL: https://undeciphered.ca/ciphers/w3-s3-1891-feb06-pope-ferguson-pei-howlan-election-cipher/
@@ -283,6 +308,7 @@ The 1942 Kovach letter remains a 92% partial reading; see its record in the next
 - Key status: Unidentified; 0% key recovery.
 - Raw ciphertext: Howlan desires me to wire you he is strongly of opinion that. vehicle. maligner. madden. silly. bigness. spareness. sensuality. afternoon. I agree with him encamp. weather. Howlan and Hunt left for home this morning. General outlook splendid.
 - Verification: Transcribed directly from LAC MG 26 A (Macdonald Papers), Vol. 530, Letterbook 27 (item e008466361). Cipher system notes: Exhaustive 25,000-shift Slater search negative (contains non-Slater token 'maligner'). Exhaustive single-shift and periodic Slater checks returned no coherent English reading. Uncertain or damaged tokens kept bracketed: madden.
+- Notes: Open archival cipher with no recovered key or codebook lookup yet. Verify all cipher tokens directly against the linked official scan.
 
 ### 1892: HMS Leander to Petropavlovsk: Ripon's Coded Pacific Cable on Russian Seizures of Canadian Sealers
 - URL: https://undeciphered.ca/ciphers/w3s5-1892-sep26-ripon-stanley-russian-sealing-seizures/
@@ -293,46 +319,7 @@ The 1942 Kovach letter remains a 92% partial reading; see its record in the next
 - Key status: Unidentified; 0% key recovery.
 - Raw ciphertext: Cognizence your pitchston associable anothers felt by Emulatress breasthook Sailors Embarked on Sealing Schooners forgetting ordered footmantle Leander ta objections petropaulo [Sheet 2:] hakodate drowth armourer polecat any seamen of Captured Sealers sparkled tamacting shipment necessary facilities belch apathetic to russian firmlier Ripon
 - Verification: Transcribed directly from LAC RG 7 G 21 (Governor General's Office), Vol. 89, File 181 pt. 2, Reel T-831, frames 66-67. Cipher system notes: Unsolved 2-sheet Colonial Office codebook; clear mentions of HMS Leander, Petropavlovsk, Hakodate. Exhaustive single-shift and periodic Slater checks returned no coherent English reading. Uncertain or damaged tokens kept bracketed: ta (telegraph garble for to); petropaulo (Petropavlovsk); tamacting visually verified on zoom.
-
-### 1899: Chapelries Coded Cable to Earl of Minto on the West Indies Steamship Subsidy
-- URL: https://undeciphered.ca/ciphers/w3s5-1899-nov27-chapelries-minto-west-indies-subsidy/
-- Byline: Colonial Office (telegraphic address Chapelries, London) to Earl of Minto, Governor General of Canada (Ottawa) · 27 November 1899
-- Cipher / Key: Unsolved Colonial Office codebook (6 enciphered codewords plus clear 'steamship subsidy')
-- Shelfmark: LAC RG 7 G 21 (Governor General's Office), Vol. 217, File 358 pt. 1, Reel T-1178, frame 1809 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_t1178/1809
-- Summary: Cabled from London in November 1899 during negotiations over the subsidized Halifax to West Indies mail steamship contract, this terse Colonial Office cipher reached Governor General Minto with zero accompanying decode.
-- Key status: Unidentified; 0% key recovery.
-- Raw ciphertext: Annotinus rumourful enlarging associable halogen steamship subsidy Chapelries
-- Verification: Transcribed directly from LAC RG 7 G 21 (Governor General's Office), Vol. 217, File 358 pt. 1, Reel T-1178, frame 1809. Cipher system notes: Unsolved Colonial Office codebook (6 enciphered codewords plus clear 'steamship subsidy'). Exhaustive single-shift and periodic Slater checks returned no coherent English reading. Uncertain or damaged tokens kept bracketed: Annotinus, rumourful, enlarging, associable, halogen (Colonial Office codewords).
-
-### 1902: Joseph Chamberlain's Three-Sheet Coded Cable to Minto Ahead of the 1902 Colonial Conference
-- URL: https://undeciphered.ca/ciphers/w3s5-1902-may09-chamberlain-minto-newfoundland-conference/
-- Byline: Joseph Chamberlain, Secretary of State for the Colonies (London) to Earl of Minto, Governor General of Canada (Ottawa) · 9 May 1902
-- Cipher / Key: Unsolved 3-sheet Colonial Office codebook (73 words); clear anchors Fishery, Imperial, Conference
-- Shelfmark: LAC RG 7 G 21 (Governor General's Office), Vol. 109, File 202 pt. 6, Reel T-837, frames 1486-1488 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_t837/1486
-- Summary: One month before the 1902 Colonial Conference opened in London, Colonial Secretary Joseph Chamberlain cabled Governor General Minto across three unglossed sheets concerning an eighteen-month fishery truce and...
-- Key status: Unidentified; 0% key recovery.
-- Raw ciphertext: Coalmine pathos Ironwood Flabbiness Have Moribund Delay asthma means that Matter Befitted Crackrope During present puppetsand propining Involving Cuirassier Eighteen Months Fishery Aigremore Profusion Any Imperial Reasons Reticency [Sheet 2:] Justify Cuirassier But Bedarkened Retrench Flabbiness That Quassin Allusory Mutilators Sesterces If proposals Submitted By Fissility At Conference are Abstringe Them Shackling Bilobed Aulnage Approached Famegiving If However Flabbiness [Sheet 3:] Reject this suggestion and Ninescore Adenalgia Fishery Simestrial Abbreviate Refuse Their Antlike Chamberlain
-- Verification: Transcribed directly from LAC RG 7 G 21 (Governor General's Office), Vol. 109, File 202 pt. 6, Reel T-837, frames 1486-1488. Cipher system notes: Unsolved 3-sheet Colonial Office codebook (73 words); clear anchors Fishery, Imperial, Conference. Exhaustive single-shift and periodic Slater checks returned no coherent English reading. Uncertain or damaged tokens kept bracketed: puppetsand (likely two codewords run together by telegraph clerk).
-
-### 1905: Colonial Secretary Lyttelton's Coded Cable on Extending the 1894-1895 Anglo-Japanese Treaty to Canada
-- URL: https://undeciphered.ca/ciphers/w3s5-1905-lyttelton-grey-anglo-japanese-convention/
-- Byline: Alfred Lyttelton, Secretary of State for the Colonies (London) to Earl Grey, Governor General of Canada (Ottawa) · 1905
-- Cipher / Key: Unsolved typed Colonial Office codebook; clear anchors include Canada, 1894, 1895, and Tokyo
-- Shelfmark: LAC RG 7 G 21 (Governor General's Office), Vol. 179, File 304 pt. 1b, Reel T-1165, frame 944 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_t1165/944
-- Summary: Typed on a Great North Western cable blank, this unglossed Colonial Office cipher from Colonial Secretary Alfred Lyttelton to Governor General Earl Grey outlines a proposed special convention extending the 1894 and...
-- Key status: Unidentified; 0% key recovery.
-- Raw ciphertext: Rumpelpost and dealing 313 puerpfal himella propose special convention orator antlike Canada of secondary 1894 and conditrix 1895 amurcous Tokio headgear send draft deflected you collastic pinmaker whether kinetic allusory its terms. Lytteton.
-- Verification: Transcribed directly from LAC RG 7 G 21 (Governor General's Office), Vol. 179, File 304 pt. 1b, Reel T-1165, frame 944. Cipher system notes: Unsolved typed Colonial Office codebook; clear anchors include Canada, 1894, 1895, and Tokyo. Exhaustive single-shift and periodic Slater checks returned no coherent English reading. Uncertain or damaged tokens kept bracketed: puerpfal, himella, conditrix, amurcous, collastic (typed Colonial Office codewords).
-
-### 1907: Unsolved Pacific Trade Cable: Grand'Mere Newsprint Shipments to Melbourne
-- URL: https://undeciphered.ca/ciphers/w3s4-1907-sep10-grandmere-melbourne-pacific-cable-unsolved/
-- Byline: Laurentide Paper Co. / Grand'Mere, Quebec (for Carmichael & Wilson) to Canadian Commercial Agent ('Canadian Melb', Melbourne, Victoria, Australia) · 10 September 1907
-- Cipher / Key: Unsolved 42-word commercial cable (non-Slater mixed English/Latin/German roots: Bondfolk, franzmebst, Carpolite, propagavit, Krabbelr, Krabice)
-- Shelfmark: LAC MG 26 G (Laurier Papers), Reel C-855, frames 771-772, folios 132795-132796 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c855/771
-- Summary: Preserved on official Commonwealth of Australia Postmaster-General's cable blanks stamped Melbourne September 11, 1907, this two-sheet Pacific cablegram from Grand'Mere, Quebec encodes newsprint contracts routed...
-- Key status: Unidentified; 0% key recovery.
-- Raw ciphertext: Canadian Melb Carmichael Wilson Bondfolk Bezzle us australasia franzmebst [clerk repeat query: franzoboot ?] Them Heftest newzealand Contract Virginian Carpolite Mountroyal Carmine Carolling Carpulet Carbine Parts Caravan Carbuncle Carking Mountemple 110 Haydes 6 Newnes Capitoline Bravado Trader 435 propagavit 428 propelling Krabbelr Krabice Capitulate Balance Caresing
-- Verification: Transcribed directly from LAC MG 26 G (Laurier Papers), Reel C-855, frames 771-772, folios 132795-132796. Cipher system notes: Unsolved 42-word commercial cable (non-Slater mixed English/Latin/German roots: Bondfolk, franzmebst, Carpolite, propagavit, Krabbelr, Krabice). Exhaustive single-shift and periodic Slater checks returned no coherent English reading. Uncertain or damaged tokens kept bracketed: Steamship names clear (Virginian, Mount Royal, Mount Temple) alongside publisher Newnes and sequential 'Car*'/'Cap*'/'Krab*' commercial codebook groups encoding tonnages, grades, and freight rates across Australasia and New Zealand.
+- Notes: Open archival cipher with no recovered key or codebook lookup yet. Verify all cipher tokens directly against the linked official scan.
 
 ### 1910: Unsolved Pacific Diplomacy: Laurier Cables NZ PM Sir Joseph Ward on Steamer Call
 - URL: https://undeciphered.ca/ciphers/w3s4-1910-sep15-laurier-ward-nz-tariff-steamer-unsolved/
@@ -343,6 +330,7 @@ The 1942 Kovach letter remains a 92% partial reading; see its record in the next
 - Key status: Unidentified; 0% key recovery.
 - Raw ciphertext: Gilthead obardeo our reptatura call of Canada Australian saligots at glancingly rameses of preference enjoyed in Canada by glancingly on important animalness of aratorio while Canada tousacom always neophytes even closer ciarpame glancingly rather than mollifiers anecdote yet from glancingly standpoint call tollbooth marshbit greater benefit than preference in Canada this view is expenseful natura of request but gigantean genovesato tichorhin giantlike slackear danderness so that pernigram some cogitative ebbtest eclusa magpieperc tollbooth at glancingly. LAURIER.
 - Verification: Transcribed directly from LAC MG 26 G (Laurier Papers), Reel C-894, frame 514, folio 174800. Cipher system notes: Unsolved semi-plaintext commercial codebook (repeating codewords: gilthead, glancingly, gigantean, tollbooth; non-Slater Latin/Italian/French roots). Exhaustive single-shift and periodic Slater checks returned no coherent English reading. Uncertain or damaged tokens kept bracketed: Repeating thematic codewords: glancingly (likely New Zealand / Auckland), gigantean (government / steamship line), gilthead (your telegram / reply), tollbooth (steamers / contract); non-Slater roots (obardeo, saligots, ciarpame, genovesato, eclusa).
+- Notes: Open archival cipher with no recovered key or codebook lookup yet. Verify all cipher tokens directly against the linked official scan.
 
 ### 1910: Unsolved Companion Cable: Laurier to NZ PM Ward on Mail Steamer Contractors
 - URL: https://undeciphered.ca/ciphers/w3s4-1910-sep26-laurier-ward-nz-mail-contract-unsolved/
@@ -353,38 +341,9 @@ The 1942 Kovach letter remains a 92% partial reading; see its record in the next
 - Key status: Unidentified; 0% key recovery.
 - Raw ciphertext: Unfrozen unfuelled amtruent today inductile gilthead that sarcophagy forthwith notify contractors heavenborn gigantean permission mahoganies call each way at glancingly corollist present and am hippomena gilthead comblames also informing gilthead that cantreth gigantean is obdormio ingluvies on call at glancingly corollated when awarded from and after aptista next. LAURIER.
 - Verification: Transcribed directly from LAC MG 26 G (Laurier Papers), Reel C-894, frame 872, folio 175176. Cipher system notes: Unsolved companion cable using identical codebook as Sept 15 wire (shared codewords: gilthead, gigantean, glancingly). Exhaustive single-shift and periodic Slater checks returned no coherent English reading. Uncertain or damaged tokens kept bracketed: Shares exact codebook vocabulary with C-894 frame 514 (gilthead, gigantean, glancingly) plus Latinate entries (obdormio, ingluvies, aptista, amtruent).
+- Notes: Open archival cipher with no recovered key or codebook lookup yet. Verify all cipher tokens directly against the linked official scan.
 
-### 1911: Lewis Harcourt's Coded Cable to Earl Grey During the 1911 Anglo-Japanese Treaty Renewal
-- URL: https://undeciphered.ca/ciphers/w3s5-1911-may31-harcourt-grey-anglo-japanese-treaty/
-- Byline: Lewis Harcourt, Secretary of State for the Colonies (London) to Earl Grey, Governor General of Canada (Ottawa) · 31 May 1911
-- Cipher / Key: Unsolved typed Colonial Office codebook (7 enciphered codewords signed Harcourt)
-- Shelfmark: LAC RG 7 G 21 (Governor General's Office), Vol. 178, File 304 pt. 1a, Reel T-1165, frame 784 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_t1165/784
-- Summary: Sent from London on May 31, 1911 during the final weeks of the 1911 Anglo-Japanese Commercial Treaty renewal, this crisp typed cable from Colonial Secretary Lewis Harcourt to Governor General Earl Grey carries seven...
-- Key status: Unidentified; 0% key recovery.
-- Raw ciphertext: Undersign roughlier is clerkship glaciation annuletty apedrear Harcourt
-- Verification: Transcribed directly from LAC RG 7 G 21 (Governor General's Office), Vol. 178, File 304 pt. 1a, Reel T-1165, frame 784. Cipher system notes: Unsolved typed Colonial Office codebook (7 enciphered codewords signed Harcourt). Exhaustive single-shift and periodic Slater checks returned no coherent English reading. Uncertain or damaged tokens kept bracketed: roughlier, clerkship, glaciation, annuletty, apedrear (Colonial Office codewords).
-
-### 1926: Unsolved 1926 Election Wire: PMO to PEI Premier Stewart on Campaign Speaker
-- URL: https://undeciphered.ca/ciphers/w3s4-1926-aug20-merriam-stewart-pei-speaker-unsolved/
-- Byline: A. W. Merriam (Private Secretary to PM Arthur Meighen, Ottawa) to Hon. James D. Stewart (Premier of Prince Edward Island, Charlottetown) · 20 August 1926
-- Cipher / Key: Unsolved 8-token short cipher with repeating pattern A B A C B C (cunningham carried herbage carried acquaintable herbage acquaintable notorious)
-- Shelfmark: LAC MG 26 I (Meighen Papers), Reel C-3479, frame 450, folio 087068 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c3479/450
-- Summary: Wired from the Prime Minister's Office to Prince Edward Island Premier James D. Stewart three weeks before the September 1926 election, this eight-word encrypted clause conceals the name and vetting of a headline...
-- Key status: Unidentified; 0% key recovery.
-- Raw ciphertext: Further reference your wire cunningham carried herbage carried acquaintable herbage acquaintable notorious be satisfactory speaker for Island. A. W. Merriam.
-- Verification: Transcribed directly from LAC MG 26 I (Meighen Papers), Reel C-3479, frame 450, folio 087068. Cipher system notes: Unsolved 8-token short cipher with repeating pattern A B A C B C (cunningham carried herbage carried acquaintable herbage acquaintable notorious). Exhaustive single-shift and periodic Slater checks returned no coherent English reading. Uncertain or damaged tokens kept bracketed: cunningham / carried / herbage / acquaintable / notorious (5 distinct tokens in an 8-word sequence resisting all 25,000 fixed Slater shifts; too short for reliable rotating-key statistics).
-
-### 1926: Unsolved Dominion Code: Australian PM Stanley Bruce's 91-Group Imperial Cable
-- URL: https://undeciphered.ca/ciphers/w3s4-1926-jul23-bruce-meighen-australia-imperial-unsolved/
-- Byline: Rt. Hon. Stanley M. Bruce (Prime Minister of Australia, Melbourne) to Rt. Hon. Arthur Meighen (Prime Minister of Canada, Ottawa) · 23 July 1926
-- Cipher / Key: Unsolved 91-group 10-letter Dominion cable (repeating 5-letter half-groups such as CRYEF, SIWIW, ZARKA, FAACT, OJGIP, PYWTY)
-- Shelfmark: LAC MG 26 I (Meighen Papers), Reel C-3551, frames 633-634, folios 089684-089685 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c3551/633
-- Summary: Cabled from Melbourne to Ottawa three weeks after Arthur Meighen took office in the King-Byng crisis, Australian Prime Minister Stanley Bruce sends a 91-group, two-sheet ten-letter Dominion cipher ahead of the 1926...
-- Key status: Unidentified; 0% key recovery.
-- Raw ciphertext: VNTUCFAACT ZARKAGENVI CRYEFOIJYX PYWTYEXMOZ OPCREOHKVA OTOMTHIEOT CRYEFHIEOT GIBYNUQUAW FUEXAESILL ECZINOGREL MAOLPNOTCE ALCPYTOCTY ECZINJEQMN SIWIWOEILP PYWTYUQUAW OTOROUKBUB AMRIPNOLIG OBNYAOSTNO OIRYPLHOGO VRYCOOJGIP CUAGYORJYO OCEAGCRYEF WAHMASIWIW OFUGHICUNJ OVKAPUKBUB LHOGOGIDJA OWUPHVUBWO OJGIPOCEAG CRYEFGIDBI SIWIWSUEKA JUKIFVUBWO OJGIPBBEWY OAIMSOCBOV CRYEFSCEKS LODUEEFGID SIWIWNEVOA PLUDDPYWTY JUKIFVRYCO OJGIPJOHIO TREEIORJYO OCEAGCRYEF UPOVISCEKS GIBYNOELZY LODUEEFGID SIWIWORXAY OEISIISBRI TEGTEBASOT BEYXAUAMWY ANDAZSWIRN OMBAZRAYEH UGHTATREEI ZARKAPUCUV ODZOWOSKEG SBOBSOARNI OEGEYTYSDO DAGDOSIWIW SODUXUANIL EVAMPNUPIW CRYEFCREEZ TYREDOGVRU UCILLOYPUF FAACTZARKA GENVISIWIW IWYZZDAGDO OKVWIUIAGS OCBOVBAOOX ECROPOCBOV OHPEMONUCO GYLNYANJKU KOLLGOARNI AIPFYUXOXY SOLIBUILZO FEEIFEEOYG ODXEIOARNI MUXETEEOWI UANLIBAOOX CRYEFANJKU IHGULFYBAW OFSAPIRIZU AGPEBTYSDO UZEDASIWIW UXSUXFECVU IBYTAYLYBS FAACTZARKA GENVIBAOOX DAOVOIBIRS UXSUXAGREZ AWONDOOKEK BRUCE
-- Verification: Transcribed directly from LAC MG 26 I (Meighen Papers), Reel C-3551, frames 633-634, folios 089684-089685. Cipher system notes: Unsolved 91-group 10-letter Dominion cable (repeating 5-letter half-groups such as CRYEF, SIWIW, ZARKA, FAACT, OJGIP, PYWTY). Exhaustive single-shift and periodic Slater checks returned no coherent English reading. Uncertain or damaged tokens kept bracketed: 91 ten-letter artificial telegraph groups built from pairs of 5-letter pronounceable codewords (repeating roots CRYEF, SIWIW, ZARKA, FAACT, OJGIP, PYWTY, OCBOV, BAOOX); likely a Dominions Office inter-prime-ministerial codebook.
-
-## All 430 First Modern Readings and Key Reconstructions
+## All 481 First Modern Readings and Key Reconstructions
 
 ### 1744: Governor Beauharnois's decoy columns and 317 missing Québec men
 - URL: https://undeciphered.ca/ciphers/beauharnois-1744/
@@ -4274,3 +4233,514 @@ The 1942 Kovach letter remains a 92% partial reading; see its record in the next
 - Decoded plaintext: Consult friends: recommend man [as] secretary [for] Maritime Commission. Stop. Very energetic, competent, dependable, able man needed. Stop. Capable among other things preparing reports. Stop. Immediate attention necessary. Arthur Meighen.
 - Verification: Transcribed directly from LAC MG 26 I (Meighen Papers), Reel C-3550, frame 565, folio 088574. Decoded against Slater Telegraphic Code (1888 edition; Meighen Cabinet shift) (Shift -400 across all 11 cipher words (exact match on Maritime Commission)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or damaged tokens kept bracketed: metaphysician (1888 Slater 'man' / 'member' under shift -400; exact match in companion wire C-3479 frame 449).
 
+## Newly Added First Modern Readings (2026-12-18, expanded archive: 51 records)
+
+### 1855: Nova Scotia Treasurer Urges Howe Home from New York Before May Election
+- URL: https://undeciphered.ca/ciphers/w5s4_c1837_s085/
+- Byline: James McNab (Receiver General of Nova Scotia, Halifax) to Hon. Joseph Howe (New York) · 13 April 1855
+- Cipher / Key: 1855 Howe monoalphabetic substitution permutation (23 letters directly attested: A=L, B=I, C=P, D=V, E=F, G=U, I=Y, J=C, K=T, L=D, M=W, N=O, O=R, P=S, Q=N, R=X, S=M, T=K, U=H, V=B, X=E, Y=A, Z=G)
+- Shelfmark: LAC MG 24 B 29 (Joseph Howe Papers), Vol. 23, Reel C-1837, frames 891 to 892 (Telegraph Strip 85) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c1837/891
+- Summary: Printed onto narrow 1855 House telegraph paper tape during Joseph Howe's covert Crimean War recruitment trip to the United States, this Nova Scotia Liberal cipher pleads for his immediate return...
+- Raw ciphertext: [Frame 1:] HALIFAX XIIITH· HON·JOS·HOWE· NY· CYOKI·JNQPBLXO·BK·YLDBPYVAX·KN·UNAL·XAXIKBUQ·BQ·SYJ·BK·BP:QXJXPPYOJ·JNG·SHOULD BE HERE· PYEXKG·NE·CYOKJ·DEPENDS ON IT·WRITTEN YOU BY STEAMER·SGPK [Frame 2:] OULD BE HERE· PYEXKG·NE·CYOKJ·DEPENDS ON IT·WRITTEN YOU BY STEAMER·SGPK·JNSX·KUX·MUNAX·MBAA·VX·PUBEMOXJTXL·ANSWER BY TELEGRAPH· JAS·MC·NAB·
+- Decoded plaintext: Party consider it advisable to hold election in May. It is necessary you should be here. Safety of party depends on it. Written you by steamer. Must come, the whole will be shipwrecked. Answer by telegraph. Jas. McNab.
+- Verification: Transcribed directly from LAC MG 24 B 29 (Joseph Howe Papers), Vol. 23, Reel C-1837, frames 891 to 892 (Telegraph Strip 85). Decoded against 1855 Monoalphabetic Substitution on House Printing-Telegraph Tape (1855 Howe monoalphabetic substitution permutation (23 letters directly attested: A=L, B=I, C=P, D=V, E=F, G=U, I=Y, J=C, K=T, L=D, M=W, N=O, O=R, P=S, Q=N, R=X, S=M, T=K, U=H, V=B, X=E, Y=A, Z=G)). Adjacent microfilm frames were audited and contain no contemporary clerk decode.
+
+### 1855: Halifax Warns Howe That British Legion Silence Embarrasses Colonial Leaders
+- URL: https://undeciphered.ca/ciphers/w5s4_c1837_s096/
+- Byline: James McNab (Receiver General of Nova Scotia, Halifax) to Hon. Joseph Howe (New York) · 10 April 1855
+- Cipher / Key: 1855 Howe monoalphabetic substitution permutation (23 letters directly attested; exact match across all three House telegraph strip frames)
+- Shelfmark: LAC MG 24 B 29 (Joseph Howe Papers), Vol. 23, Reel C-1837, frames 893 to 895 (Telegraph Strip 96) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c1837/893
+- Summary: Three days before his election alarm, James McNab sent Joseph Howe this urgent 1855 cipher tape exposing diplomatic confusion around Britain's secret American recruitment drive. With silence from...
+- Raw ciphertext: [Frame 1:] HALIFAX IOTH· JOS· HOWE· NY· JUBXE· PYIP· JNSX· YK· NQJX· YQL· JNQEXO· MBKU· UBS· GQAXPP· JOYSCKNQ· LXPBOX· ING· KN· PRYI· PXQL· KUBP· KN· UBS· QNKUBQZ· EONS· XQZAYQL· JYQYLY· NO· JOYSCKN[?] [Frame 2:] EONS· XQZAYQL· JYQYLY· NO· JOYSCKNQ· JUBXE· PYIP· UBP· PBKGYKBNQ· XSVYOOYPPBQZ· TQNMP· QN· SNOX· EONS· INQ· YVNGK· COYJKBJYVBABKI· NE· OYDPBQZ: AXZBNQ· KUYQ· MUXQ· ING· AXEK· ANSWER IM [Frame 3:] EONS· XQZAYQL· JYQYLY· N[?]N· SNOX· EONS· INQ· YVNGK· COYJKBJYVBABKI· NE· OYDPBQZ: AXZBNQ· KUYQ· MUXQ· ING· AXEK· ANSWER IMMEDIATELY· JAS· MC· NAB· 96
+- Decoded plaintext: Chief says come at once and confer with him unless Crampton desire you to stay. Send this to him. Nothing from England, Canada, or Crampton. Chief says his situation embarrassing. Knows no more from you about practicability of raising legion than when you left. Answer immediately. Jas. McNab.
+- Verification: Transcribed directly from LAC MG 24 B 29 (Joseph Howe Papers), Vol. 23, Reel C-1837, frames 893 to 895 (Telegraph Strip 96). Decoded against 1855 Monoalphabetic Substitution on House Printing-Telegraph Tape (1855 Howe monoalphabetic substitution permutation (23 letters directly attested; exact match across all three House telegraph strip frames)). Adjacent microfilm frames were audited and contain no contemporary clerk decode.
+
+### 1855: John Morrow Demands Full Mail Report on Howe's New York Mission and Bank Bills
+- URL: https://undeciphered.ca/ciphers/w5s4_c1837_s105/
+- Byline: John Morrow (Halifax) to Hon. Joseph Howe (New York) · 26 March 1855
+- Cipher / Key: 1855 Howe monoalphabetic substitution permutation (23 letters directly attested; includes enciphered word VBAAP = BILLS embedded inside clear closing query)
+- Shelfmark: LAC MG 24 B 29 (Joseph Howe Papers), Vol. 23, Reel C-1837, frames 899 to 900 (Telegraph Strip 105) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c1837/899
+- Summary: Two weeks into Joseph Howe's 1855 mission to New York, Halifax agent John Morrow wired this enciphered paper tape pressing for full written explanations for allies at home. Even inside the...
+- Raw ciphertext: [Frame 1:] HALIFAX TWENTY SIXTH· HON· JOS· HOWE· NY· COYI· LN· VI· SYBA· MOBX· KUX· SUPK· YSCAX· LXKYBAP· NO· TAA· ING· ENO· KUX· BQENOSYKBNG· NE· EOBXQLP· YK· UNSX· YQL· AXK· BK· VX· BQ· XRCAYQYBNQ· NE· YAA· INGO· CONJXXLBQZP· P[?] [Frame 2:] IGO· CONJXXLBQZP· PN· KUYK· XDXOI· KJBQZ· VX· JAXYAI· GQLXOPKNUL· NS· BK· QNKUBGZ· WHAT VBAAP DO YOU MEAN FOR BANK OF COMMERCE· JOHN MORROW·
+- Decoded plaintext: Pray do by mail write the most ample details of all you [do] for the information of friends at home and let it be in explanation of all your proceedings so that every thing be clearly understood [or] it nothing. What bills do you mean for Bank of Commerce? John Morrow.
+- Verification: Transcribed directly from LAC MG 24 B 29 (Joseph Howe Papers), Vol. 23, Reel C-1837, frames 899 to 900 (Telegraph Strip 105). Decoded against 1855 Monoalphabetic Substitution on House Printing-Telegraph Tape (1855 Howe monoalphabetic substitution permutation (23 letters directly attested; includes enciphered word VBAAP = BILLS embedded inside clear closing query)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: NO TAA (transmitted telegraph slip for NE YAA = of all), NS BK QNKUBGZ (transmitted telegraph slip for or it nothing).
+
+### 1877: Sitting Bull Exile Crisis: British Charge d'Affaires F. R. Plunkett Reveals General Terry's Secret Double Instructions to Negotiate in Canada or Fight in the U.S.
+- URL: https://undeciphered.ca/ciphers/w5s2-1877-sep01-plunkett-richards-sitting-bull/
+- Byline: Hon. Francis Richard Plunkett, H.M. Charge d'Affaires (Washington, D.C.) to Hon. William Buell Richards, Deputy Governor of Canada (Ottawa) · 1 September 1877
+- Cipher / Key: Shift -10 across all 49 five-digit groups (log10p = -27.05; 26/42 rare hits, 19 core grammar hits, 3 bigrams; 49/49 groups resolved including Slater letter-S pluralization 19811->19801='S' for Instruction+S and Indian+S, plus geographic appendix 24450->24440='Canada')
+- Shelfmark: LAC RG 7 G 21 (Governor General's Numbered Files), Vol. 320, File 2001 Pt. 4b, Reel T-1386, frames 1071-1074 (Montreal Telegraph sheets 1072 & 1071, cover 1073-1074) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_t1386/1072
+- Summary: Sent from Washington on September 1, 1877 across two Montreal Telegraph sheets, this unglossed 49-group five-digit cipher from British Charge d'Affaires F. R. Plunkett decodes under 1870 Slater...
+- Raw ciphertext: 11111 13094 09593 01656 20272 15449 21566 22318 22323 00944 09850 23784 21556 11230 09340 10835 04651 11436 22323 23686 23828 07425 12040 19811 22494 00365 01538 04696 11148 22323 [Sheet 2:] 11657 19811 01421 21641 11436 24450 15580 22494 09042 22330 11148 22353 10603 05914 01926 12201 22323 23041 21570
+- Decoded plaintext: I learn from Assistant [Secretary] of State that the American General will start immediately for his command in the West with double instructions to act [as] Commissioner if the Indians are still in Canada or to [fight] them if they have [crossed] [back] into the United States.
+- Verification: Transcribed directly from LAC RG 7 G 21 (Governor General's Numbered Files), Vol. 320, File 2001 Pt. 4b, Reel T-1386, frames 1071-1074 (Montreal Telegraph sheets 1072 & 1071, cover 1073-1074). Decoded against Slater Telegraphic Code (1870 first edition, 5-digit numeric mode) (Shift -10 across all 49 five-digit groups (log10p = -27.05; 26/42 rare hits, 19 core grammar hits, 3 bigrams; 49/49 groups resolved including Slater letter-S pluralization 19811->19801='S' for Instruction+S and Indian+S, plus geographic appendix 24450->24440='Canada')). Adjacent frames T-1386 1060 to 1085 and Sitting Bull Confidential Prints on T-1386 and T-1387 contain no decode or paraphrase of Dispatch No. 63; Plunkett's separate postal letter (Dispatch No. 64, T-1385 frames 1854 to 1857) independently corroborates the decoded substance. Uncertain or variant tokens kept bracketed: 20272->20262 (1870 Slater 'Secretary'; 1888 table shifts adjacent 'Secrete'); 01538->01528 (1870 Slater 'As'; 1888 table has 'Ascended'); 09042->09032 (1870 Slater 'Fight'; adjacent to 09029-09030 Fighting/Fights); 05914->05904 (1870 Slater 'Crossed'; 1888 table places 'Crossed' at 05903); 01926->01916 (1870 Slater 'Back'; 1888 table shifts 'Back' to 01965).
+
+### 1885: Fort Qu'Appelle Warns Dewdney Over Theodore Dumas and South Branch Movements
+- URL: https://undeciphered.ca/ciphers/w5s4_c4595_f0166/
+- Byline: J. M. Rae (Indian Agent, Fort Qu'Appelle, N.W.T.) to Hon. Edgar Dewdney (Lieutenant-Governor of the N.W.T., Regina) · 8 April 1885
+- Cipher / Key: North-West Territories Indian Affairs key (Slater shift -101; rank 1 of 25,000 shifts of 25,000 shifts, log10p = -4.59)
+- Shelfmark: LAC MG 27 I C 4 (Edgar Dewdney Papers), Vol. 6, Reel C-4595, frame 166 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c4595/166
+- Summary: Sent at 10:25 pm from Fort Qu'Appelle thirteen days after Duck Lake, Indian Agent J. M. Rae used the territorial Slater -101 key to alert Lieutenant-Governor Edgar Dewdney about Theodore Dumas and...
+- Raw ciphertext: Form L, which terms and [?] agreed to by the sender of the following message. Check [?] No. Time 1025p 8 188 By Telegraph from Fort Quappelle To E Dewaney. Theoadore Dumas antecede materialize overt harmony brochure oar hither woman oar hither Calf extending Have no loftiness of needids wired for to Saskatchewan and possibly overts weeps articularly hilbus please instruct To secure prompt despatch send reply to Sansly diaconate reported at South branch JM McRae
+- Decoded plaintext: Theodore Dumas and many other Metis [not here] [?who], not here but expected. Have no list of names wired for to Saskatchewan and possibly others wanted are here; please instruct. [?Scouts/Saulteaux] [destitution/destruction?] reported at South Branch. J. M. Rae.
+- Verification: Transcribed directly from LAC MG 27 I C 4 (Edgar Dewdney Papers), Vol. 6, Reel C-4595, frame 166. Decoded against Slater Telegraphic Code (1870 edition, 25,000-word numeric shift) (North-West Territories Indian Affairs key (Slater shift -101; rank 1 of 25,000 shifts of 25,000 shifts, log10p = -4.59)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: woman (23844 - 101 = 23743 near who/whole), Sansly/Sanisty (19933 - 101 near safe/said), diaconate (6800 - 101 = 6699 destitution/destroyed).
+
+### 1897: Sifton Autograph Cable to Laurier at London's Cecil Hotel Using Cameron Cipher
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f0335/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Ottawa) to Prime Minister Hon. Wilfrid Laurier (Cecil Hotel, London, England) · 14 July 1897
+- Cipher / Key: Cameron cipher (explicitly named in cable header; newly recovered Slater 1888 shift -123, corroborated across 6 C-441 wires up to log10p = -11.68)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 335 (Telegram Book 1, p. 8) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/335
+- Summary: Written in Clifford Sifton's own handwriting during Queen Victoria's Diamond Jubilee, this transatlantic cable reached Prime Minister Wilfrid Laurier at London's Hotel Cecil. Its opening header...
+- Raw ciphertext: 8 Cable July 14th [?] Hon Wilfrid Laurier Cecil Hotel London - Eng Cameron cipher - Alimentation alloy tinsel relay. Henceforth optician allows gasping. anathematization communicating written tied obsequious Clifford Sifton
+- Decoded plaintext: Cameron cipher: Afraid agreement [they] refused. Have [offered] agreed further. Am coming [working/with] them now.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 335 (Telegram Book 1, p. 8). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Cameron cipher (explicitly named in cable header; newly recovered Slater 1888 shift -123, corroborated across 6 C-441 wires up to log10p = -11.68)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: tinsel (22416 - 123 = 22293 near they/terms), optician (15562 - 123 = 15439 of or offered), written (23992 - 123 = 23869 working/with).
+
+### 1898: Sifton Consults Senator Watson on Crow's Nest Pass Railway Labour Inquiry
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f0579/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Ottawa) to Hon. Robert Watson (Portage la Prairie, Man.) · 10 January 1898
+- Cipher / Key: Cameron / Manitoba Liberal key (newly recovered Slater 1888 shift -123; rank 1 of 25,000 shifts, log10p = -8.09)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 579 (Telegram Book 2, p. 255) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/579
+- Summary: As construction abuses along the Canadian Pacific Railway's Crow's Nest Pass line drew national outrage in January 1898, Clifford Sifton wired Manitoba ally Robert Watson in Slater -123. Sifton...
+- Raw ciphertext: 255 January 10th 1898. Hon Robert Watson, Portage La Prairie, Man. Assumed impanel Boyd appleton Winnipeg trimmed anthropophagi lansquenet craniological scintillated martial transmission queerly origin complicated transmission itinerary currency nook lansquenet membereds integral connotate. Awaiting answer important. Clifford Sifton. Charge Interior.
+- Decoded plaintext: Ask if [you] [appoint/recommend] Winnipeg Trades and Labour Council [select] man to put on commission to investigate Crow's Nest labour matters. Inquiry confidential. Awaiting answer; important.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 579 (Telegram Book 2, p. 255). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Cameron / Manitoba Liberal key (newly recovered Slater 1888 shift -123; rank 1 of 25,000 shifts, log10p = -8.09)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: Boyd appleton (24210/1275 - 123: proper-name slot + anticipate/appoint), scintillated (20100 - 123 near select/suggest).
+
+### 1898: Sifton Rejects Chilkat Pass Yukon Railway Unless Treaty Guarantees Transit
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f0681/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Ottawa) to Sir William Van Horne (President, Canadian Pacific Railway, Washington, D.C.) · 13 March 1898
+- Cipher / Key: Sifton to Van Horne CPR key (previously undocumented Slater 1888 shift -125; rank 1 of 25,000 shifts, log10p = -16.82)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 681 (Telegram Book 2, p. 357) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/681
+- Summary: At the height of the 1898 Klondike Gold Rush and the Alaska Panhandle dispute, Clifford Sifton wired CPR President William Van Horne in Washington using a newly recovered Slater -125 key. Ottawa...
+- Raw ciphertext: 357 March 13thn 1898 Sir William VanHorne Washington. D.C. Previous heir comprehend Nicholas limp . Wickedly allowe numbering provoking transmutation bye cameronians chilcat caracole beholding erotic urged rectifying bonding projec antibilious transportation umpires antibilious misconduct subjugates halve cameronians tussle forwarded thrill optimism Jeremiah. Clifford Sifton. Charge Interior.
+- Decoded plaintext: Premier has communicated your letter. We agree no proposal to build by Chilkat can be entertained unless reciprocal bonding privileges and transportation of troops and military stores guaranteed by treaty for term of years.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 681 (Telegram Book 2, p. 357). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Sifton to Van Horne CPR key (previously undocumented Slater 1888 shift -125; rank 1 of 25,000 shifts, log10p = -16.82)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: projec (right margin trims final letters of projects = privileges at -125).
+
+### 1898: Sifton Confronts Regina Over Breached Yukon Permit Agreement with Haultain
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f0713/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Ottawa) to Hon. James H. Ross (Regina, N.W.T.) · 2 June 1898
+- Cipher / Key: Scott's code / Ross Yukon-Territorial key (Slater 1888 shift -175; rank 1 of 25,000 shifts, log10p = -15.14)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 713 (Telegram Book 2, p. 389) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/713
+- Summary: Eleven days before Parliament separated the Yukon Territory from the North-West Territories, Clifford Sifton wired Regina ally James H. Ross in Slater -175 (explicitly named Scott's code). Sifton...
+- Raw ciphertext: June 2nd, 1898. Hon.James H.Ross, Regina,N.W.T. Agnes wrung reproaching tonnage wilderness alters blarney hauitain apace [?] titular obedient loth phosphates wonderfully triangle obend jumble triangle Yukon expended Fratricidal unbearable antediluvian [?] Fratricidal pierce vesting. Ought touting associate obtuseness triangle aforetime wilderness zero-n. Predicated exhortation generalship metallurgy titular touting associate judicians hib[?]teal warranted[?] Use Scott's code. clifford Sifton. 389
+- Decoded plaintext: You will remember there was agreement between Haultain and myself that no permits for spirits were to be issued to Yukon except for trifling amount for personal use. On this arrangement notice to administration was withdrawn. Positive evidence furnished me that this arrangement is being violated. Use Scott's code.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 713 (Telegram Book 2, p. 389). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Scott's code / Ross Yukon-Territorial key (Slater 1888 shift -175; rank 1 of 25,000 shifts, log10p = -15.14)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: aforetime (Slater -175 near administration/applicants), nest (ink correction over struck-out typed codeword = myself).
+
+### 1898: Sifton Cables William Mackenzie on Yukon Indemnity, Land Grant, and Rainy River
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f0717/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Ottawa) to William Mackenzie (Care Dominion Office, London, England) · 9 June 1898
+- Cipher / Key: Sifton-Mackenzie / Interior -410 key (Slater 1888 shift -410; rank 1 of 25,000 shifts, log10p = -19.37)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 717 (Telegram Book 2, p. 393) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/717
+- Summary: After the Senate defeated Mackenzie and Mann's Yukon railway contract in spring 1898, Clifford Sifton cabled railway promoter William Mackenzie in London using Slater -410. Sifton postponed the...
+- Raw ciphertext: Ottawa,June [?]th,1898 William Mackenzie, Care Dominion,London,England? Desired unconscionable privity insular wanderer oneness Eurydice animadvert counterplead Forbes method Zachary anointed Lucy awful biographically painting consenting indemnific- ation animadvert six. Infamously unconscionable growl [?]pounded oscillation. Cloth dissimilarity orgies handful unscrewed chalk batch prostrating seraph Lewis alive centre touch residing Yukon likeness haunch turnstile misemployeds Lucy bituminous sensualize listened fielding seraphic chalk knows sh[?]llac balister galloping. Lucy bituminous admit unconscionable awful redounded satin mi[?]mployed sensuality. Clifford Sifton. 393
+- Decoded plaintext: Decided to postpone indemnity until next [session/year] after consultation with Mann who agreed will arrange basis of compensation immediately after session. Impossible to give [positive/pledge] now. Charter did not go through; cannot at present say what action can take regarding Yukon land grant. Think matters will be satisfactory. [Late] Fielding says cannot issue scrip asked for. Will be able to arrange Rainy River matter satisfactorily.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 717 (Telegram Book 2, p. 393). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Sifton-Mackenzie / Interior -410 key (Slater 1888 shift -410; rank 1 of 25,000 shifts, log10p = -19.37)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: Eurydice (proper-name slot near year/session), [?]pounded (ink blot over first letters of propounded), listened (13386 - 410 = late).
+
+### 1898: Sifton Tells Watson Ottawa Will Stay Out of Manitoba Railway Company Fight
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f0745/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Ottawa) to Hon. Robert Watson (Winnipeg, Man.) · 1 July 1898
+- Cipher / Key: Cameron / Manitoba Liberal key (Slater 1888 shift -123; rank 1 of 25,000 shifts, log10p = -9.21)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 745 (Telegram Book 2, p. 422) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/745
+- Summary: Wired on Dominion Day 1898, this Slater -123 message shows Clifford Sifton refusing to intervene in a western railway dispute. Sifton advised Manitoba ally Robert Watson to stay clear because...
+- Raw ciphertext: 422 July 1st 1898 . Hon Robert Watson Winnipeg, Man. Drawn obituary serge appropriate precipice optician inure successfully tired tickle biographer wholly jocund transmission kneaded coasting oblige transmission behindhand genealogist cameo mooting incongruity rattling compulsatorys flap. Clifford Sifton. Charge Interior.
+- Decoded plaintext: Do not see any possibility of interfering successfully. Think the best way is to keep clear. Nothing to be gained by mixing in railway company's fight.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 745 (Telegram Book 2, p. 422). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Cameron / Manitoba Liberal key (Slater 1888 shift -123; rank 1 of 25,000 shifts, log10p = -9.21)). Adjacent microfilm frames were audited and contain no contemporary clerk decode.
+
+### 1898: Sifton Wires Laurier in Arthabaskaville Promising Renewed Manitoba Talks
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f0811/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Brandon, Man.) to Prime Minister Sir Wilfrid Laurier (Arthabaskaville, P.Q.) · 16 August 1898
+- Cipher / Key: Sifton-Laurier prime ministerial key (Slater 1888 shift -200; rank 1 of 25,000 shifts, log10p = -12.16)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 811 (Telegram Book 2, p. 481) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/811
+- Summary: Touring Manitoba in mid-August 1898 while negotiating over the Manitoba Schools settlement, Clifford Sifton wired Prime Minister Laurier at his Arthabaskaville home in Slater -200. The terse...
+- Raw ciphertext: [?]81 MINISTER OF THE INTERIOR DIEU ET MON DROIT CANADA Telegram. Brandon, Man. August 16th 1898 . Sir Wilfrid Laurier. Arthabaskaville, P.Q. Yoke shadiness torrid along azune outlook apologue duchy newly blandish. Clifford Sifton. Charge Interior.
+- Decoded plaintext: Will see them again at once and do my best.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 811 (Telegram Book 2, p. 481). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Sifton-Laurier prime ministerial key (Slater 1888 shift -200; rank 1 of 25,000 shifts, log10p = -12.16)). Adjacent microfilm frames were audited and contain no contemporary clerk decode.
+
+### 1898: Sifton Orders Deputy Minister Smart to Freeze Timber Application Pending Mail
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f0816/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Brandon, Man.) to James A. Smart (Deputy Minister of the Interior, Ottawa) · 17 August 1898
+- Cipher / Key: Interior Department key (Slater 1888 shift -275; rank 1 of 25,000 shifts, log10p = -9.97)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 816 (Telegram Book 2, p. 486) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/816
+- Summary: Wiring Ottawa from Brandon in the Interior Department's Slater -275 key, Clifford Sifton placed an immediate hold on a western timber application. He ordered Deputy Minister James A. Smart to take...
+- Raw ciphertext: MINISTER OF THE INTERIOR DIEU ET MON DROIT CANADA Telegram. Brandon, Man. August 17th 1898 . James.A.Smart Deputy Minister of Interior, Ottawa, Ont . Re [?] ash fruiterer trying earthy abligarchy aforementioned viper Jenkins regalement noisy ledger [?] maze turnip delta. Clifford Sifton. Charge Interior.
+- Decoded plaintext: Re [Word/Wood] application for timber, do not act until you receive my letter mailed to-day.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 816 (Telegram Book 2, p. 486). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Interior Department key (Slater 1888 shift -275; rank 1 of 25,000 shifts, log10p = -9.97)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: Solomon (ink cipher-word replacement over struck-out typed word: 24137 - 275 = Word/Wood).
+
+### 1898: Sifton Updates Laurier That Submitted Proposal Has No Definite Reply Yet
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f0818/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Brandon, Man.) to Prime Minister Sir Wilfrid Laurier (Montreal, P.Q.) · 18 August 1898
+- Cipher / Key: Sifton-Laurier prime ministerial key (Slater 1888 shift -200; rank 1 of 25,000 shifts, log10p = -13.83)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 818 (Telegram Book 2, p. 488) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/818
+- Summary: Two days after promising Laurier renewed talks in Manitoba, Sifton sent this Slater -200 update from Brandon to Montreal. A draft declaration had been submitted, but arranging a definite agreement...
+- Raw ciphertext: MINISTER OF THE INTERIOR DIEU ET MON DROIT CANADA Bran Brandon, Man. August 18th 1898 . Telegram. Sir Wilfrid Laurier, Montreal, P. Q. High swaggeringed frying cannonading obliging deport unsought Evangeline yoke themselves flickering deformations tripped asteroidal yoke Adam Jane attache sprain attache prefix. Clifford Sifton. Charge Interior.
+- Decoded plaintext: Have submitted form but no definite [reply] yet. Will take few days to arrange. Will wire you as soon as possible.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 818 (Telegram Book 2, p. 488). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Sifton-Laurier prime ministerial key (Slater 1888 shift -200; rank 1 of 25,000 shifts, log10p = -13.83)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: unsought (23120 - 200 near understanding/reply in context of definite answer).
+
+### 1898: Sifton Queries Manitoba Attorney General Cameron on Schools Understanding
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f0819/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Brandon, Man.) to Hon. John Donald Cameron (Attorney General of Manitoba, Winnipeg, Man.) · 18 August 1898
+- Cipher / Key: Cameron cipher (Slater 1888 shift -123; rank 1 of 25,000 shifts, log10p = -11.68)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 819 (Telegram Book 2, p. 489) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/819
+- Summary: Sent the same day as his Brandon update to Prime Minister Laurier, this cable in J. D. Cameron's Slater -123 cipher checks the status of the Manitoba Schools declaration. Sifton asks Manitoba's...
+- Raw ciphertext: MINIS[?]ERIOR DIEU ET MON DROIT CANADA Telegram. Brandon, Man. August 18th 1898. Hon J. D. Cameron, Winnipeg,Man. Heighten unloading benefit assenting authentic associable trans- mission freshman witted immensity shag Marmaduke identity drench membered stir . Answer today. Clifford Sifton. Charge Interior.
+- Decoded plaintext: Has understanding been arrived at as to form? Wire me; I shall see you. How does matter stand? Answer today.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 819 (Telegram Book 2, p. 489). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Cameron cipher (Slater 1888 shift -123; rank 1 of 25,000 shifts, log10p = -11.68)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: witted (23836 - 123 near wire/with; context matches Wire me).
+
+### 1898: Sifton Advises Laurier to Have Archbishop Langevin Seen in Montreal
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f0826/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Winnipeg, Man.) to Prime Minister Sir Wilfrid Laurier (Quebec, P.Q.) · 22 August 1898
+- Cipher / Key: Sifton-Laurier prime ministerial key (Slater 1888 shift -200; rank 1 of 25,000 shifts, log10p = -14.62)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 826 (Telegram Book 2, p. 496) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/826
+- Summary: Written on the eve of his major Yukon and schools dispatch to Laurier, this Winnipeg wire in Slater -200 tracks back-channel clergy diplomacy directly. Sifton alerts the Prime Minister that the...
+- Raw ciphertext: MINISTER OF THE INTERIOR DIEU ET MON DROIT CANADA Telegram. Winnipeg, August 22nd 1898. Sir Wilfrid Laurier, Quebec, P. Q. Torment fillip swaggering-ing frying tripped langevin canvasser Adam azure Montreal tripped obduracy mismanager benignant worldly tripped high langevin shall. Clifford Sifton. Chare Interiro.
+- Decoded plaintext: The Father submitting form to Langevin by wire at Montreal to-night. Might be well to have Langevin seen.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 826 (Telegram Book 2, p. 496). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Sifton-Laurier prime ministerial key (Slater 1888 shift -200; rank 1 of 25,000 shifts, log10p = -14.62)). Adjacent microfilm frames were audited and contain no contemporary clerk decode.
+
+### 1898: Sifton Warns Liberal Whip Sutherland That Montreal Deal Could Go Wrong
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f0830/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Rat Portage, Ont.) to James Sutherland, M.P. (Chief Liberal Whip, Woodstock, Ont.) · 25 August 1898
+- Cipher / Key: Sifton-Sutherland / Smith key (Slater 1888 shift -65; corroborated by Sutherland wire C-441 f. 1095 at log10p = -8.33 and f. 1153 at log10p = -12.54)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 830 (Telegram Book 2, p. 500) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/830
+- Summary: Sending clear urgency from Rat Portage (Kenora) before switching suddenly into Slater -65 for the closing sentence, Sifton pressed Chief Liberal Whip James Sutherland to act at once. The hidden...
+- Raw ciphertext: DIEU ET MON DROIT CANADA Telegram. Rat Portage, Ont . August 25th 1898 . James Sutherland Esq M.P. Woodstock, Ont . Matter which we discussed when you were here is becoming urgent what have you done ? I should see you and close matter at once. Ague Montreal trenchant wizard gourmand Albert imbue numerable coated impedimental. Answer. Clifford Sifton. Charge Interior Department.
+- Decoded plaintext: Matter which we discussed when you were here is becoming urgent; what have you done? I should see you and close matter at once. Afraid Montreal transaction will go wrong if not closed immediately. Answer.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 830 (Telegram Book 2, p. 500). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Sifton-Sutherland / Smith key (Slater 1888 shift -65; corroborated by Sutherland wire C-441 f. 1095 at log10p = -8.33 and f. 1153 at log10p = -12.54)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: Albert (24007 - 65 = 23942 near wrong in Slater proper-name/W tail).
+
+### 1898: Sifton Warns Laurier That a Yukon Inquiry Prejudges Major Walsh and Himself
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f0843/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Western Tour) to Prime Minister Sir Wilfrid Laurier (Quebec, P.Q.) · 23 August 1898
+- Cipher / Key: Sifton-Laurier prime ministerial key (Slater 1888 shift -200; rank 1 of 25,000 shifts, log10p = -35.71)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 843 (Telegram Book 2, p. 520) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/843
+- Summary: In a long, urgent Slater -200 cable to Prime Minister Laurier, Clifford Sifton addressed both the Manitoba Schools textbook negotiations and the looming Yukon Royal Commission. Sifton warned that...
+- Raw ciphertext: MINISTER OF THE INTERIOR DIEU ET MON DROIT CANADA Telegram. August 23rd 1898 . Sir Wilfrid Laurier, Quebec, P.Q. renal ton breviarys high distaff rapidity orphan anchor sedatives tripped cordwain victimize orphan producible ton breviarys frenchman accepts trespass . Duchy occultation remuneration justification xxxxxx attache prefix tripped severing tragedy tracked frying orphan demean lonely tripped benignant address canvasser xx fillip . Barren humdrum restorer. Renal yukon obliging chromatic marlstone tripped masticate walsh overthrew tripped mettle chromatic sirloin benignant swaggering-ing expensively apologue walsh's fallow referee betwixt conceivable orphan jib arrestation .Imperfectly remuneration arrested conceived tripped jewellery betwixt accepts deport christianize junket/ marlstone attche priory-ing . Guarded apologue peninsular nib. Imperfectly tracked arrester orphan conceived off accepts shoot moslem apologue underhand justifi- cation yoke occultation benignant dwindle versification imper- fectly high overhead tripped dissyllable metal asa Jane. Clifford Sifto n. Charge Interior.
+- Decoded plaintext: Regarding text books, have discussed question of allowing schools to continue use of present text books for a time. Do not regard it as possible to secure this. Think form of declaration likely to be accepted by Father [Langevin]. Awaiting his reply. Regarding Yukon: no charges made to Major Walsh or to me. Charges should be submitted, examined, and Walsh's explanation received before Commission of Inquiry appointed. I regard appointing Commissioner to investigate before a definite charge is made as prejudging Government and particularly myself. I think appointment of Commissioner now a serious mistake, and trust it will not be done until I have opportunity to discuss matter with you.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 843 (Telegram Book 2, p. 520). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Sifton-Laurier prime ministerial key (Slater 1888 shift -200; rank 1 of 25,000 shifts, log10p = -35.71)). Adjacent microfilm frames were audited and contain no contemporary clerk decode.
+
+### 1898: Sifton Wires Public Works Minister Tarte from Regina Regarding Haultain Amount
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f0859/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Regina, N.W.T.) to Hon. Joseph-Israel Tarte (Minister of Public Works, Montreal, P.Q.) · 7 September 1898
+- Cipher / Key: Sifton-Tarte cabinet key (previously undocumented Slater 1888 shift -42; rank 1 of 25,000 shifts, log10p = -5.16)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 859 (Telegram Book 2, p. 536) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/859
+- Summary: Travelling across the North-West Territories from Regina to Banff, Calgary, and Fort Macleod, Clifford Sifton wired Public Works Minister J. I. Tarte in a newly recovered Slater -42 key. Sifton...
+- Raw ciphertext: 536 MINISTER OF THE INTERIOR DIEU ET MON DROIT CANADA Telegram. Regina, N.W.T. September 7th 1898. Hon J.I.Tarte, Montreal. P.Q. Ignoble preventive Austin arming refrigerate tossing persisting jargon caitiff Haultain thinly analyze wear absorbs skulking flatten thumb. Will be at Banff Friday Calgary Friday night.Macleod Saturday morning. Clifford Sifton. Send a/c to Brandon Office for collection.
+- Decoded plaintext: I presume you are referring to [petition/proposal] [made] by Haultain; the amount was about sixty five thousand. Will be at Banff Friday, Calgary Friday night, Macleod Saturday morning.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 859 (Telegram Book 2, p. 536). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Sifton-Tarte cabinet key (previously undocumented Slater 1888 shift -42; rank 1 of 25,000 shifts, log10p = -5.16)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: persisting jargon (16380/12759 - 42 around petition/made; exact noun before by Haultain).
+
+### 1900: Solicitor General Fitzpatrick Secretly Requests the Lowest Lachine Canal Lock Tender From Prime Minister Laurier
+- URL: https://undeciphered.ca/ciphers/w5s3-1900-nov27-fitzpatrick-laurier-lachine-canal-tender/
+- Byline: Hon. Charles Fitzpatrick, Solicitor General of Canada (Quebec, Que.) to Rt. Hon. Sir Wilfrid Laurier, Prime Minister of Canada (Ottawa, Ont.) · 27 November 1900
+- Cipher / Key: Slater shift -200 (log10p = -5.89, rank 1 of 25,000 vs runner-up -4.50 at shift -727); 17 of 19 tokens lock directly to coherent English
+- Shelfmark: LAC MG 26 G, Sir Wilfrid Laurier Papers, Series A, Vol. 176, folio 51169, Reel C-781, frame 428 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c781/428
+- Summary: Three weeks after Laurier's 1900 election victory, Solicitor General Charles Fitzpatrick wired Ottawa in Slater cipher to pull the lowest bid for lock work at the Montreal end of the Lachine...
+- Raw ciphertext: Porch Sheaf Mettle Cousin orphan Malady apologue mesfames timed Frenchman lustreless Apologue Evanescence indelible Montreal equiponderance orphan Lachine carry
+- Decoded plaintext: Please send me copy of lowest and [mesfames: next/other?] tender for lock and [entrance] in Montreal end of Lachine Canal.
+- Verification: Transcribed directly from LAC MG 26 G, Sir Wilfrid Laurier Papers, Series A, Vol. 176, folio 51169, Reel C-781, frame 428. Decoded against Slater Telegraphic Code (1888 edition, Laurier Cabinet Shift -200) (Slater shift -200 (log10p = -5.89, rank 1 of 25,000 vs runner-up -4.50 at shift -727); 17 of 19 tokens lock directly to coherent English). Adjacent microfilm frames C-781 frames 425 to 431 contain no decode sheet; two faint pencil words ('lock' and 'end') appear on the slip out of 19 enciphered words, leaving the message unread until shift -200 was recovered. Uncertain or variant tokens kept bracketed: mesfames (telegraph garble near 14200, likely encoding a modifier such as next or second between lowest and tender), Evanescence (8283 - 200 = 8083, adjacent to Entry/Entrance 8079/8033 in the digitized 1888 table).
+
+### 1901: Sifton Cables Cardiff Immigration Office on Organizing Five Colonist Parties
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f0906/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Ottawa) to Colony (Canadian Immigration Office, Cardiff, Wales) · 10 June 1901
+- Cipher / Key: Transatlantic Cardiff immigration key (previously undocumented Slater 1888 shift -225; rank 1 of 25,000 shifts, log10p = -3.60)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 906 (Telegram Book 4, p. 14) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/906
+- Summary: Written in Sifton's own handwriting to the Dominion immigration cable address Colony in Cardiff, Wales, this June 1901 dispatch reveals a previously undocumented transatlantic Slater -225 shift...
+- Raw ciphertext: 14 Cable June 10th 1901 Colony Cardiff - Wales. observant liveryman Walion atheist ford percentages embarkation overbearingly. flower. Sifton Charge Interior Dept
+- Decoded plaintext: No letter [Walion]; arranging five parties, each one [fifteen]. Sifton.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 906 (Telegram Book 4, p. 14). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Transatlantic Cardiff immigration key (previously undocumented Slater 1888 shift -225; rank 1 of 25,000 shifts, log10p = -3.60)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: Walion (handwritten surname or code name on the manuscript), flower (9300 - 225 = 9075 fifteen under 1888 Slater column offset).
+
+### 1901: Sifton Autograph Legal Query on West Assiniboia Election Protest Deadline
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f0913/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Ottawa) to Hector Mansfield Howell, Q.C. (Winnipeg, Man.) · 13 June 1901
+- Cipher / Key: Sifton-Howell / Western legal key (Slater 1888 shift -150; corroborated by C-441 f. 1141 at log10p = -11.65)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 913 (Telegram Book 4, p. 21) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/913
+- Summary: Penned in Clifford Sifton's own handwriting to prominent Winnipeg counsel (and future Manitoba Chief Justice) H. M. Howell, this crisp Slater -150 wire asks a single sharp election-law question...
+- Raw ciphertext: June 13th 1901 H. M. Howell Q C Winnipeg - Man Journey outlook debarred incorrigibly withhold assiniboia candidly leased orchilla translation - Clifford Sift[?] Chge Interior Dept
+- Decoded plaintext: Is opposition debarred in West Assiniboia by lapse of time?
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 913 (Telegram Book 4, p. 21). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Sifton-Howell / Western legal key (Slater 1888 shift -150; corroborated by C-441 f. 1141 at log10p = -11.65)). Adjacent microfilm frames were audited and contain no contemporary clerk decode.
+
+### 1901: Sifton Sends Yukon Commissioner Ross Full Hydraulic Flume Charter Terms
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f0990/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Ottawa) to Hon. James H. Ross (Commissioner of the Yukon, Dawson, Y.T.) · 16 August 1901
+- Cipher / Key: Sifton-Ross Yukon Commissioner key (Slater 1888 shift -175; rank 1 of 25,000 shifts on both pages, log10p = -26.67 and -24.69)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 990 (Telegram Book 4, pp. 101 to 102) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/990
+- Summary: Spanning two full letterbook pages in Slater -175, this detailed Klondike policy cable defends a major hydraulic and bed-rock flume charter to Yukon Commissioner James H. Ross in Dawson City...
+- Raw ciphertext: [Frame 1:] 101 16th Aug,1901. Hon. J.H.Ross, Commissioner, Dawson, Y.T. Christianlike incur frosty mustiness filled triangle provings surrounding triangle Senkler apace arrowy canny hotel legging Silas. Rouged triangle acceded coarsely animated grab triangle conventions orgies beseeching rung flumes incur poison misreckoned incur painful crinolines - severity anent painting oscillating rendings. Rouged out assents world coarsely acceded canny oxygen locators overlaid auriculars. Spectacles rouged triangle dripping gang Klondike judi- cious fratracidal pre-ordain out. Capsizes sinister pre-ordain out swells triangle re-appoint accumulated undid immature indigents await miss formidable . Misrelated carnality testy gang Klondike verified triangle tragedy tract folded immature indigents [Frame 2:] 2. fratracidal missal questionables obedient concessionary Gerard lyre await essential impertinent misshape misguide foliage reclaimable Silas triangle Silas. Wrenching merge trader palace fratracidal tragedy judicious Silas honesty. Nerve out filtrate titular concessionary wrung obstructing grazed ought ________. Remunerative sexangular/achieved incompetent fratracidal metallurgy triangle grazed palace touting Silas. Heterodoxy obedi- ent dwindle Agnes aspire evermore triangle smarted. CLIFFORD SIFTON. Chg. Interior.
+- Decoded plaintext: Charter in form more full to proposal submitted to Senkler and approved by him last year. Right to abandoned claims always given to companies of bed-rock flumes in placer mining in placer countries; see also our old regulations. Right only arises when claims abandoned by original locators or assigns. Special right to divert from Klondike is for power only. Calculation shows power only sufficient to raise about twelve hundred inches at minimum flow. Miner can take from Klondike up to three thousand five hundred inches for mining purposes. No company would look at enterprise if Minister might fix rate year to year. Whole matter thoroughly talked out for three [days] this year here. My only fear is that company will not go on [with work]. Regret seem absolutely impossible for me to go out this year. Have no doubt you are equal to situation.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 990 (Telegram Book 4, pp. 101 to 102). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Sifton-Ross Yukon Commissioner key (Slater 1888 shift -175; rank 1 of 25,000 shifts on both pages, log10p = -26.67 and -24.69)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: blank underlined slot on p. 2 after ought (on) left open in original letterbook.
+
+### 1901: Sifton Summons Yukon Commissioner Ross Over Trouble on Hydraulic Concessions
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f1000/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Ottawa) to Hon. James H. Ross (Commissioner of the Yukon, Vancouver and Victoria, B.C.) · 30 August 1901
+- Cipher / Key: Sifton-Ross Yukon Commissioner key (Slater 1888 shift -175; rank 1 of 25,000 shifts, log10p = -15.52)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1000 (Telegram Book 4, p. 111) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/1000
+- Summary: Two weeks after sending the hydraulic charter terms to Dawson, Clifford Sifton tracked Yukon Commissioner James H. Ross to Vancouver and Victoria in Slater -175. Alarmed by serious trouble over...
+- Raw ciphertext: August 30th 1901. Hon James.H. Ross Vancouver and Victoria, B.C. Tonnage sexangulars triangle bend shines theodolite pamphleteer adversity orgies biennial reportory triangle impaired congealments . Impatiently drown obstruction lodged triangle defining zephyr jump Adam sewing Agnes. Carnality Agnes completing honesty fratricidal deferring Answer to-night. Clifford Sifton. Charge Interior Dept.
+- Decoded plaintext: There seems to be serious trouble over action of Bell relating to hydraulic concessions. I do not like to deal with it without seeing you. Can you come here for [a few] days? Answer to-night.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1000 (Telegram Book 4, p. 111). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Sifton-Ross Yukon Commissioner key (Slater 1888 shift -175; rank 1 of 25,000 shifts, log10p = -15.52)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: deferring (6349 - 175 = 6174 near day/days).
+
+### 1901: Sifton Queries Dawson on Flat Creek Mining Diagram and McGregor's Arrival
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f1060/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Ottawa) to Hon. James H. Ross (Commissioner of the Yukon, Dawson, Y.T.) · 10 October 1901
+- Cipher / Key: Sifton-Ross Yukon Commissioner key (Slater 1888 shift -175; rank 1 of 25,000 shifts, log10p = -13.36)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1060 (Telegram Book 4, p. 171) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/1060
+- Summary: In this October 1901 Dawson City cable in Slater -175, Clifford Sifton tracks a Klondike mining claim map along Flat Creek. Sifton checks whether Commissioner Ross mailed the three-mile diagram...
+- Raw ciphertext: 10 Oct,1901 Hon.Jas.H.Ross, Dawson, Y.T Heterodoxy Agnes she metallurgy diamater orgies tray wrung Thursday misinterprets gang forbid cumulate canny our apace our headed eleven skip crop jump world wrung McGregor bend honesty. CLIFFORD SIFTON. Chg. Interior.
+- Decoded plaintext: Have you sent me diagram of [three] [?] [two] miles from Flat Creek, by one and one half each side, cover it? When will McGregor be here?
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1060 (Telegram Book 4, p. 171). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Sifton-Ross Yukon Commissioner key (Slater 1888 shift -175; rank 1 of 25,000 shifts, log10p = -13.36)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: tray wrung Thursday (22628/23998/22474 - 175 near three/with/the; exact measurement phrasing around Flat Creek).
+
+### 1901: Sifton Advises Cameron to Postpone Manitoba Convention Until First Week December
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f1093/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Ottawa) to Hon. John Donald Cameron (Winnipeg, Man.) · 28 October 1901
+- Cipher / Key: Cameron cipher (Slater 1888 shift -123; rank 1 of 25,000 shifts, log10p = -6.08)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1093 (Telegram Book 4, p. 205) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/1093
+- Summary: Mixing Slater -123 for the confidential scheduling directive with plain English for his travel dates, Sifton coordinated the timing of the Manitoba Liberal convention with J. D. Cameron. If...
+- Raw ciphertext: Oct 28 1901 Hon J. D Cameron Winnipeg - Impanel Armitage astrologer precocity corn immensity tired joking silicate behindhand preclusion vast floor willow defining - If so decided notices should be sent out immediately - Advise me what You decide - If postponement takes place I will not go out until Nov 20th. Answer at once Charge Interior Clifford Sifton
+- Decoded plaintext: If Isaac [Campbell] asks postponement of convention, I think it should be postponed until first week December. If so decided notices should be sent out immediately. Advise me what you decide. If postponement takes place I will not go out until Nov 20th. Answer at once.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1093 (Telegram Book 4, p. 205). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Cameron cipher (Slater 1888 shift -123; rank 1 of 25,000 shifts, log10p = -6.08)). Adjacent microfilm frames were audited and contain no contemporary clerk decode.
+
+### 1901: Sifton Sounds Out Cabinet Colleague Sutherland on Milton Judgeship Resignation
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f1095/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Ottawa) to Hon. James Sutherland (Minister without Portfolio, Woodstock, Ont.) · 29 October 1901
+- Cipher / Key: Sifton-Sutherland key (Slater 1888 shift -65; rank 1 of 25,000 shifts, log10p = -8.33; same key as 1898 Sutherland cable C-441 f. 830)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1095 (Telegram Book 4, p. 207) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/1095
+- Summary: Handwritten by Clifford Sifton to Cabinet colleague James Sutherland in Slater -65, this October 1901 wire documents a confidential Ontario county court patronage deal. With the sitting Milton...
+- Raw ciphertext: 207 Rush Oct 29th 1901 Hon James Sutherland. Woodstock, Ont No necessity to hasten your return before Thursday. Waylaid traced lad imbue Donald Yarn fellowship Gorham forewarning milton Kale prevented Kaffir restorative incidental homage fellowship. I am personally favorable so is Mills. I could not say anything without seeing Laur- Clifford Sifton
+- Decoded plaintext: No necessity to hasten your return before Thursday. Wanted to know if you would favour Gorham for Milton judgeship, present judge resigning in his favour. I am personally favorable, so is Mills. I could not say anything without seeing Laurier.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1095 (Telegram Book 4, p. 207). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Sifton-Sutherland key (Slater 1888 shift -65; rank 1 of 25,000 shifts, log10p = -8.33; same key as 1898 Sutherland cable C-441 f. 830)). Adjacent microfilm frames were audited and contain no contemporary clerk decode.
+
+### 1901: Sifton's Office Orders Free Press Editor Dafoe to Pitch In Red Hot Against Tariffs
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f1099/
+- Byline: A. P. Collier (Private Secretary to Sifton, Ottawa) to John W. Dafoe (Editor, Manitoba Free Press, Winnipeg, Man.) · 31 October 1901
+- Cipher / Key: Sifton-Dafoe Free Press key (previously undocumented Slater 1888 shift -69; rank 1 of 25,000 shifts, log10p = -6.02; independently confirmed on f. 1185)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1099 (Telegram Book 4, p. 211) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/1099
+- Summary: Unlocking a brand-new editorial cipher key (Slater -69) between Sifton's Ottawa office and legendary Manitoba Free Press editor John W. Dafoe, this personal dispatch exposes direct ministerial...
+- Raw ciphertext: 211 Personal Oct 31st 1901 John W. Dafoe Free Press. Winnipeg. Man Plastering incised reform hunter aim glove incised tract improper men annually wright men calendar rare ecstatic attachment grate wolf numerated dotted jerking annually augmenting protocal - Coclier
+- Decoded plaintext: Pitch in red hot against giving in to implement men and wool men by raising duty. Assume government will not do it and attack proposition.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1099 (Telegram Book 4, p. 211). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Sifton-Dafoe Free Press key (previously undocumented Slater 1888 shift -69; rank 1 of 25,000 shifts, log10p = -6.02; independently confirmed on f. 1185)). Adjacent microfilm frames were audited and contain no contemporary clerk decode.
+
+### 1901: Ottawa Directs Collier in Winnipeg to Organize Party Before Leaving Manitoba
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f1136/
+- Byline: A. G. E. Crawford (Sifton's Office, Ottawa) to A. P. Collier (Winnipeg, Man.) · 23 November 1901
+- Cipher / Key: Crawford-Collier office key (previously undocumented Slater 1888 shift -20; rank 1 of 25,000 shifts, log10p = -15.97)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1136 (Telegram Book 4, p. 247) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/1136
+- Summary: Recovering a newly discovered low-offset Slater -20 key (log10p = -15.97), Sifton's Ottawa clerk A. G. E. Crawford instructed Private Secretary A. P. Collier in Winnipeg on party coordination...
+- Raw ciphertext: A.B.C. 23rd November, 1901. A.P. Collier, Winnipeg. Man. Thompson aqueduct. Thou Ingram shows beastliness asterisk witty hiss. Arrogant pastimes. Dogmatic notion leech upon ex those item inapposite orgies. Withering prolix beginning lees. A.G.E. Crawford. Chg. Int.
+- Decoded plaintext: Thompson arrived. Think he should be associated with him. Arrange party. Do not leave until every thing is in order. Wire progress before leaving.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1136 (Telegram Book 4, p. 247). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Crawford-Collier office key (previously undocumented Slater 1888 shift -20; rank 1 of 25,000 shifts, log10p = -15.97)). Adjacent microfilm frames were audited and contain no contemporary clerk decode.
+
+### 1901: Sifton Orders Senator Templeman in Victoria to Rally B.C. Liberals for Bodwell
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f1140/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Ottawa) to Hon. William Templeman (Senator, Victoria, B.C.) · 23 November 1901
+- Cipher / Key: Sifton-Templeman British Columbia key (previously undocumented Slater 1888 shift -323; rank 1 of 25,000 shifts, log10p = -14.82)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1140 (Telegram Book 4, p. 251) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/1140
+- Summary: Encoded in a previously undocumented British Columbia ministerial key (Slater -323), this Victoria wire shows Sifton intervening in the 1902 Victoria federal by-election. Sifton welcomes barrister...
+- Raw ciphertext: 23 Nov,1901. Hon.Wm. Templeman, Victoria, B.C. Aperient well nice practically tread Bodwell kingcraft cavalry. Imp Achilles Lewis evanescence ultimate reconstruction annunciate Louses ultimate ignorant tentative. Treasurer asked enlarging ultimate gravitation Martinites amplifier idleness kingcraft experienced oversee few foolishness. CLIFFORD SIFTON. Chg. Interior.
+- Decoded plaintext: Am very much pleased that Bodwell is candidate. Hope you will endeavour to rally all Liberals to his support. The [agitation/action] [of] Martinites against him is essence of extreme foolishness.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1140 (Telegram Book 4, p. 251). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Sifton-Templeman British Columbia key (previously undocumented Slater 1888 shift -323; rank 1 of 25,000 shifts, log10p = -14.82)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: asked enlarging ultimate gravitation (1514/8070/22808/10228 - 323 near anxious/election/to/g...; sense clear as agitation or action of Martinites).
+
+### 1901: Sifton's Office Rejects Victoria Political Proposal as More Harm Than Good
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f1141/
+- Byline: A. P. Collier (Private Secretary to Sifton, Ottawa) to George E. Powell (Victoria, B.C.) · 23 November 1901
+- Cipher / Key: Sifton-Collier western key (Slater 1888 shift -150; rank 1 of 25,000 shifts, log10p = -11.65)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1141 (Telegram Book 4, p. 252) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/1141
+- Summary: Sent the same day as Sifton's Templeman cable to Victoria, Private Secretary A. P. Collier used Slater -150 to veto a local British Columbia tactic proposed by George E. Powell. Ottawa warned the...
+- Raw ciphertext: 23 Nov,1901. Geo. E. Powell, Esq., Victoria, B.C. Scorned tin suspense mirror astonished Roland atmospherical Denis drinkable muscovado heedless timber greedy. Wretch ephemeral treason Anthony appellation wilful. A. P. COLLIER. Chg. Interior.
+- Decoded plaintext: Satisfied the [such] move as you [advise] would do more harm than good. Will endeavour to work another way.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1141 (Telegram Book 4, p. 252). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Sifton-Collier western key (Slater 1888 shift -150; rank 1 of 25,000 shifts, log10p = -11.65)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: atmospherical (1712 - 150 = 1562 near ask/advise).
+
+### 1901: Sifton Instructs Collier to Retrieve Original Letter in Minister's Cipher
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f1142/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Ottawa) to A. P. Collier (Winnipeg, Man.) · 23 November 1901
+- Cipher / Key: Minister's cypher (Slater 1888 shift -139; corroborated by sister wires to Collier on Nov 24 and Nov 25, C-441 ff. 1143 and 1144, log10p = -15.39)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1142 (Telegram Book 4, p. 253) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/1142
+- Summary: This short six-word wire in the Minister's cypher (Slater -139) opens a three-day encrypted thread between Ottawa and A. P. Collier in Winnipeg. Sifton tells Collier to retrieve the original...
+- Raw ciphertext: Nov 23,1901: A. P. Collier, Esq., Winnipeg, Man. Glutinous overrule lingers immortal Jeremiah Azores. CLIFFORD SIFTON. Chg. Interior.
+- Decoded plaintext: Get original letter I written [Gibbs/Gibson].
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1142 (Telegram Book 4, p. 253). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Minister's cypher (Slater 1888 shift -139; corroborated by sister wires to Collier on Nov 24 and Nov 25, C-441 ff. 1143 and 1144, log10p = -15.39)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: Azores (24421 - 139 = 24282, Slater commercial surname slot between Gaines and Gilbert, shared identically with f. 1144).
+
+### 1901: Ottawa Warns Collier in Minister's Cipher Not to Make Promises to Thompson
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f1143/
+- Byline: A. G. E. Crawford (Sifton's Office, Ottawa) to A. P. Collier (Winnipeg, Man.) · 24 November 1901
+- Cipher / Key: Minister's cypher (explicitly named in text; Slater 1888 shift -139; rank 1 of 25,000 shifts, log10p = -15.39)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1143 (Telegram Book 4, p. 254) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/1143
+- Summary: Marked RUSH on Sunday, November 24, 1901, this Ottawa wire explicitly names the Minister's cypher (Slater -139) while micromanaging Manitoba by-election talks. Sifton's office forbids any promises...
+- Raw ciphertext: A.G.C. R U S H, 24th November, 1901. A.P. Collier, Winnipeg, Man. Dresser obliquity marking apricot pro- tested travel Thompson. Unbuilt Ingram antimonial li- bretto. Withhold jolly Cameron drizzle. Mended Peter setter McLeod outskirt fusileers galaxy contrast. Min- ister's cypher. A.G.E. Crawford. Chg . Int.
+- Decoded plaintext: Do not make any promise to Thompson. Try [in] and leave. What is Cameron doing? Have you seen McLeod or friends from constituency? Minister's cypher.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1143 (Telegram Book 4, p. 254). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Minister's cypher (explicitly named in text; Slater 1888 shift -139; rank 1 of 25,000 shifts, log10p = -15.39)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: Unbuilt Ingram antimonial libretto (22865/11857/1127/13236 - 139: Try ... and leave; exact second word between Try and leave).
+
+### 1901: Sifton's Office Routes Two Hundred Dollars for Manitoba Organizers' Expenses
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f1144/
+- Byline: A. G. E. Crawford (Sifton's Office, Ottawa) to A. P. Collier (Winnipeg, Man.) · 25 November 1901
+- Cipher / Key: Minister's cypher (Slater 1888 shift -139; rank 1 of 25,000 shifts, log10p = -7.77)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1144 (Telegram Book 4, p. 255) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/1144
+- Summary: Continuing the Minister's cypher (Slater -139) sequence into Winnipeg on November 25, 1901, Sifton's Ottawa clerk tracks direct campaign cash disbursement. Crawford notifies Private Secretary...
+- Raw ciphertext: A.G.C. 25th November, 1901. A.P. Collier, Winnipeg. Girth Azores undertook illusive. Glu- tinous jovially antimonial venturing foundling overlooking rs exults. A.G.E. Crawford. Chg. Int.
+- Decoded plaintext: Gave [Gibbs/Gibson] two hundred. Get it and use for organizers' expenses.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1144 (Telegram Book 4, p. 255). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Minister's cypher (Slater 1888 shift -139; rank 1 of 25,000 shifts, log10p = -7.77)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: Azores (24421 - 139 = 24282, Slater surname slot between Gaines and Gilbert, same contact named in f. 1142).
+
+### 1901: Sifton Presses Cameron on Preparation of the Lisgar Voters' List
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f1148/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Ottawa) to Hon. John Donald Cameron (Winnipeg, Man.) · 26 November 1901
+- Cipher / Key: Cameron cipher (Slater 1888 shift -123; rank 1 of 25,000 shifts, log10p = -7.08)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1148 (Telegram Book 4, p. 259) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/1148
+- Summary: Wiring Manitoba ally J. D. Cameron in the Cameron cipher (Slater -123), Clifford Sifton checked directly on voter-list control in Lisgar. Sifton reminded Cameron of his promise to take charge of...
+- Raw ciphertext: 26th Nov 01 Hon J D Cameron Winnipeg Man Anathematization repelling origin moses prostrate transmission temporizing childhood prickly Lisgar longevity henceforth marmaduke greatly joking incon gruity hauling Clifford Sifton [?] Dept.Interior.
+- Decoded plaintext: Am relying on your promise to take charge preparation Lisgar list. Have you got it in hand?
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1148 (Telegram Book 4, p. 259). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Cameron cipher (Slater 1888 shift -123; rank 1 of 25,000 shifts, log10p = -7.08)). Adjacent microfilm frames were audited and contain no contemporary clerk decode.
+
+### 1901: Collier Approves Five Local Organizers Through Immigration Chief J. O. Smith
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f1153/
+- Byline: A. P. Collier (Private Secretary to Sifton, Ottawa) to John Obed Smith (Commissioner of Immigration, Winnipeg, Man.) · 28 November 1901
+- Cipher / Key: Smith / Sutherland key (Slater 1888 shift -65; rank 1 of 25,000 shifts, log10p = -12.54)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1153 (Telegram Book 4, p. 264) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/1153
+- Summary: Sent to Dominion Immigration Commissioner John Obed Smith in Winnipeg, this Slater -65 cable shows federal officials coordinating partisan organizers. Ottawa approved appointing up to five local...
+- Raw ciphertext: Ottawa, 28th Nov, 1901. J.O.Smith, Winnipeg, Man. Plentifully onset ourselves disinterested perpetuate scant highway testimonial fryings gourmand ahead arabesque looming oust ers fleet imbue nerve optician thereuntos methodical. Beef swan annoyed beating rejoinder plea attic catadioptric rivalling. A.P.Collier. Chg.Interior.
+- Decoded plaintext: Plan of organization discussed perfectly satisfactory here. Tell friends go ahead; appoint local organizers, five if necessary, on terms mentioned. Be sure and best registering place at [care/carried] right.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1153 (Telegram Book 4, p. 264). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Smith / Sutherland key (Slater 1888 shift -65; rank 1 of 25,000 shifts, log10p = -12.54)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: catadioptric rivalling (3699/19552 - 65 = care/right; exact wording around registering place).
+
+### 1901: Ottawa Advises Collier That One Hundred Fifty Dollar Cheque Was Mailed to Leech
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f1170/
+- Byline: W. W. Cory (per G. H., Department of the Interior, Ottawa) to A. P. Collier (Clarendon Hotel, Winnipeg, Man.) · 13 December 1901
+- Cipher / Key: Leech / Miss Hawley's cypher (Slater 1888 shift -410; exact match across all 13 tokens including loop -> Leech)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1170 (Telegram Book 4, p. 282) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/1170
+- Summary: Sent to A. P. Collier at Winnipeg's Clarendon Hotel on the same day as the Miss Hawley's cypher census cable, this Slater -410 notice confirms another encrypted remittance. Interior official W. W...
+- Raw ciphertext: 282 Dec. 13,1901. A.P.Collier, Clarendon Hotel, Winnipeg, Man. Doherty seraphic coagulation galloping panorama inaptly aria forthwith eligibles mercer loop unconscionable-depreciated. W. W. Cory, per G.H. Chg. Interior.
+- Decoded plaintext: Doherty sends cheque for one hundred and fifty dollars mailed Leech to-day.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1170 (Telegram Book 4, p. 282). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Leech / Miss Hawley's cypher (Slater 1888 shift -410; exact match across all 13 tokens including loop -> Leech)). Adjacent microfilm frames were audited and contain no contemporary clerk decode.
+
+### 1901: Collier Wires Ottawa in Miss Hawley's Cipher to Settle Manitoba Census Accounts
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f1178/
+- Byline: A. P. Collier (Private Secretary to Sifton, Winnipeg, Man.) to W. W. Cory (Department of the Interior, Ottawa) · 13 December 1901
+- Cipher / Key: Miss Hawley's cypher (explicitly named in header; Slater 1888 shift -410; rank 1 of 25,000 shifts on body lines, log10p = -4.30)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1178 (Telegram Book 4, p. 290) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/1178
+- Summary: Explicitly invoking Miss Hawley's cypher (Slater -410), Sifton's secretary A. P. Collier sent an exasperated Winnipeg wire to future Deputy Minister W. W. Cory during the bitter Lisgar...
+- Raw ciphertext: Miss Hawleys cypher. Galloping trustee masticatory painting harlot sibilant Fisher hoy immaturely sizar cisalpine aggrandizements galloping watering cotillon Manitoba find denying recognised.
+- Decoded plaintext: Miss Hawley's cypher. For the love of God see Fisher; have him settle census accounts for vacant constituency Manitoba [very] quick.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1178 (Telegram Book 4, p. 290). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Miss Hawley's cypher (explicitly named in header; Slater 1888 shift -410; rank 1 of 25,000 shifts on body lines, log10p = -4.30)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: find denying (9066/6534 - 410 = extol/emphatic expletive before quick; exact intensifier before quick).
+
+### 1901: Sifton Directs Ottawa to Register Naturalized Voters Without Certificates
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f1179/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Winnipeg, Man.) to James A. Smart (Deputy Minister of the Interior, Ottawa) · 12 December 1901
+- Cipher / Key: Interior Department key (Slater 1888 shift -275; rank 1 of 25,000 shifts, log10p = -5.78)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1179 (Telegram Book 4, p. 291) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/1179
+- Summary: In one of the most politically explosive Manitoba election cables of the Laurier era, Clifford Sifton wired Ottawa in Slater -275 instructing Secretary of State Richard W. Scott to waive...
+- Raw ciphertext: 291 Telegram. Winnipeg, December 12th 1901. James.A.Smart Deputy Minister of Interior, Ottawa, Ont . Hogwash shamrock outwit substratum Humphrey McLeod augur frolics involve repose combinations turnip report noun caitiff sworns Maurice provocation outwit notoriously chord habit thriven rioted. Very important you should see Mr Scott at once and have telegrams sent without delay explaining that I have gone into the question fully. Provocation outwit peevishes indenture. Am satisfied Act authorizes adoption of course above indicated. Clifford Sifton. Charge Interior Department.
+- Decoded plaintext: Have Secretary of State wire McLeod as follows: Instruct registration clerks to register naturalized British subjects without production of naturalization certificates, government taking responsibility. Very important you should see Mr. Scott at once and have telegrams sent without delay explaining that I have gone into the question fully. Production of papers impossible. Am satisfied Act authorizes adoption of course above indicated.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1179 (Telegram Book 4, p. 291). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Interior Department key (Slater 1888 shift -275; rank 1 of 25,000 shifts, log10p = -5.78)). Adjacent microfilm frames were audited and contain no contemporary clerk decode.
+
+### 1901: Sifton Autograph Boxing Day Wire Orders Free Press Chattel Mortgages to Masten
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f1185/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Ottawa) to E. H. Macklin (General Manager, Manitoba Free Press, Winnipeg, Man.) · 26 December 1901
+- Cipher / Key: Sifton-Dafoe Free Press key (Slater 1888 shift -69; explicitly says Ask Dafoe to translate, matching Dafoe cable C-441 f. 1099 at log10p = -6.02)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1185 (Telegram Book 4, p. 297) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/1185
+- Summary: Handwritten by Clifford Sifton on Boxing Day 1901 to Manitoba Free Press manager E. H. Macklin, this compact cable closes with an explicit instruction: Ask Dafoe to translate. Applying John W...
+- Raw ciphertext: Dec 26 - 1901 E. H. Macklin Free Press Winnipeg Manifested broke childhood muddilys bract masten. Ask Dafoe to translate - Clifford Sifton [?]
+- Decoded plaintext: Make both chattel mortgages to Masten. Ask Dafoe to translate.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1185 (Telegram Book 4, p. 297). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Sifton-Dafoe Free Press key (Slater 1888 shift -69; explicitly says Ask Dafoe to translate, matching Dafoe cable C-441 f. 1099 at log10p = -6.02)). Adjacent microfilm frames were audited and contain no contemporary clerk decode.
+
+### 1902: Cabinet Reins In Laurier Overseas: Fast Atlantic Steamship Contract Called Precipitate and Excessive
+- URL: https://undeciphered.ca/ciphers/w5s3-1902-aug15-cartwright-laurier-atlantic-steamship-contract/
+- Byline: Sir Richard Cartwright, Acting Prime Minister of Canada (Ottawa, via London) to Rt. Hon. Sir Wilfrid Laurier, Prime Minister of Canada (Jersey / Paris) · 15 August 1902
+- Cipher / Key: Slater shift -200 (log10p = -16.64, rank 1 of 25,000 vs runner-up -3.72 at shift +6047; 12.9 orders of magnitude separation); 17/31 rare words hit common English and 11 hit core grammar
+- Shelfmark: LAC MG 26 G, Sir Wilfrid Laurier Papers, Series A, Vol. 240, folio 67059 (typed relay of two original Commercial Cable slips at folios 67068 to 67069), Reel C-795, frame 369 (original slips frames 378 to 379) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c795/369
+- Summary: On the same day he cabled about the Quebec Bridge, Acting Prime Minister Cartwright sent a blunt secret rebuke to Laurier in Europe over the Fast Atlantic Steamship Line negotiations. Cabinet...
+- Raw ciphertext: Crime contrite aegis preternatural apologue prolong explode proficient Jane octavo parties that cornea is not virulently till artistically by peel and that no munition carrot benignant partnership trenchant whale nursery shouted crime underhand obliging genuine behavings yoke benignant cooingd caleb gelding distant indelible crime
+- Decoded plaintext: Council consider action precipitate and price excessive. Presume you notify parties that contract is not valid till approved by Parliament and that no money can be paid till voted next session. Council trust no further bargains will be consummated without full discussion in Council.
+- Verification: Transcribed directly from LAC MG 26 G, Sir Wilfrid Laurier Papers, Series A, Vol. 240, folio 67059 (typed relay of two original Commercial Cable slips at folios 67068 to 67069), Reel C-795, frame 369 (original slips frames 378 to 379). Decoded against Slater Telegraphic Code (1888 edition, Laurier Cabinet Shift -200) (Slater shift -200 (log10p = -16.64, rank 1 of 25,000 vs runner-up -3.72 at shift +6047; 12.9 orders of magnitude separation); 17/31 rare words hit common English and 11 hit core grammar). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: aegis (557 - 200 = 357 Action, misprinted as JEgis in the digitized 1888 table), munition (14824 - 200 = 14624 Money, misprinted in the digitized 1888 table), partnership (16037 - 200 = 15837 Paid, blank slot in the digitized 1888 table), trenchant (22650 - 200 = 22450 Till, column-shifted near Tin 22451), cooingd (typist spelling of cooing + d encoding consummated).
+
+### 1902: Five Years Before the Quebec Bridge Collapse: Acting PM Cartwright Warns Laurier in Europe of Theodore Cooper's South Pier Crisis
+- URL: https://undeciphered.ca/ciphers/w5s3-1902-aug15-cartwright-laurier-quebec-bridge-pier-crisis/
+- Byline: Sir Richard Cartwright, Acting Prime Minister of Canada (Ottawa, via London) to Rt. Hon. Sir Wilfrid Laurier, Prime Minister of Canada (Jersey / Paris) · 15 August 1902
+- Cipher / Key: Slater shift -200 (log10p = -30.31, rank 1 of 25,000 vs runner-up -5.78 at shift -199; 24.5 orders of magnitude separation); 35/75 rare words hit common English and 21 hit core grammar
+- Shelfmark: LAC MG 26 G, Sir Wilfrid Laurier Papers, Series A, Vol. 240, folio 67067 (typed relay of six original Commercial Cable slips at folios 67060 to 67065), Reel C-795, frame 377 (original slips frames 370 to 375) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c795/377
+- Summary: While Prime Minister Laurier was in Europe after the 1902 Colonial Conference, Acting Prime Minister Richard Cartwright cabled a 120-word secret alarm: consulting engineer Theodore Cooper had...
+- Raw ciphertext: Convey erudite country restrains toothed Quebec buoyed pleurisy outlive stacked slain choleraic neophyte grey easterly azure lighthouse unfair freely binding guided paddle executory tragedy yoke joint legislation faint wrecker conclusible unimposing tripped mindful attache amuse bare swarmings presbyterianism extravagant implorer george sugared off wrong ether transcribe aza displeasing high swaggeringed rapidity tripped crime apologue tower amassment suspecting louisa artist toothed withhold sirloin grains unstaple tripped drudge garnishee predisposed orphan swarming autograph canvasser stumble tripped talk antiquities acticipation swoop tripped foetus george outlive pleurisy wrong faint animalism marlstone wrecker expiations enacted immortal trampling dungeons victor implorer george occultation conducted attache alcoholization canvasser erudites implorer incontrollable drudge swarming attache syllable carrot withhold unsparingly swaggering wetting frenchman affirm anticipation retrograde nursery shouted vicar
+- Decoded plaintext: Consulting engineer Cooper reports that Quebec bridge pier on south side channel must go down at least twenty feet below grade [originally] estimated. This will involve large expenditure which company unable to meet, as all available subsidies practically exhausted. If work stopped now would [entail] a [total] disaster. Have submitted question to Council and they agree, subject [to] your approbation, that we should give undertaking to divert from portion of subsidy assigned by statute to [superstructure] an amount sufficient to finish work on pier. Whole expenditure already made, which exceeds eight hundred thousand dollars, useless if work not completed as advised by engineers. If impossible divert subsidy as suggested, can we undertake submit vote for additional amount required next session? Urgent.
+- Verification: Transcribed directly from LAC MG 26 G, Sir Wilfrid Laurier Papers, Series A, Vol. 240, folio 67067 (typed relay of six original Commercial Cable slips at folios 67060 to 67065), Reel C-795, frame 377 (original slips frames 370 to 375). Decoded against Slater Telegraphic Code (1888 edition, Laurier Cabinet Shift -200) (Slater shift -200 (log10p = -30.31, rank 1 of 25,000 vs runner-up -5.78 at shift -199; 24.5 orders of magnitude separation); 35/75 rare words hit common English and 21 hit core grammar). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: paddle (15853 - 200 ~ 15653, contextually originally), ether/aza (Russell relay variants of original slip p.372 steed/asia, reading entail a total disaster), talk (22130 - 200 = 21930, garbled entry in the digitized 1888 codebook table encoding superstructure or approaches), acticipation (typist slip for anticipation = amount).
+
+### 1902: Prime Minister Laurier's Handwritten Hotel Ritz Paris Cipher Refuses to Divert Quebec Bridge Funds Without Parliament
+- URL: https://undeciphered.ca/ciphers/w5s3-1902-aug16-laurier-cartwright-hotel-ritz-paris-bridge-veto/
+- Byline: Rt. Hon. Sir Wilfrid Laurier, Prime Minister of Canada (Hotel Ritz, Paris) to Sir Richard Cartwright, Acting Prime Minister of Canada (Ottawa, Ont.) · August 1902
+- Cipher / Key: Slater shift -200 (log10p = -9.20, rank 1 of 25,000 vs runner-up -3.81 at shift -8573; 5.4 orders of magnitude separation); 21 of 21 cipher words lock sequentially
+- Shelfmark: LAC MG 26 G, Sir Wilfrid Laurier Papers, Series A, Vol. 240, folio 67066, Reel C-795, frame 376 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c795/376
+- Summary: Writing in his own hand on crested Hotel Ritz, Place Vendome, Paris stationery, Prime Minister Sir Wilfrid Laurier answered Cartwright's urgent Quebec Bridge cable in Slater cipher. He vetoed his...
+- Raw ciphertext: Renal buoyed affirm swarming sirloin benignant whale nursery shouted cannonading duchy occultation alcohol drug fabled swarming Caleb prolific scooping orphan peel.
+- Decoded plaintext: Regarding bridge, additional subsidy should be voted next session, but do not [advise] diverting existing subsidy without previous sanction of Parliament.
+- Verification: Transcribed directly from LAC MG 26 G, Sir Wilfrid Laurier Papers, Series A, Vol. 240, folio 67066, Reel C-795, frame 376. Decoded against Slater Telegraphic Code (1888 edition, Laurier Cabinet Shift -200) (Slater shift -200 (log10p = -9.20, rank 1 of 25,000 vs runner-up -3.81 at shift -8573; 5.4 orders of magnitude separation); 21 of 21 cipher words lock sequentially). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: alcohol (791 - 200 = 591 Affiliated in the digitized 1888 table, encoding advise or approve in the same -200 slot neighborhood used in Cartwright's cable 67067 where alcoholization = advised).
+
+### 1902: Laurier's Secret Paris Cable: Publish Family Death So Political Friends Do Not Speculate About Sudden Return on La Lorraine
+- URL: https://undeciphered.ca/ciphers/w5s3-1902-sep04-laurier-lelievre-paris-la-lorraine-return/
+- Byline: Rt. Hon. Sir Wilfrid Laurier, Prime Minister of Canada (Paris, France) to S. Lelievre, Prime Minister's Office Staff (Quebec / Ottawa) · 4 September 1902
+- Cipher / Key: Slater shift -200 (log10p = -5.20, tied rank 1 of 25,000 on 22 in-vocabulary tokens; 26 of 36 cipher tokens lock sequentially into coherent English under Laurier's verified Cabinet key -200)
+- Shelfmark: LAC MG 26 G, Sir Wilfrid Laurier Papers, Series A, Vol. 241, folio 67219, Reel C-795, frame 517 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c795/517
+- Summary: As rumors swirled in Canada over Laurier's health and Minister J. Israel Tarte's protectionist revolt, Prime Minister Laurier cabled home from Paris in Slater cipher announcing a sudden departure...
+- Raw ciphertext: Conspirator market Edwards Smelter Cameron discounting lenient announced scarcity scrofulous canvasser lalorraine assa Edwards signifying Joshua occultation unadulterated angrily lackered coagulated high quadrangle adjure finical pall game mismanage imprisoning palisaded charcoal frenchman urinal rivaled reproval outlive boudreau
+- Decoded plaintext: Confidential. Madam [Edwards'] sister [Cameron?] died lately. Am sailing Saturday by La Lorraine, [as] [Edwards] [says] she would not travel alone. [Keep] [coagulated: clear/quiet?] have published accordingly [finical], [otherwise] friends might imagine other cause for unexpected return. Rely on Boudreau.
+- Verification: Transcribed directly from LAC MG 26 G, Sir Wilfrid Laurier Papers, Series A, Vol. 241, folio 67219, Reel C-795, frame 517. Decoded against Slater Telegraphic Code (1888 edition, Laurier Cabinet Shift -200) (Slater shift -200 (log10p = -5.20, tied rank 1 of 25,000 on 22 in-vocabulary tokens; 26 of 36 cipher tokens lock sequentially into coherent English under Laurier's verified Cabinet key -200)). Adjacent microfilm frames C-795 frames 514 to 520 contain no decode sheet; a single pencil word ('am') appears above one of 36 cipher words, leaving 97% of the telegram unglossed. Uncertain or variant tokens kept bracketed: Edwards (appears twice; 24048 Edward - 200 = 23848 Wonder, likely a clear family surname or personal code name), Cameron (3419 - 200 = 3219 in a missing gap of the digitized 1888 table (3210 to 3235)), assa (likely garble for as), lackered (near 12621 Keep), coagulated (4477 - 200 = 4277 Clank/Clarify), finical (9057 - 200 = 8857), pall (15868/15872 - 200 = Otherwise/Ought).
+
+### 1902: Collier Orders Lisgar Coal Oil Samples Sent to Ottawa for Lab Testing
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f1206/
+- Byline: A. P. Collier (Private Secretary to Sifton, Ottawa) to John Wesley Greenway (Crystal City, Man.) · 2 January 1902
+- Cipher / Key: Interior -410 key (Slater 1888 shift -410; rank 1 of 25,000 shifts, log10p = -4.23)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1206 (Telegram Book 4, p. 317) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/1206
+- Summary: A month before the Lisgar by-election, Sifton's secretary A. P. Collier sent this RUSH Slater -410 directive to Crystal City organizer J. W. Greenway. Responding to prairie newspaper attacks over...
+- Raw ciphertext: 317 Rush 2nd Jan'y 1902. J. W. Greenway, Esq., Crystal City, Man. Send by express one recapitulating enhance comprehends palmer Contred aria Aquatic. Rapier koff infractor Lisgar cotillion. Incivility Dimsdale unconscionable hoy koff troubling cataract irksome rustic disallowed panoply aggrandizement painting relish one decoying. A. P. COLLIER. Chg. Interior.
+- Decoded plaintext: Send by express one quart each coal oil Canadian and American purchased in Lisgar constituency. I wish to have it tested by Inland Revenue Department on account of recent newspaper criticism.
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1206 (Telegram Book 4, p. 317). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Interior -410 key (Slater 1888 shift -410; rank 1 of 25,000 shifts, log10p = -4.23)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: enhance comprehends (8007/4840 - 410 near each/coal under 1888 table offsets).
+
+### 1902: Sifton Tells Railway Magnate William Mackenzie Ottawa Will Stand by Agreement
+- URL: https://undeciphered.ca/ciphers/w5s4_c441_f1210/
+- Byline: Sir Clifford Sifton (Minister of the Interior, Ottawa) to William Mackenzie (Canadian Northern Railway, Winnipeg, Man.) · 3 January 1902
+- Cipher / Key: Sifton-Mackenzie / Interior -410 key (Slater 1888 shift -410; rank 1 of 25,000 shifts, log10p = -14.69)
+- Shelfmark: LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1210 (Telegram Book 4, p. 321) | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c441/1210
+- Summary: Closing Telegram Book 4 in early January 1902, Clifford Sifton wired Canadian Northern co-founder William Mackenzie in Slater -410. Pushing back against an undisclosed dispute, Sifton insisted...
+- Raw ciphertext: A.G.C. 2ndx 3rd January, 1902 Wm. McKenzie, Winnipeg, Man. Trustee verity adolphus planning companionship truss constantine achilles touch alive michael clammy pest society luff annointed warehouse. Constantine australian prerogation unconscionable supplicating un- conscionable path anomalous lewis knottiness trustee hemp painting consignor . Clifford Sifton. Chg. Int.
+- Decoded plaintext: The understanding was perfectly clear that we would take action when certain party signed letter agreed upon. We are prepared to stand to our agreement. What is the ground of complaint?
+- Verification: Transcribed directly from LAC MG 27 II D 15 (Sir Clifford Sifton Papers), Reel C-441, frame 1210 (Telegram Book 4, p. 321). Decoded against Slater Telegraphic Code (1888, 3rd ed. 25,000-word numeric shift) (Sifton-Mackenzie / Interior -410 key (Slater 1888 shift -410; rank 1 of 25,000 shifts, log10p = -14.69)). Adjacent microfilm frames were audited and contain no contemporary clerk decode.
+
+### 1904: Laurier's Secret 1904 Campaign Backroom Deal: Pairing Dorchester With Levis in Letter-by-Letter Slater Cipher
+- URL: https://undeciphered.ca/ciphers/w5s3-1904-oct12-laurier-fitzpatrick-dorchester-levis-pairing/
+- Byline: Rt. Hon. Sir Wilfrid Laurier, Prime Minister of Canada (Stratford, Ont.) to Hon. Charles Fitzpatrick, Minister of Justice (Quebec, Que.) · 12 October 1904
+- Cipher / Key: Slater shift -200 (log10p = -9.84, rank 1 of 25,000 vs runner-up -5.25 at shift +11582; 4.6 orders of magnitude separation); riding names DORCHESTER and LEVIS spelled letter by letter via Slater xx01 + 200 section-header words
+- Shelfmark: LAC MG 26 G, Sir Wilfrid Laurier Papers, Series A, Vol. 340, folio 91205 (bottom slip), Reel C-816, frame 958 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c816/958
+- Summary: Campaigning in Stratford, Ontario three weeks before the 1904 federal election, Prime Minister Laurier wired Justice Minister Fitzpatrick a secret electoral bargain in Slater cipher. To hide the...
+- Raw ciphertext: Halibut proffer caballer copyist nicolet wrecker withhold carrot younger Caleb earthquake. Attache Jane high obliging cartographer indelible decry onerous reader capacious hawking eloquence savour textual eloquence reader, wrung occultation passim torment lept Asa laudatory eloquence vindicate imperfectly savour. Send answer to Guelph.
+- Decoded plaintext: Great pressure brought [to] contest Nicolet, which we can win without doubt. As you have no candidate in D-O-R-C-H-E-S-T-E-R, why not pair the latter with L-E-V-I-S? Send answer to Guelph.
+- Verification: Transcribed directly from LAC MG 26 G, Sir Wilfrid Laurier Papers, Series A, Vol. 340, folio 91205 (bottom slip), Reel C-816, frame 958. Decoded against Slater Telegraphic Code (1888 edition, Laurier Cabinet Shift -200 plus xx01 Alphabetical Letter Spelling) (Slater shift -200 (log10p = -9.84, rank 1 of 25,000 vs runner-up -5.25 at shift +11582; 4.6 orders of magnitude separation); riding names DORCHESTER and LEVIS spelled letter by letter via Slater xx01 + 200 section-header words). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: passim (16049 - 200 = 15849, adjacent to Pair/Paired 15848/15851 in the digitized 1888 table), wrung/younger/Asa (23949 -> Why, 23980 -> Win, and 24018 -> With under the true printed 1888 alphabetical column order).
+
+### 1904: Prime Minister Laurier Checks Whether Maritime Organizer F. B. Wade's Election Plan Has Fielding's Backing
+- URL: https://undeciphered.ca/ciphers/w5s3-1904-oct17-laurier-wade-fielding-approbation/
+- Byline: Rt. Hon. Sir Wilfrid Laurier, Prime Minister of Canada (London, Ont.) to F. B. Wade, Esq. (Saint John, N.B.) · 17 October 1904
+- Cipher / Key: Slater shift -200 (log10p = -7.77, rank 1 of 25,000 vs runner-up -4.72 at shift -199; 3.05 orders of magnitude separation); 15 of 15 enciphered words lock under shift -200
+- Shelfmark: LAC MG 26 G, Sir Wilfrid Laurier Papers, Series A, Vol. 339, folio 90844, Reel C-816, frame 641 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c816/641
+- Summary: Midway through his 1904 Ontario campaign tour in London, Prime Minister Laurier sent a crisp outgoing Slater wire to Nova Scotia Liberal organizer F. B. Wade in Saint John. He promised immediate...
+- Raw ciphertext: Porch attaint implorer Louisa suggestions Joshua mindful Fielding artist. Implorer sparsely withhold George justification impunity. Please answer.
+- Decoded plaintext: Please ask if your suggestions would meet Fielding['s] approbation. If so we [will] work it immediately. Please answer.
+- Verification: Transcribed directly from LAC MG 26 G, Sir Wilfrid Laurier Papers, Series A, Vol. 339, folio 90844, Reel C-816, frame 641. Decoded against Slater Telegraphic Code (1888 edition, Laurier Cabinet Shift -200) (Slater shift -200 (log10p = -7.77, rank 1 of 25,000 vs runner-up -4.72 at shift -199; 3.05 orders of magnitude separation); 15 of 15 enciphered words lock under shift -200). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: attaint (1741 - 200 = 1541, sitting in the disordered Ascertain/Ask block of the digitized 1888 table 1529 to 1557), suggestions (left in clear English), Fielding (left in clear English), justification (12584 - 200 = 12384 Italian, adjacent to It/Is in the 1888 table).
+
+### 1904: Morning After Andrew G. Blair's Resignation Bombshell: Acting Minister Hyman Reports Ottawa Calm in Slater Cipher
+- URL: https://undeciphered.ca/ciphers/w5s3-1904-oct19-hyman-laurier-post-blair-calm/
+- Byline: Hon. C. S. Hyman, Acting Minister of Public Works (Ottawa, Ont.) to Rt. Hon. Sir Wilfrid Laurier, Prime Minister of Canada (on campaign) · 19 October 1904
+- Cipher / Key: Slater shift -200 (log10p = -4.57, tied rank 1 of 25,000 on 7 rare words; all 8 of 8 cipher words lock sequentially into exact grammatical English under Laurier's verified Cabinet key -200)
+- Shelfmark: LAC MG 26 G, Sir Wilfrid Laurier Papers, Series A, Vol. 339, folio 90913 (bottom slip), Reel C-816, frame 697 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c816/697
+- Summary: On October 18, 1904, Acting Public Works Minister C. S. Hyman wired Laurier in clear English that former Railways Minister Andrew G. Blair had abruptly resigned from the Railway Commission amid an...
+- Raw ciphertext: Palliation games shakingly waltz permitting obliging deport nurse
+- Decoded plaintext: Our friends seem very peaceful; no definite news.
+- Verification: Transcribed directly from LAC MG 26 G, Sir Wilfrid Laurier Papers, Series A, Vol. 339, folio 90913 (bottom slip), Reel C-816, frame 697. Decoded against Slater Telegraphic Code (1888 edition, Laurier Cabinet Shift -200) (Slater shift -200 (log10p = -4.57, tied rank 1 of 25,000 on 7 rare words; all 8 of 8 cipher words lock sequentially into exact grammatical English under Laurier's verified Cabinet key -200)). Adjacent microfilm frames were audited and contain no contemporary clerk decode. Uncertain or variant tokens kept bracketed: deport (6568 - 200 = 6368, sitting beside 6371 Definitively where Definite/Definitely sit in the printed 1888 table; confirmed on close inspection of the microfilm frame where the telegraph operator crossed out a blotted copy of deport and rewrote deport cleanly below).
+
+### 1926: Election Speaker Vetting: PMO Wires PEI Premier Stewart on C. H. Cahan in Slater -325
+- URL: https://undeciphered.ca/ciphers/w3s4-1926-aug20-merriam-stewart-pei-speaker-unsolved/
+- Byline: A. W. Merriam (Private Secretary to PM Arthur Meighen, Ottawa) to Hon. James D. Stewart (Premier of Prince Edward Island, Charlottetown) · 20 August 1926
+- Cipher / Key: Slater Telegraphic Code (3rd ed., 1888), shift -325 (8 of 8 tokens exact mod 25,000; spells C H CAHAN via single-letter section headers)
+- Shelfmark: LAC MG 26 I (Meighen Papers), Reel C-3479, frame 450, folio 087068 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c3479/450
+- Summary: Twenty-five days before the September 1926 federal election, PM Arthur Meighen's private secretary A. W. Merriam wired PEI Premier J. D. Stewart in Slater -325, spelling out Montreal MP C. H. Cahan letter by letter.
+- Raw ciphertext: Further reference your wire cunningham carried herbage carried acquaintable herbage acquaintable notorious be satisfactory speaker for Island. A. W. Merriam.
+- Decoded plaintext: Further reference your wire would C H Cahan be satisfactory speaker for Island. A. W. Merriam.
+- Verification: Verified token by token against the printed 1888 third edition of Slater's Telegraphic Code at decode shift -325 (log10 p = -17.59 against chance alignment): Cunningham (24216 -325 = 23891 = Would); Carried (03626 -325 = 03301 = C); Herbage (10726 -325 = 10401 = H); Carried (03626 -325 = 03301 = C); Acquaintable (00326 -325 = 00001 = A); Herbage (10726 -325 = 10401 = H); Acquaintable (00326 -325 = 00001 = A); Notorious (15226 -325 = 14901 = N). Flanking microfilm frames C-3479 448 to 453 were audited and contain no contemporary decode.
+
+### 1926: King-Byng Election Campaign Train Cipher: Acting PM Drayton Warns Meighen in Brandon About Answering Mackenzie King's Tariff Charges
+- URL: https://undeciphered.ca/ciphers/w5s3-1926-aug11-drayton-meighen-brandon-tariff-politics/
+- Byline: Sir Henry Drayton, Acting Prime Minister (via Private Secretary A. W. Merriam, Ottawa, Ont.) to Rt. Hon. Arthur Meighen, Prime Minister of Canada (Brandon, Man.) · 11 August 1926
+- Cipher / Key: Slater shift -501 (log10p = -12.01, rank 1 of 25,000 vs runner-up -4.59 at shift +1467; 7.4 orders of magnitude separation); 13/36 rare words hit common English and 10 hit core grammar
+- Shelfmark: LAC MG 26 I, Arthur Meighen Papers, Series 3, Vol. 87, folio 049894, Reel C-3450, frame 36 | Source: https://heritage.canadiana.ca/view/oocihm.lac_reel_c3450/36
+- Summary: Midway through the bitter 1926 King-Byng federal election campaign, Acting Prime Minister Sir Henry Drayton wired Prime Minister Arthur Meighen on his campaign train in Brandon, Manitoba in Slater...
+- Raw ciphertext: FROM DRAYTON BEGINS TUSSLING UNRIGHTEOUS SHADINESS MITIGATE IN CONNECTION HIMALAYA APOLLO SPECTACLE EASTWARDS WONDERED NUMERATION BOMBASIN ENDORDED KING ASTUTE PRIMATE RECRUIT STOP ANTHEM DULY ROGER SLEEP APOLLO BAPTISM SKILL GUIANA STOP CASSIOPIA-ING INNUMERABLE UNBROTHERLY REGINALD OUTRE TRAVELLING SOLUBILITY BUT IN EFFECT ASSERT LESSOR COBBLE CELEBRATING SHAGREEN WED MERELY GOING ON SEPOY ATTRIBUTES UNFLINCHING PULSATE HEAPED END QUOTE
+- Decoded plaintext: From Drayton begins: Tenth [UNRIGHTEOUS] saw me in connection [with] your wire. [SPECTACLE] dislikes very much being drawn into any political question. Stop. After discussion we settled wire as [sending] you. Stop. Wording in this way not tariff side, but in effect answer King's [charge] by saying untrue, merely going on same applied to previous government.
+- Verification: Transcribed directly from LAC MG 26 I, Arthur Meighen Papers, Series 3, Vol. 87, folio 049894, Reel C-3450, frame 36. Decoded against Slater Telegraphic Code (1888 edition, Meighen Campaign Shift -501) (Slater shift -501 (log10p = -12.01, rank 1 of 25,000 vs runner-up -4.59 at shift +1467; 7.4 orders of magnitude separation); 13/36 rare words hit common English and 10 hit core grammar). Adjacent microfilm frames C-3450 frames 33 to 39 contain no decode sheet; a single pencil date word ('tenth') appears above one of 44 cipher words, leaving the rest completely unglossed. Uncertain or variant tokens kept bracketed: UNRIGHTEOUS (23101 - 501 = 22600 Transitory, likely a personal proper name or official title code), SPECTACLE (21348 - 501 ~ 20847 Sir, referring to a non-partisan official declining political entanglement), ENDORDED (telegraph typo for ENDORSED 7969 - 501 = 7468 Drawn), COBBLE (4402 - 501 = 3901, contextually charge/claim near 3950 Charge), SKILL (20889 - 501 = 20388, encoding sending/sent in the 20366 to 20390 Send/Select block).

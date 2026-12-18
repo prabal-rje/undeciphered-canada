@@ -3,7 +3,7 @@
   <title>Undeciphered.ca: Canadian Historical Ciphers Archive</title>
   <subtitle>Decoded secret letters, cabinet telegrams, and wartime codes from Canadian history (1673-1945).</subtitle>
   <id>https://undeciphered.ca/</id>
-  <updated>2026-12-18T12:00:00Z</updated>
+  <updated>2026-12-18T21:00:00Z</updated>
   <link href="https://undeciphered.ca/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://undeciphered.ca/" rel="alternate" type="text/html" />
   <author>
@@ -11,18 +11,214 @@
     <uri>https://undeciphered.ca/</uri>
   </author>
   <entry>
-    <title>1873: Pascal Breland&#x27;s Frontier Warning: Threatened Sioux Raid and Arms at Risk Weeks Before the NWMP Act</title>
+    <title>1877: Sitting Bull Exile Crisis: British Charge d'Affaires F. R. Plunkett Reveals General Terry's Secret Double Instructions to Negotiate in Canada or Fight in the U.S.</title>
+    <id>https://undeciphered.ca/ciphers/w5s2-1877-sep01-plunkett-richards-sitting-bull/</id>
+    <link href="https://undeciphered.ca/ciphers/w5s2-1877-sep01-plunkett-richards-sitting-bull/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>Sent from Washington on September 1, 1877 across two Montreal Telegraph sheets, this unglossed 49-group five-digit cipher from British Charge d'Affaires F. R. Plunkett decodes under 1870 Slater...</summary>
+  </entry>
+  <entry>
+    <title>1902: Five Years Before the Quebec Bridge Collapse: Acting PM Cartwright Warns Laurier in Europe of Theodore Cooper's South Pier Crisis</title>
+    <id>https://undeciphered.ca/ciphers/w5s3-1902-aug15-cartwright-laurier-quebec-bridge-pier-crisis/</id>
+    <link href="https://undeciphered.ca/ciphers/w5s3-1902-aug15-cartwright-laurier-quebec-bridge-pier-crisis/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>While Prime Minister Laurier was in Europe after the 1902 Colonial Conference, Acting Prime Minister Richard Cartwright cabled a 120-word secret alarm: consulting engineer Theodore Cooper had...</summary>
+  </entry>
+  <entry>
+    <title>1902: Prime Minister Laurier's Handwritten Hotel Ritz Paris Cipher Refuses to Divert Quebec Bridge Funds Without Parliament</title>
+    <id>https://undeciphered.ca/ciphers/w5s3-1902-aug16-laurier-cartwright-hotel-ritz-paris-bridge-veto/</id>
+    <link href="https://undeciphered.ca/ciphers/w5s3-1902-aug16-laurier-cartwright-hotel-ritz-paris-bridge-veto/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>Writing in his own hand on crested Hotel Ritz, Place Vendome, Paris stationery, Prime Minister Sir Wilfrid Laurier answered Cartwright's urgent Quebec Bridge cable in Slater cipher. He vetoed his...</summary>
+  </entry>
+  <entry>
+    <title>1902: Cabinet Reins In Laurier Overseas: Fast Atlantic Steamship Contract Called Precipitate and Excessive</title>
+    <id>https://undeciphered.ca/ciphers/w5s3-1902-aug15-cartwright-laurier-atlantic-steamship-contract/</id>
+    <link href="https://undeciphered.ca/ciphers/w5s3-1902-aug15-cartwright-laurier-atlantic-steamship-contract/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>On the same day he cabled about the Quebec Bridge, Acting Prime Minister Cartwright sent a blunt secret rebuke to Laurier in Europe over the Fast Atlantic Steamship Line negotiations. Cabinet...</summary>
+  </entry>
+  <entry>
+    <title>1902: Laurier's Secret Paris Cable: Publish Family Death So Political Friends Do Not Speculate About Sudden Return on La Lorraine</title>
+    <id>https://undeciphered.ca/ciphers/w5s3-1902-sep04-laurier-lelievre-paris-la-lorraine-return/</id>
+    <link href="https://undeciphered.ca/ciphers/w5s3-1902-sep04-laurier-lelievre-paris-la-lorraine-return/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>As rumors swirled in Canada over Laurier's health and Minister J. Israel Tarte's protectionist revolt, Prime Minister Laurier cabled home from Paris in Slater cipher announcing a sudden departure...</summary>
+  </entry>
+  <entry>
+    <title>1904: Laurier's Secret 1904 Campaign Backroom Deal: Pairing Dorchester With Levis in Letter-by-Letter Slater Cipher</title>
+    <id>https://undeciphered.ca/ciphers/w5s3-1904-oct12-laurier-fitzpatrick-dorchester-levis-pairing/</id>
+    <link href="https://undeciphered.ca/ciphers/w5s3-1904-oct12-laurier-fitzpatrick-dorchester-levis-pairing/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>Campaigning in Stratford, Ontario three weeks before the 1904 federal election, Prime Minister Laurier wired Justice Minister Fitzpatrick a secret electoral bargain in Slater cipher. To hide the...</summary>
+  </entry>
+  <entry>
+    <title>1926: King-Byng Election Campaign Train Cipher: Acting PM Drayton Warns Meighen in Brandon About Answering Mackenzie King's Tariff Charges</title>
+    <id>https://undeciphered.ca/ciphers/w5s3-1926-aug11-drayton-meighen-brandon-tariff-politics/</id>
+    <link href="https://undeciphered.ca/ciphers/w5s3-1926-aug11-drayton-meighen-brandon-tariff-politics/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>Midway through the bitter 1926 King-Byng federal election campaign, Acting Prime Minister Sir Henry Drayton wired Prime Minister Arthur Meighen on his campaign train in Brandon, Manitoba in Slater...</summary>
+  </entry>
+  <entry>
+    <title>1926: Election Speaker Vetting: PMO Wires PEI Premier Stewart on C. H. Cahan in Slater -325</title>
+    <id>https://undeciphered.ca/ciphers/w3s4-1926-aug20-merriam-stewart-pei-speaker-unsolved/</id>
+    <link href="https://undeciphered.ca/ciphers/w3s4-1926-aug20-merriam-stewart-pei-speaker-unsolved/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>Twenty-five days before the September 1926 federal election, PM Arthur Meighen's private secretary A. W. Merriam wired PEI Premier J. D. Stewart in Slater -325, spelling out Montreal MP C. H. Cahan letter by letter.</summary>
+  </entry>
+  <entry>
+    <title>1855: Nova Scotia Treasurer Urges Howe Home from New York Before May Election</title>
+    <id>https://undeciphered.ca/ciphers/w5s4_c1837_s085/</id>
+    <link href="https://undeciphered.ca/ciphers/w5s4_c1837_s085/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>Printed onto narrow 1855 House telegraph paper tape during Joseph Howe's covert Crimean War recruitment trip to the United States, this Nova Scotia Liberal cipher pleads for his immediate return...</summary>
+  </entry>
+  <entry>
+    <title>1855: Halifax Warns Howe That British Legion Silence Embarrasses Colonial Leaders</title>
+    <id>https://undeciphered.ca/ciphers/w5s4_c1837_s096/</id>
+    <link href="https://undeciphered.ca/ciphers/w5s4_c1837_s096/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>Three days before his election alarm, James McNab sent Joseph Howe this urgent 1855 cipher tape exposing diplomatic confusion around Britain's secret American recruitment drive. With silence from...</summary>
+  </entry>
+  <entry>
+    <title>1885: Fort Qu'Appelle Warns Dewdney Over Theodore Dumas and South Branch Movements</title>
+    <id>https://undeciphered.ca/ciphers/w5s4_c4595_f0166/</id>
+    <link href="https://undeciphered.ca/ciphers/w5s4_c4595_f0166/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>Sent at 10:25 pm from Fort Qu'Appelle thirteen days after Duck Lake, Indian Agent J. M. Rae used the territorial Slater -101 key to alert Lieutenant-Governor Edgar Dewdney about Theodore Dumas and...</summary>
+  </entry>
+  <entry>
+    <title>1898: Sifton Rejects Chilkat Pass Yukon Railway Unless Treaty Guarantees Transit</title>
+    <id>https://undeciphered.ca/ciphers/w5s4_c441_f0681/</id>
+    <link href="https://undeciphered.ca/ciphers/w5s4_c441_f0681/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>At the height of the 1898 Klondike Gold Rush and the Alaska Panhandle dispute, Clifford Sifton wired CPR President William Van Horne in Washington using a newly recovered Slater -125 key. Ottawa...</summary>
+  </entry>
+  <entry>
+    <title>1898: Sifton Warns Laurier That a Yukon Inquiry Prejudges Major Walsh and Himself</title>
+    <id>https://undeciphered.ca/ciphers/w5s4_c441_f0843/</id>
+    <link href="https://undeciphered.ca/ciphers/w5s4_c441_f0843/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>In a long, urgent Slater -200 cable to Prime Minister Laurier, Clifford Sifton addressed both the Manitoba Schools textbook negotiations and the looming Yukon Royal Commission. Sifton warned that...</summary>
+  </entry>
+  <entry>
+    <title>1901: Sifton Sends Yukon Commissioner Ross Full Hydraulic Flume Charter Terms</title>
+    <id>https://undeciphered.ca/ciphers/w5s4_c441_f0990/</id>
+    <link href="https://undeciphered.ca/ciphers/w5s4_c441_f0990/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>Spanning two full letterbook pages in Slater -175, this detailed Klondike policy cable defends a major hydraulic and bed-rock flume charter to Yukon Commissioner James H. Ross in Dawson City...</summary>
+  </entry>
+  <entry>
+    <title>1901: Sifton's Office Orders Free Press Editor Dafoe to Pitch In Red Hot Against Tariffs</title>
+    <id>https://undeciphered.ca/ciphers/w5s4_c441_f1099/</id>
+    <link href="https://undeciphered.ca/ciphers/w5s4_c441_f1099/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>Unlocking a brand-new editorial cipher key (Slater -69) between Sifton's Ottawa office and legendary Manitoba Free Press editor John W. Dafoe, this personal dispatch exposes direct ministerial...</summary>
+  </entry>
+  <entry>
+    <title>1901: Sifton Directs Ottawa to Register Naturalized Voters Without Certificates</title>
+    <id>https://undeciphered.ca/ciphers/w5s4_c441_f1179/</id>
+    <link href="https://undeciphered.ca/ciphers/w5s4_c441_f1179/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>In one of the most politically explosive Manitoba election cables of the Laurier era, Clifford Sifton wired Ottawa in Slater -275 instructing Secretary of State Richard W. Scott to waive...</summary>
+  </entry>
+  <entry>
+    <title>1901: Sifton Autograph Boxing Day Wire Orders Free Press Chattel Mortgages to Masten</title>
+    <id>https://undeciphered.ca/ciphers/w5s4_c441_f1185/</id>
+    <link href="https://undeciphered.ca/ciphers/w5s4_c441_f1185/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>Handwritten by Clifford Sifton on Boxing Day 1901 to Manitoba Free Press manager E. H. Macklin, this compact cable closes with an explicit instruction: Ask Dafoe to translate. Applying John W...</summary>
+  </entry>
+  <entry>
+    <title>1926: Australian PM Stanley Bruce's Five-Letter Trade Cable to Meighen on Paterson Butter Dumping Duties</title>
+    <id>https://undeciphered.ca/ciphers/w3s4-1926-jul23-bruce-meighen-australia-imperial-unsolved/</id>
+    <link href="https://undeciphered.ca/ciphers/w3s4-1926-jul23-bruce-meighen-australia-imperial-unsolved/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>Cabled from Melbourne to Prime Minister Arthur Meighen on 23 July 1926, Australian PM Stanley Bruce protests Canadian anti-dumping duties on Paterson-scheme butter and canned fruit.</summary>
+  </entry>
+  <entry>
+    <title>1887: Dewdney's Six-Word Patronage Reminder to Macdonald From Regina (Slater -1181)</title>
+    <id>https://undeciphered.ca/ciphers/w3-s3-1887-mar19-dewdney-short-six-word-cipher/</id>
+    <link href="https://undeciphered.ca/ciphers/w3-s3-1887-mar19-dewdney-short-six-word-cipher/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>North-West Territories Lieutenant-Governor Edgar Dewdney reminds Prime Minister Macdonald not to forget his patronage recommendation for Hughes, encoded with Dewdney's 1887 Slater day-key (-1181).</summary>
+  </entry>
+  <entry>
+    <title>1907: Mutilated Pacific Cable Exhibit: Grand'Mere Newsprint Wire Spliced With Stray Traffic in Transit</title>
+    <id>https://undeciphered.ca/ciphers/w3s4-1907-sep10-grandmere-melbourne-pacific-cable-unsolved/</id>
+    <link href="https://undeciphered.ca/ciphers/w3s4-1907-sep10-grandmere-melbourne-pacific-cable-unsolved/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>Submitted to Prime Minister Laurier as proof of Pacific Cable Board errors, this Grand'Mere to Melbourne Western Union wire had 28 unrelated commercial codewords accidentally spliced onto it in mid-Pacific transit.</summary>
+  </entry>
+  <entry>
+    <title>1902: Joseph Chamberlain's Three-Sheet Coded Cable to Minto on Newfoundland Reciprocity Ahead of the 1902 Conference</title>
+    <id>https://undeciphered.ca/ciphers/w3s5-1902-may09-chamberlain-minto-newfoundland-conference/</id>
+    <link href="https://undeciphered.ca/ciphers/w3s5-1902-may09-chamberlain-minto-newfoundland-conference/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>One month before the 1902 Colonial Conference, Colonial Secretary Joseph Chamberlain warns Governor General Minto that London will no longer block Newfoundland's U.S. reciprocity bid if Canada fails to offer acceptable terms.</summary>
+  </entry>
+  <entry>
+    <title>1905: Colonial Secretary Lyttelton's Coded Cable on Extending the 1894-1895 Anglo-Japanese Treaties to Canada</title>
+    <id>https://undeciphered.ca/ciphers/w3s5-1905-lyttelton-grey-anglo-japanese-convention/</id>
+    <link href="https://undeciphered.ca/ciphers/w3s5-1905-lyttelton-grey-anglo-japanese-convention/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>On 16 November 1905, Colonial Secretary Alfred Lyttelton cables Tokyo's proposal for a special convention applying Britain's 1894-1895 commercial treaties with Japan to Canada.</summary>
+  </entry>
+  <entry>
+    <title>1879: 'Take My Keys and Make This Out': Sir Michael Hicks Beach's 38-Group 5-Digit Reply with Military Secretary Francis de Winton's Autograph Decryption Note to John Kidd</title>
+    <id>https://undeciphered.ca/ciphers/w5s2-1879-may10-hicks-beach-lorne-take-my-keys/</id>
+    <link href="https://undeciphered.ca/ciphers/w5s2-1879-may10-hicks-beach-lorne-take-my-keys/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>Delivered in Montreal on May 10, 1879 as Colonial Secretary Sir Michael Hicks Beach's 38-group five-digit reply to Lorne's Galt-mission cable, this unglossed telegram preserves a rare glimpse of...</summary>
+  </entry>
+  <entry>
+    <title>1855: John Morrow Demands Full Mail Report on Howe's New York Mission and Bank Bills</title>
+    <id>https://undeciphered.ca/ciphers/w5s4_c1837_s105/</id>
+    <link href="https://undeciphered.ca/ciphers/w5s4_c1837_s105/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>Two weeks into Joseph Howe's 1855 mission to New York, Halifax agent John Morrow wired this enciphered paper tape pressing for full written explanations for allies at home. Even inside the...</summary>
+  </entry>
+  <entry>
+    <title>1898: Sifton Confronts Regina Over Breached Yukon Permit Agreement with Haultain</title>
+    <id>https://undeciphered.ca/ciphers/w5s4_c441_f0713/</id>
+    <link href="https://undeciphered.ca/ciphers/w5s4_c441_f0713/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>Eleven days before Parliament separated the Yukon Territory from the North-West Territories, Clifford Sifton wired Regina ally James H. Ross in Slater -175 (explicitly named Scott's code). Sifton...</summary>
+  </entry>
+  <entry>
+    <title>1898: Sifton Cables William Mackenzie on Yukon Indemnity, Land Grant, and Rainy River</title>
+    <id>https://undeciphered.ca/ciphers/w5s4_c441_f0717/</id>
+    <link href="https://undeciphered.ca/ciphers/w5s4_c441_f0717/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>After the Senate defeated Mackenzie and Mann's Yukon railway contract in spring 1898, Clifford Sifton cabled railway promoter William Mackenzie in London using Slater -410. Sifton postponed the...</summary>
+  </entry>
+  <entry>
+    <title>1901: Sifton Orders Senator Templeman in Victoria to Rally B.C. Liberals for Bodwell</title>
+    <id>https://undeciphered.ca/ciphers/w5s4_c441_f1140/</id>
+    <link href="https://undeciphered.ca/ciphers/w5s4_c441_f1140/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>Encoded in a previously undocumented British Columbia ministerial key (Slater -323), this Victoria wire shows Sifton intervening in the 1902 Victoria federal by-election. Sifton welcomes barrister...</summary>
+  </entry>
+  <entry>
+    <title>1901: Sifton Sounds Out Cabinet Colleague Sutherland on Milton Judgeship Resignation</title>
+    <id>https://undeciphered.ca/ciphers/w5s4_c441_f1095/</id>
+    <link href="https://undeciphered.ca/ciphers/w5s4_c441_f1095/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:00:00Z</updated>
+    <summary>Handwritten by Clifford Sifton to Cabinet colleague James Sutherland in Slater -65, this October 1901 wire documents a confidential Ontario county court patronage deal. With the sitting Milton...</summary>
+  </entry>
+  <entry>
+    <title>1873: Pascal Breland's Frontier Warning: Threatened Sioux Raid and Arms at Risk Weeks Before the NWMP Act</title>
     <id>https://undeciphered.ca/ciphers/w2-1873-apr29-breland-sioux-invasion-fort-ellice/</id>
     <link href="https://undeciphered.ca/ciphers/w2-1873-apr29-breland-sioux-invasion-fort-ellice/" rel="alternate" type="text/html" />
     <updated>2026-12-18T12:00:00Z</updated>
-    <summary>Sent one month before the Cypress Hills Massacre and three weeks before Parliament passed the North-West Mounted Police Act, this unglossed two-page cipher relays Metis envoy Pascal Breland&#x27;s urgent field warning...</summary>
+    <summary>Sent one month before the Cypress Hills Massacre and three weeks before Parliament passed the North-West Mounted Police Act, this unglossed two-page cipher relays Metis envoy Pascal Breland's urgent field warning...</summary>
   </entry>
   <entry>
-    <title>1873: Trutch&#x27;s Secret 1873 CPR Syndicate Briefing: Helmcken, Cornwall, and Premier Amor De Cosmos</title>
+    <title>1873: Trutch's Secret 1873 CPR Syndicate Briefing: Helmcken, Cornwall, and Premier Amor De Cosmos</title>
     <id>https://undeciphered.ca/ciphers/w3-s3-1873-jan11-trutch-cpr-directorate-helmcken-decosmos/</id>
     <link href="https://undeciphered.ca/ciphers/w3-s3-1873-jan11-trutch-cpr-directorate-helmcken-decosmos/" rel="alternate" type="text/html" />
     <updated>2026-12-18T12:00:00Z</updated>
-    <summary>Weeks before the Pacific Scandal broke in Ottawa, British Columbia Lieutenant-Governor Joseph Trutch wired Macdonald in Slater -250 over who would sit for BC on Sir Hugh Allan&#x27;s original Canadian Pacific Railway board.</summary>
+    <summary>Weeks before the Pacific Scandal broke in Ottawa, British Columbia Lieutenant-Governor Joseph Trutch wired Macdonald in Slater -250 over who would sit for BC on Sir Hugh Allan's original Canadian Pacific Railway board.</summary>
   </entry>
   <entry>
     <title>1883: Macdonald Orders Premier Norquay to Reinforce Rat Portage During the Boundary Standoff</title>
@@ -78,7 +274,7 @@
     <id>https://undeciphered.ca/ciphers/w3-s3-1885-jun18-dewdney-prince-albert-prisoners-lawyers/</id>
     <link href="https://undeciphered.ca/ciphers/w3-s3-1885-jun18-dewdney-prince-albert-prisoners-lawyers/" rel="alternate" type="text/html" />
     <updated>2026-12-18T12:00:00Z</updated>
-    <summary>Days before Louis Riel&#x27;s treason trial opened in Regina, Lieutenant-Governor Edgar Dewdney encrypted the most sensitive lines of his June 18, 1885 dispatch to Macdonald.</summary>
+    <summary>Days before Louis Riel's treason trial opened in Regina, Lieutenant-Governor Edgar Dewdney encrypted the most sensitive lines of his June 18, 1885 dispatch to Macdonald.</summary>
   </entry>
   <entry>
     <title>1885: Six Days Before Duck Lake: Dewdney Requests Emergency Vagrant-Act Powers to Seize Arms</title>
@@ -95,25 +291,25 @@
     <summary>On June 24, 1886, eleven days after the Great Fire reduced Vancouver to ash, Mayor Malcolm MacLean begged London to appeal to British cities for emergency relief.</summary>
   </entry>
   <entry>
-    <title>1886: Dewdney&#x27;s Secret October 1886 Inquiry on Releasing Big Bear (Mistahimaskwa)</title>
+    <title>1886: Dewdney's Secret October 1886 Inquiry on Releasing Big Bear (Mistahimaskwa)</title>
     <id>https://undeciphered.ca/ciphers/w3-s3-1886-oct27-dewdney-big-bear-release-inquiry/</id>
     <link href="https://undeciphered.ca/ciphers/w3-s3-1886-oct27-dewdney-big-bear-release-inquiry/" rel="alternate" type="text/html" />
     <updated>2026-12-18T12:00:00Z</updated>
-    <summary>In October 1886, while Plains Cree Chief Big Bear (Mistahimaskwa) was gravely ill in Stony Mountain Penitentiary, Dewdney hid his name behind the Slater code pair &#x27;Callow briton&#x27;.</summary>
+    <summary>In October 1886, while Plains Cree Chief Big Bear (Mistahimaskwa) was gravely ill in Stony Mountain Penitentiary, Dewdney hid his name behind the Slater code pair 'Callow briton'.</summary>
   </entry>
   <entry>
-    <title>1887: Dewdney&#x27;s Sign-Flip Blunder: Begging Ottawa Not to Strip the NWT of Sam Steele&#x27;s NWMP Men</title>
+    <title>1887: Dewdney's Sign-Flip Blunder: Begging Ottawa Not to Strip the NWT of Sam Steele's NWMP Men</title>
     <id>https://undeciphered.ca/ciphers/w3-s3-1887-jun18-dewdney-steele-bc-add-instead-of-deduct/</id>
     <link href="https://undeciphered.ca/ciphers/w3-s3-1887-jun18-dewdney-steele-bc-add-instead-of-deduct/" rel="alternate" type="text/html" />
     <updated>2026-12-18T12:00:00Z</updated>
-    <summary>On June 18, 1887, Dewdney panicked over Superintendent Sam Steele&#x27;s Kootenay expedition to British Columbia, accidentally adding his Slater date-key instead of subtracting it.</summary>
+    <summary>On June 18, 1887, Dewdney panicked over Superintendent Sam Steele's Kootenay expedition to British Columbia, accidentally adding his Slater date-key instead of subtracting it.</summary>
   </entry>
   <entry>
     <title>1888: Charles Hibbert Tupper Wires Macdonald to Stay Proceedings Against Four Antigonish Men</title>
     <id>https://undeciphered.ca/ciphers/w3-s3-1888-oct13-ch-tupper-antigonish-stay-proceedings/</id>
     <link href="https://undeciphered.ca/ciphers/w3-s3-1888-oct13-ch-tupper-antigonish-stay-proceedings/" rel="alternate" type="text/html" />
     <updated>2026-12-18T12:00:00Z</updated>
-    <summary>Five months after joining Macdonald&#x27;s Cabinet as Canada&#x27;s youngest minister, Charles Hibbert Tupper wired Ottawa from Halifax in a previously unknown Slater -568 key.</summary>
+    <summary>Five months after joining Macdonald's Cabinet as Canada's youngest minister, Charles Hibbert Tupper wired Ottawa from Halifax in a previously unknown Slater -568 key.</summary>
   </entry>
   <entry>
     <title>1891: Dissolution Day: Macdonald Wires CPR President Van Horne to Keep the Free Press From Attacking the Government</title>
@@ -123,28 +319,28 @@
     <summary>On February 2, 1891, the exact day he dissolved Parliament for his final election campaign, Macdonald wired CPR President William Van Horne in a date-keyed Slater +1002 code (1000 plus day).</summary>
   </entry>
   <entry>
-    <title>1891: Scarth&#x27;s Secret Valentine&#x27;s Day Wire: Hugh John Macdonald Unanimously Nominated for Winnipeg</title>
+    <title>1891: Scarth's Secret Valentine's Day Wire: Hugh John Macdonald Unanimously Nominated for Winnipeg</title>
     <id>https://undeciphered.ca/ciphers/w3-s3-1891-feb14-scarth-hugh-john-macdonald-winnipeg-nomination/</id>
     <link href="https://undeciphered.ca/ciphers/w3-s3-1891-feb14-scarth-hugh-john-macdonald-winnipeg-nomination/" rel="alternate" type="text/html" />
     <updated>2026-12-18T12:00:00Z</updated>
-    <summary>Three weeks before Macdonald&#x27;s final general election in March 1891, Winnipeg organizer W. B. Scarth asked the aging Prime Minister whether he objected to nominating his son Hugh John Macdonald if Sir Donald Smith...</summary>
+    <summary>Three weeks before Macdonald's final general election in March 1891, Winnipeg organizer W. B. Scarth asked the aging Prime Minister whether he objected to nominating his son Hugh John Macdonald if Sir Donald Smith...</summary>
   </entry>
   <entry>
     <title>1891: The 1891 Blaine Reciprocity Crisis: Macdonald Cables Tupper That Governor General Seeks Permission to Publish</title>
     <id>https://undeciphered.ca/ciphers/w3-s3-1891-jan22-macdonald-tupper-blaine-reciprocity-cable/</id>
     <link href="https://undeciphered.ca/ciphers/w3-s3-1891-jan22-macdonald-tupper-blaine-reciprocity-cable/" rel="alternate" type="text/html" />
     <updated>2026-12-18T12:00:00Z</updated>
-    <summary>Ten days before dissolving Parliament for the 1891 election, Macdonald cabled Sir Charles Tupper in date-keyed Slater -1256 to rebut press leaks about U.S. Secretary of State James G. Blaine&#x27;s trade overtures.</summary>
+    <summary>Ten days before dissolving Parliament for the 1891 election, Macdonald cabled Sir Charles Tupper in date-keyed Slater -1256 to rebut press leaks about U.S. Secretary of State James G. Blaine's trade overtures.</summary>
   </entry>
   <entry>
-    <title>1885: Commissioner Irvine&#x27;s Same-Day Coded Denial of the Blood Reserve Standoff Rumor Before Riel&#x27;s Execution</title>
+    <title>1885: Commissioner Irvine's Same-Day Coded Denial of the Blood Reserve Standoff Rumor Before Riel's Execution</title>
     <id>https://undeciphered.ca/ciphers/w3s1-1885-nov03-irvine-white-blood-reserve-rumor-denial/</id>
     <link href="https://undeciphered.ca/ciphers/w3s1-1885-nov03-irvine-white-blood-reserve-rumor-denial/" rel="alternate" type="text/html" />
     <updated>2026-12-18T12:00:00Z</updated>
-    <summary>Hours after Ottawa&#x27;s urgent inquiry, Commissioner Irvine fired back this crystal-clear Slater -500 denial from Regina headquarters, reassuring Macdonald&#x27;s government that no standoff had occurred on the Blood Reserve.</summary>
+    <summary>Hours after Ottawa's urgent inquiry, Commissioner Irvine fired back this crystal-clear Slater -500 denial from Regina headquarters, reassuring Macdonald's government that no standoff had occurred on the Blood Reserve.</summary>
   </entry>
   <entry>
-    <title>1885: Thirteen Days Before Louis Riel&#x27;s Execution: Ottawa Queries Secret Rumors of an Armed Standoff at the Blood Reserve</title>
+    <title>1885: Thirteen Days Before Louis Riel's Execution: Ottawa Queries Secret Rumors of an Armed Standoff at the Blood Reserve</title>
     <id>https://undeciphered.ca/ciphers/w3s1-1885-nov03-white-irvine-blood-reserve-arrest-rumor/</id>
     <link href="https://undeciphered.ca/ciphers/w3s1-1885-nov03-white-irvine-blood-reserve-arrest-rumor/" rel="alternate" type="text/html" />
     <updated>2026-12-18T12:00:00Z</updated>
@@ -169,14 +365,14 @@
     <id>https://undeciphered.ca/ciphers/w3s1-1886-jan24-irvine-white-steele-crozier-prince-albert/</id>
     <link href="https://undeciphered.ca/ciphers/w3s1-1886-jan24-irvine-white-steele-crozier-prince-albert/" rel="alternate" type="text/html" />
     <updated>2026-12-18T12:00:00Z</updated>
-    <summary>Two months after Louis Riel&#x27;s execution, legends Sam Steele and Major L. N. F. Crozier (commander at Duck Lake) sent this four-page unglossed Slater -500 protest warning Ottawa against an Indian Affairs appointment...</summary>
+    <summary>Two months after Louis Riel's execution, legends Sam Steele and Major L. N. F. Crozier (commander at Duck Lake) sent this four-page unglossed Slater -500 protest warning Ottawa against an Indian Affairs appointment...</summary>
   </entry>
   <entry>
     <title>1887: The Kootenay Expedition Crisis: Chief Isadore Deposed Before Sam Steele as Fever and Deserters Hit Troops</title>
     <id>https://undeciphered.ca/ciphers/w3s1-1887-oct27-herchmer-white-chief-isadore-deposed/</id>
     <link href="https://undeciphered.ca/ciphers/w3s1-1887-oct27-herchmer-white-chief-isadore-deposed/" rel="alternate" type="text/html" />
     <updated>2026-12-18T12:00:00Z</updated>
-    <summary>Sent during British Columbia&#x27;s tense 1887 Kootenay Expedition, this unglossed two-page Period-2 cipher relays Inspector Z. T. Wood&#x27;s dispatch from Golden reporting Chief Isadore&#x27;s deposition and Major Sam Steele&#x27;s...</summary>
+    <summary>Sent during British Columbia's tense 1887 Kootenay Expedition, this unglossed two-page Period-2 cipher relays Inspector Z. T. Wood's dispatch from Golden reporting Chief Isadore's deposition and Major Sam Steele's...</summary>
   </entry>
   <entry>
     <title>1887: The 100-Trooper Manhunt for Legendary Blackfoot Runner Deerfoot: Herchmer Wires Ottawa After Surrender Talks Fail</title>
@@ -190,7 +386,7 @@
     <id>https://undeciphered.ca/ciphers/w3s1-1888-jan26-neale-herchmer-jerry-potts-blackfoot-meeting/</id>
     <link href="https://undeciphered.ca/ciphers/w3s1-1888-jan26-neale-herchmer-jerry-potts-blackfoot-meeting/" rel="alternate" type="text/html" />
     <updated>2026-12-18T12:00:00Z</updated>
-    <summary>Five days before Chief Red Crow&#x27;s delegation arrived at Fort Macleod, legendary NWMP scout Jerry Potts brought urgent intelligence that the entire Blackfoot Confederacy was organizing a council over the shooting of...</summary>
+    <summary>Five days before Chief Red Crow's delegation arrived at Fort Macleod, legendary NWMP scout Jerry Potts brought urgent intelligence that the entire Blackfoot Confederacy was organizing a council over the shooting of...</summary>
   </entry>
   <entry>
     <title>1888: Chief Red Crow Demands Compensation for Bad Dried Meat: Herchmer Suspends Scout Giveen as Lt.-Gov. Dewdney Turns Against the Police</title>
@@ -214,7 +410,7 @@
     <summary>Three years after the 1885 North-West Resistance, winter famine struck Metis settlements north of Edmonton so severely that the Catholic mission could feed no more families.</summary>
   </entry>
   <entry>
-    <title>1922: Cabinet Approves Canada&#x27;s Trade Treaty with Italy on the Day Mussolini Takes Power in Rome</title>
+    <title>1922: Cabinet Approves Canada's Trade Treaty with Italy on the Day Mussolini Takes Power in Rome</title>
     <id>https://undeciphered.ca/ciphers/w3s1-1922-oct31-king-fielding-paris-italy-treaty/</id>
     <link href="https://undeciphered.ca/ciphers/w3s1-1922-oct31-king-fielding-paris-italy-treaty/" rel="alternate" type="text/html" />
     <updated>2026-12-18T12:00:00Z</updated>
@@ -239,7 +435,7 @@
     <id>https://undeciphered.ca/ciphers/w3s2-c2172-p0491/</id>
     <link href="https://undeciphered.ca/ciphers/w3s2-c2172-p0491/" rel="alternate" type="text/html" />
     <updated>2026-12-18T12:00:00Z</updated>
-    <summary>Nine days after Justice J. D. Armour&#x27;s sudden death in London left an open Canadian seat on the Alaska Boundary Tribunal, counsel F. C. Wade cabled Sifton in Preston&#x27;s cipher (-105).</summary>
+    <summary>Nine days after Justice J. D. Armour's sudden death in London left an open Canadian seat on the Alaska Boundary Tribunal, counsel F. C. Wade cabled Sifton in Preston's cipher (-105).</summary>
   </entry>
   <entry>
     <title>1902: Yukon Commissioner Ross Wires Dawson to Delay Action Over Treadgold</title>
@@ -253,14 +449,14 @@
     <id>https://undeciphered.ca/ciphers/w3s2-c442-p0715/</id>
     <link href="https://undeciphered.ca/ciphers/w3s2-c442-p0715/" rel="alternate" type="text/html" />
     <updated>2026-12-18T12:00:00Z</updated>
-    <summary>Eleven days after Justice Armour&#x27;s death opened a seat on the Supreme Court of Canada, Clifford Sifton wired Winnipeg counsel Isaac Campbell in a new Slater key (-120).</summary>
+    <summary>Eleven days after Justice Armour's death opened a seat on the Supreme Court of Canada, Clifford Sifton wired Winnipeg counsel Isaac Campbell in a new Slater key (-120).</summary>
   </entry>
   <entry>
     <title>1903: Sifton Orders Klondike Concessionaire Treadgold Stay Out of the Witness Box</title>
     <id>https://undeciphered.ca/ciphers/w3s2-c442-p0745/</id>
     <link href="https://undeciphered.ca/ciphers/w3s2-c442-p0745/" rel="alternate" type="text/html" />
     <updated>2026-12-18T12:00:00Z</updated>
-    <summary>On August 10, 1903, Interior Minister Clifford Sifton sent a secret cable to Yukon Commissioner F. T. Congdon using Cory&#x27;s number (Slater shift -500).</summary>
+    <summary>On August 10, 1903, Interior Minister Clifford Sifton sent a secret cable to Yukon Commissioner F. T. Congdon using Cory's number (Slater shift -500).</summary>
   </entry>
   <entry>
     <title>1903: Sifton Warns PM Laurier Not to Answer Chief Justice Taschereau Directly</title>
@@ -270,18 +466,18 @@
     <summary>Three days before Lord Alverstone sided with the United States in the Alaska Boundary Award, Clifford Sifton sent this stark cipher from London to Prime Minister Laurier.</summary>
   </entry>
   <entry>
-    <title>1898: Laurier&#x27;s Autograph Five-Sheet Cipher: Joint High Commission and Newfoundland</title>
+    <title>1898: Laurier's Autograph Five-Sheet Cipher: Joint High Commission and Newfoundland</title>
     <id>https://undeciphered.ca/ciphers/w3s4-1898-aug24-laurier-aberdeen-mcgee-cipher-winter-5sheet/</id>
     <link href="https://undeciphered.ca/ciphers/w3s4-1898-aug24-laurier-aberdeen-mcgee-cipher-winter-5sheet/" rel="alternate" type="text/html" />
     <updated>2026-12-18T12:00:00Z</updated>
-    <summary>Written in Sir Wilfrid Laurier&#x27;s own hand across five Great North Western Telegraph blanks marked &#x27;Use McGee&#x27;s Cipher&#x27;, this previously unglossed outgoing draft coordinates the opening of the 1898 Quebec Joint High...</summary>
+    <summary>Written in Sir Wilfrid Laurier's own hand across five Great North Western Telegraph blanks marked 'Use McGee's Cipher', this previously unglossed outgoing draft coordinates the opening of the 1898 Quebec Joint High...</summary>
   </entry>
   <entry>
-    <title>1898: Colonial Secretary Joseph Chamberlain Cables Lord Herschell&#x27;s Secret Arrival</title>
+    <title>1898: Colonial Secretary Joseph Chamberlain Cables Lord Herschell's Secret Arrival</title>
     <id>https://undeciphered.ca/ciphers/w3s4-1898-jul19-chamberlain-laurier-herschell-voyage/</id>
     <link href="https://undeciphered.ca/ciphers/w3s4-1898-jul19-chamberlain-laurier-herschell-voyage/" rel="alternate" type="text/html" />
     <updated>2026-12-18T12:00:00Z</updated>
-    <summary>Relayed from London by Colonial Secretary Joseph Chamberlain through Governor General Aberdeen and Privy Council Clerk John J. McGee, this two-slip cipher sets Lord Herschell&#x27;s itinerary for the 1898 Quebec Joint...</summary>
+    <summary>Relayed from London by Colonial Secretary Joseph Chamberlain through Governor General Aberdeen and Privy Council Clerk John J. McGee, this two-slip cipher sets Lord Herschell's itinerary for the 1898 Quebec Joint...</summary>
   </entry>
   <entry>
     <title>1898: Spanish-American War Intelligence: Digby Alert on Direct U.S. Liaison</title>
@@ -291,21 +487,21 @@
     <summary>Sent from Digby, Nova Scotia one month after the outbreak of the Spanish-American War, Dominion Customs Inspector Fred L. Jones queries Prime Minister Laurier about being placed in direct communication with United...</summary>
   </entry>
   <entry>
-    <title>1900: Cipher Inside a Cipher: Sifton Wires Laurier Wade&#x27;s Slater Shift Key</title>
+    <title>1900: Cipher Inside a Cipher: Sifton Wires Laurier Wade's Slater Shift Key</title>
     <id>https://undeciphered.ca/ciphers/w3s4-1900-aug11-sifton-laurier-wade-collier-cipher-key/</id>
     <link href="https://undeciphered.ca/ciphers/w3s4-1900-aug11-sifton-laurier-wade-collier-cipher-key/" rel="alternate" type="text/html" />
     <updated>2026-12-18T12:00:00Z</updated>
-    <summary>Trying to help Prime Minister Laurier unlock F. C. Wade&#x27;s mysterious Dawson City telegram, Interior Minister Clifford Sifton encrypts Wade&#x27;s shift key (&#x27;one hundred and thirty&#x27;) inside Laurier&#x27;s own -200 Cabinet...</summary>
+    <summary>Trying to help Prime Minister Laurier unlock F. C. Wade's mysterious Dawson City telegram, Interior Minister Clifford Sifton encrypts Wade's shift key ('one hundred and thirty') inside Laurier's own -200 Cabinet...</summary>
   </entry>
   <entry>
     <title>1900: Klondike Gold Rush Crisis: Dawson Crown Prosecutor Calls Yukon a Political Hotbed</title>
     <id>https://undeciphered.ca/ciphers/w3s4-1900-jul23-wade-laurier-dawson-klondike-nwmp-3sheet/</id>
     <link href="https://undeciphered.ca/ciphers/w3s4-1900-jul23-wade-laurier-dawson-klondike-nwmp-3sheet/" rel="alternate" type="text/html" />
     <updated>2026-12-18T12:00:00Z</updated>
-    <summary>Wired across three sheets from Dawson City during the Klondike Gold Rush, Yukon Crown Prosecutor F. C. Wade warns Prime Minister Laurier that Ottawa&#x27;s neglect has turned Dawson into a hotbed of political scheming.</summary>
+    <summary>Wired across three sheets from Dawson City during the Klondike Gold Rush, Yukon Crown Prosecutor F. C. Wade warns Prime Minister Laurier that Ottawa's neglect has turned Dawson into a hotbed of political scheming.</summary>
   </entry>
   <entry>
-    <title>1875: The 1875 St. Laurent Metis Crisis: Lt.-Gov. Alexander Morris Reports Gabriel Dumont&#x27;s Provisional Government and Armed Buffalo-Hunt Laws</title>
+    <title>1875: The 1875 St. Laurent Metis Crisis: Lt.-Gov. Alexander Morris Reports Gabriel Dumont's Provisional Government and Armed Buffalo-Hunt Laws</title>
     <id>https://undeciphered.ca/ciphers/w3s5-1875-jul22-morris-ottawa-carlton-crisis/</id>
     <link href="https://undeciphered.ca/ciphers/w3s5-1875-jul22-morris-ottawa-carlton-crisis/" rel="alternate" type="text/html" />
     <updated>2026-12-18T12:00:00Z</updated>
